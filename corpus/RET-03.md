@@ -31,6 +31,44 @@ Returns of faulty, damaged or wrong items are free, including bulky-item collect
 
 To exchange an item, return it and place a new order.
 
+## Step by step
+
+1. Request the return and wait for the approval email.
+2. Print the label, or note the collection date.
+3. Pack the item with all of its parts.
+4. Remove or cover any previous shipping labels.
+5. Fix the new label flat on the outside of the parcel.
+6. Hand the parcel to the carrier and keep the proof of posting.
+7. Follow the return in the "Orders" section of your account page.
+
+## Packing tips
+
+Use a sturdy box. The original one is convenient if you still have it. Fill empty space with paper or other padding so the item cannot move, and close every seam with strong tape. If you return a faulty kettle or iron, empty and dry it before packing it. Place a note with your order number inside the box. Each label is for one parcel only.
+
+## Preparing a bulky-item collection
+
+- Keep the item and its parts together in one place.
+- Protect corners and surfaces with padding.
+- Make sure an adult is at the address on the collection date.
+- Have the order number ready.
+
+If you cannot be there on the booked date, contact support as early as possible to arrange the details.
+
+## Worked examples
+
+| Return | Deducted from the refund |
+|---|---|
+| Change of mind, one parcel, Zone 1 | €5.90 |
+| Change of mind, two parcels, Zone 1 | €11.80 |
+| Change of mind, one bulky item plus one small item at the same collection | €29.00 |
+| Faulty item, any zone | Nothing |
+
+A deadline example: if the label is issued on 5 March, the parcel must be sent by 19 March.
+
+## Cancelling a return request
+
+You can cancel a request before you send the item. Tell support or cancel it in your account, and do not use the label afterwards.
+
 ---
 
 Fictional company and fictional terms — demo data, not legal or consumer-rights advice.

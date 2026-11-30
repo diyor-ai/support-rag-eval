@@ -35,6 +35,39 @@ The limits on this page apply to change-of-mind returns only. They do not remove
 
 If a returned item does not meet these conditions, no refund is made, no return fee is charged, and we send the item back to you at no cost.
 
+## Checklist before you request a return
+
+1. Is the request inside the return window for the product?
+2. Is the item unused?
+3. Is everything that came in the box still there, including accessories, fittings and printed guides?
+4. Does the product have an extra condition listed above, and is it met?
+5. Was the item sold without the "Clearance" mark?
+
+## What counts as used
+
+For an electrical item, switching it on counts as use. Taking it out of the box, looking at it and checking that all parts are present does not. For other items, use means putting the item into service, for example sleeping on bedding or fixing furniture parts together.
+
+## Examples
+
+| Situation | Change-of-mind return? |
+|---|---|
+| Electrical item taken out of the box and never switched on | Yes, within its window |
+| Topper with the outer carton opened and the hygiene bag still sealed | Yes, within its window |
+| Bed frame boxes opened to count the parts, nothing fitted together | Yes, within its window |
+| Bed frame with a single joint bolted together | No |
+| Unused clearance item | No |
+
+## What happens when we receive the item
+
+1. We check that the item and all its parts have arrived.
+2. We check the condition against the rules on this page.
+3. We email you the result.
+4. If the conditions are met, the refund is arranged as described on the refunds page.
+
+## Helping the check go smoothly
+
+Put all parts in the same parcel and include your order number inside it. Pack the item so that it cannot move around in the box. If you are not sure whether something counts as part of the product, send it with the item. For questions about a particular case, contact support before you send anything, and describe the current condition of the item.
+
 ---
 
 Fictional company and fictional terms — demo data, not legal or consumer-rights advice.
