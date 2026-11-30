@@ -1,0 +1,10 @@
+{"id": "D01", "lang": "en", "question": "I've just opened my mattress topper. How soon can I sleep on it?", "answerable": true, "gold_answer": "After letting it expand for 48 hours.", "gold_docs": ["PRD-04"]}
+{"id": "D02", "lang": "en", "question": "I ordered a lamp ten minutes ago and forgot the iron. Can you put it into the same order?", "answerable": true, "gold_answer": "No. Items cannot be added to an existing order; place a new order.", "gold_docs": ["FAQ-01"]}
+{"id": "D03", "lang": "ru", "question": "Коробку привезли помятой, и внутри что-то сломано. До какого срока нужно вам об этом сообщить?", "answerable": true, "gold_answer": "Within 7 calendar days of the delivery date, with photos of the item and packaging.", "gold_docs": ["SHIP-04"]}
+{"id": "D04", "lang": "ru", "question": "Хочу удалить аккаунт, но у меня ещё не закрыт возврат. Получится?", "answerable": true, "gold_answer": "No. The account cannot be deleted while a return is open.", "gold_docs": ["ACC-02"]}
+{"id": "D05", "lang": "uz", "question": "Yangi choynakni birinchi marta ishlatishdan oldin nima qilishim kerak?", "answerable": true, "gold_answer": "Fill to the maximum line, boil and pour the water away, twice.", "gold_docs": ["PRD-01"]}
+{"id": "D06", "lang": "uz", "question": "Karavotni uyga kelganda naqd pulga olsam bo'ladimi?", "answerable": true, "gold_answer": "No. The €289 frame pushes the order total above the €200 cash-on-delivery limit.", "gold_docs": ["PAY-03", "PRD-03"]}
+{"id": "D07", "lang": "en", "question": "Do I collect any reward points when I shop with you?", "answerable": false, "gold_answer": null, "gold_docs": []}
+{"id": "D08", "lang": "en", "question": "Could you wrap the lamp as a present and add a handwritten card?", "answerable": false, "gold_answer": null, "gold_docs": []}
+{"id": "D09", "lang": "ru", "question": "Покупаю для своей фирмы. Выставите ли вы счёт-фактуру с налоговым номером нашей компании?", "answerable": false, "gold_answer": null, "gold_docs": []}
+{"id": "D10", "lang": "uz", "question": "Talabalar uchun chegirma bormi?", "answerable": false, "gold_answer": null, "gold_docs": []}
