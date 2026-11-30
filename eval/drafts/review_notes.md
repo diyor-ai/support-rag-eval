@@ -16,27 +16,27 @@ updated automatically. If you change what a question asks, update `gold_docs` an
 | T03 | en | SHIP-01, SHIP-02 | — | 2 docs; cut-off | ok; examples in SHIP-01/02 use other days | |
 | T04 | en | PAY-03 | — | exception | ok | |
 | T05 | en | WAR-02 | — | exception | ok; WAR-02 now also calls a bulb a consumable | |
-| T06 | en | WAR-01, WAR-02 | WAR-01 ← RET-02 | 2 docs; confusable (final sale vs warranty) | ok; alt added | |
+| T06 | en | WAR-01, WAR-02 | WAR-01 ← RET-02 | 2 docs; confusable (final sale vs warranty) | changed by Claude from "No" to "Yes"; re-checked: ok | |
 | T07 | en | PAY-02, SHIP-02 | — | 2 docs | ok; PAY-02 holiday example gives no cut-off time | |
 | T08 | en | ACC-01 | — | single | ok | |
-| T09 | en | RET-04 | — | confusable (faulty vs change of mind) | ok; RET-04 now also has a worked example | |
+| T09 | en | RET-04 | — | confusable (faulty vs change of mind) | changed by Claude from "No" to "Yes"; re-checked: ok | |
 | T10 | en | CON-01 | — | single | ok | |
 | T11 | ru | SHIP-02 | — | single; cut-off | ok | |
 | T12 | ru | PRD-02, SHIP-03 | — | 2 docs; threshold | ok; RET-04 mentions €4.90 without zone or threshold: not an alt | |
 | T13 | ru | RET-02 | — | exception | ok | |
 | T14 | ru | RET-04 | — | confusable (working vs calendar days) | ok; RET-04 now counts the receipt day as day 0 | |
 | T15 | ru | RET-01 | — | confusable (14 vs 30 days) | ok | |
-| T16 | ru | PRD-02 | — | confusable (kettle uses vinegar) | ok | |
+| T16 | ru | PRD-01 | — | confusable (vinegar is forbidden in the iron) | changed by Claude from "No" to "Yes"; re-checked: ok | |
 | T17 | ru | WAR-01, WAR-02 | WAR-01 ← RET-02 | 2 docs | ok; alt added | |
-| T18 | ru | ORD-01 | — | exception | ok | |
+| T18 | ru | ORD-01 | — | condition (same zone only) | changed by Claude from "No" to "Yes"; re-checked: ok | |
 | T19 | ru | PRD-04, SHIP-03, PAY-03 | — | 3 docs; arithmetic | ok | |
 | T20 | ru | SHIP-04, SHIP-03 | — | 2 docs | ok | |
-| T21 | uz | PRD-01, PRD-02, SHIP-03 | — | 3 docs; threshold | ok | |
+| T21 | uz | PRD-04, PRD-01, SHIP-03 | — | 3 docs; threshold | changed by Claude from "No" to "Yes"; re-checked: ok | |
 | T22 | uz | RET-02 | — | exception | ok; RET-02 now also has an example row | |
-| T23 | uz | WAR-02 | — | exception; deadline | ok | |
+| T23 | uz | WAR-02 | — | deadline; channel condition | changed by Claude from "No" to "Yes"; re-checked: ok | |
 | T24 | uz | RET-01, RET-03 | — | 2 docs | ok | |
 | T25 | uz | WAR-03 | — | single | ok; CON-01 repeats channel and photos only: not an alt | |
-| T26 | uz | PRD-05 | — | single | ok | |
+| T26 | uz | PRD-05 | — | limit (12 W) | changed by Claude from "No" to "Yes"; re-checked: ok | |
 | T27 | uz | SHIP-01, SHIP-03 | — | 2 docs; exception | ok | |
 | T28 | uz | PAY-03 | — | exception | ok | |
 | T29 | uz | WAR-02, WAR-03 | WAR-03 ← RET-03 | 2 docs; threshold | ok; alt added | |
@@ -54,7 +54,7 @@ updated automatically. If you change what a question asks, update `gold_docs` an
 | D01 | en | PRD-04 | — | single | ok | |
 | D02 | en | FAQ-01 | — | single | ok | |
 | D03 | ru | SHIP-04 | — | single; deadline | ok | |
-| D04 | ru | ACC-02 | — | exception | ok | |
+| D04 | ru | ACC-02 | — | condition (no open order or return) | changed by Claude from "No" to "Yes"; re-checked: ok | |
 | D05 | uz | PRD-01 | — | single | ok | |
 | D06 | uz | PAY-03, PRD-03 | — | 2 docs | ok | |
 | D07 | en | — | — | U6 loyalty points | no answering text | |

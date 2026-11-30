@@ -35,7 +35,7 @@ All four are reported overall and per language (EN, RU, UZ).
 
 A chunk belongs to one document, so a question that needs two or three documents can never score on
 hit@1, and its best reciprocal rank is 1/2 or 1/3. The protocol states these ceilings and every
-results table prints them. For the drafts as of commit `bb01860`:
+results table prints them. For the current drafts:
 
 | set | questions | needing 1 / 2 / 3 docs | max hit@1 | max hit@3 | max hit@5 | max MRR@10 |
 |---|---:|---|---:|---:|---:|---:|
@@ -68,14 +68,14 @@ An answerable question is **yes/no-type** if its `gold_answer` begins with the w
 and **open-type** otherwise. The results state how many gold answers are "No", "Yes" and open, and
 report answer correctness **separately** for yes/no-type and open-type questions.
 
-For the drafts as of commit `bb01860`:
+For the current drafts:
 
 | set | answerable | "No" | "Yes" | open |
 |---|---:|---:|---:|---:|
-| test | 30 | 17 | 3 | 10 |
-| test, EN | 10 | 6 | 0 | 4 |
-| test, RU | 10 | 4 | 1 | 5 |
-| test, UZ | 10 | 7 | 2 | 1 |
-| dev | 6 | 3 | 0 | 3 |
+| test | 30 | 10 | 10 | 10 |
+| test, EN | 10 | 4 | 2 | 4 |
+| test, RU | 10 | 2 | 3 | 5 |
+| test, UZ | 10 | 4 | 5 | 1 |
+| dev | 6 | 2 | 1 | 3 |
 
 These counts must be recomputed on the frozen question files.

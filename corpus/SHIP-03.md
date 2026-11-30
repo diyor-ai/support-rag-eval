@@ -52,9 +52,9 @@ Before you pay, the summary lists these lines separately:
 
 Check the delivery address before reading the fees, because the fee follows the zone of that address.
 
-## One order, one delivery fee
+## Parcels and separate orders
 
-A delivery fee is charged once for each order, even if the items arrive in more than one parcel. Goods totals from separate orders are not added together to reach the free-delivery amount. If you plan to buy several items, putting them into one basket before you pay means they are counted in one goods total.
+Splitting an order into several parcels adds no extra delivery fee. Goods totals from separate orders are not added together to reach the free-delivery amount. If you plan to buy several items, putting them into one basket before you pay means they are counted in one goods total.
 
 ## Questions about a fee
 
