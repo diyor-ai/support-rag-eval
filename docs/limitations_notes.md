@@ -13,3 +13,4 @@
   the new text had seen the questions.
 - The dev set has 10 questions, too few to separate close configurations.
 - Retrieval credit is per document, not per passage (see `eval_metrics_draft.md`).
+- After the first freeze (tag `pre-eval-freeze`), the T22 question was reworded once to remove an ambiguity (outer carton vs sealed hygiene bag); this happened before any retrieval or LLM code existed (tag `pre-eval-freeze-v2`).
