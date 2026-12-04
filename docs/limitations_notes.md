@@ -1,8 +1,10 @@
 # Limitations to carry into the README
 
 - The company, its terms and all documents are fictional. The test has 40 questions.
-- The same author (Claude) wrote the corpus and the question drafts. The human author edits or
-  rewrites part of the questions; `eval/drafts/review_notes.md` records which ones.
+- The same author (Claude) wrote the corpus and drafted all questions. The Uzbek wording of the 13
+  UZ test questions was rewritten by Claude and reviewed by the author, a native speaker
+  (`eval/drafts/review_notes.md` marks which ones). The RU and EN questions were not independently
+  written or reviewed by a native speaker.
 - Claude models both answer and judge.
 - The EN, RU and UZ question sets are different questions, so differences between languages are mixed
   with differences in difficulty.

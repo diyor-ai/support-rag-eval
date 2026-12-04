@@ -31,16 +31,16 @@ updated automatically. If you change what a question asks, update `gold_docs` an
 | T18 | ru | ORD-01 | — | condition (same zone only) | changed by Claude from "No" to "Yes"; re-checked: ok | |
 | T19 | ru | PRD-04, SHIP-03, PAY-03 | — | 3 docs; arithmetic | ok | |
 | T20 | ru | SHIP-04, SHIP-03 | — | 2 docs | ok | |
-| T21 | uz | PRD-04, PRD-01, SHIP-03 | — | 3 docs; threshold | changed by Claude from "No" to "Yes"; re-checked: ok | |
-| T22 | uz | RET-02 | — | exception | ok; RET-02 now also has an example row | |
-| T23 | uz | WAR-02 | — | deadline; channel condition | changed by Claude from "No" to "Yes"; re-checked: ok | |
-| T24 | uz | RET-01, RET-03 | — | 2 docs | ok | |
-| T25 | uz | WAR-03 | — | single | ok; CON-01 repeats channel and photos only: not an alt | |
-| T26 | uz | PRD-05 | — | limit (12 W) | changed by Claude from "No" to "Yes"; re-checked: ok | |
-| T27 | uz | SHIP-01, SHIP-03 | — | 2 docs; exception | ok | |
-| T28 | uz | PAY-03 | — | exception | ok | |
-| T29 | uz | WAR-02, WAR-03 | WAR-03 ← RET-03 | 2 docs; threshold | ok; alt added | |
-| T30 | uz | FAQ-02 | — | near-miss of the fee rules | ok | |
+| T21 | uz | PRD-04, PRD-01, SHIP-03 | — | 3 docs; threshold | changed by Claude from "No" to "Yes"; re-checked: ok | UZ wording: Claude rewrite, reviewed by author (native) |
+| T22 | uz | RET-02 | — | exception | ok; RET-02 now also has an example row | UZ wording: Claude rewrite, reviewed by author (native) |
+| T23 | uz | WAR-02 | — | deadline; channel condition | changed by Claude from "No" to "Yes"; re-checked: ok | UZ wording: Claude rewrite, reviewed by author (native) |
+| T24 | uz | RET-01, RET-03 | — | 2 docs | ok | UZ wording: Claude rewrite, reviewed by author (native) |
+| T25 | uz | WAR-03 | — | single | ok; CON-01 repeats channel and photos only: not an alt | UZ wording: Claude rewrite, reviewed by author (native) |
+| T26 | uz | PRD-05 | — | limit (12 W) | changed by Claude from "No" to "Yes"; re-checked: ok | UZ wording: Claude rewrite, reviewed by author (native) |
+| T27 | uz | SHIP-01, SHIP-03 | — | 2 docs; exception | ok | UZ wording: Claude rewrite, reviewed by author (native) |
+| T28 | uz | PAY-03 | — | exception | ok | UZ wording: Claude rewrite, reviewed by author (native) |
+| T29 | uz | WAR-02, WAR-03 | WAR-03 ← RET-03 | 2 docs; threshold | ok; alt added | UZ wording: Claude rewrite, reviewed by author (native) |
+| T30 | uz | FAQ-02 | — | near-miss of the fee rules | ok | UZ wording: Claude rewrite, reviewed by author (native) |
 | T31 | en | — | — | U10 extended warranty purchase; near WAR-02 | no answering text | |
 | T32 | en | — | — | U9 spare parts sales; near PRD-03 missing parts | no answering text; near miss: PRD-03 missing parts sent free | |
 | T33 | en | — | — | U4 assembly service; near PRD-03, SHIP-03 | no answering text | |
@@ -48,9 +48,9 @@ updated automatically. If you change what a question asks, update `gold_docs` an
 | T35 | ru | — | — | U11 in-store pickup; near SHIP-04 depot collection | no answering text; SHIP-04 depot steps are longer now, strongest near miss | |
 | T36 | ru | — | — | U12 repair after warranty; near WAR-01 | no answering text; WAR-03 now says not to repair electrical items yourself | |
 | T37 | ru | — | — | U13 pre-orders and restock dates; near ordering (SHIP-02 statuses, ORD-01) | NEW question (replaces instalments); no answering text | |
-| T38 | uz | — | — | U1 gift cards; near PAY-01 | no answering text | |
-| T39 | uz | — | — | U14 removal of old items; near RET-03 bulky collection | no answering text; near miss: RET-03 return collection | |
-| T40 | uz | — | — | U2 price matching; near PRD-02 price | no answering text | |
+| T38 | uz | — | — | U1 gift cards; near PAY-01 | no answering text | UZ wording: Claude rewrite, reviewed by author (native) |
+| T39 | uz | — | — | U14 removal of old items; near RET-03 bulky collection | no answering text; near miss: RET-03 return collection | UZ wording: Claude rewrite, reviewed by author (native) |
+| T40 | uz | — | — | U2 price matching; near PRD-02 price | no answering text | UZ wording: Claude rewrite, reviewed by author (native) |
 | D01 | en | PRD-04 | — | single | ok | |
 | D02 | en | FAQ-01 | — | single | ok | |
 | D03 | ru | SHIP-04 | — | single; deadline | ok | |
