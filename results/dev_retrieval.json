@@ -1,0 +1,674 @@
+{
+  "ceilings": {
+    "dev": {
+      "all": {
+        "n": 6,
+        "needing": {
+          "1": 5,
+          "2": 1
+        },
+        "max hit@1": "5/6",
+        "max hit@3": "6/6",
+        "max hit@5": "6/6",
+        "max mrr@10": 0.917
+      },
+      "en": {
+        "n": 2,
+        "needing": {
+          "1": 2
+        },
+        "max hit@1": "2/2",
+        "max hit@3": "2/2",
+        "max hit@5": "2/2",
+        "max mrr@10": 1.0
+      },
+      "ru": {
+        "n": 2,
+        "needing": {
+          "1": 2
+        },
+        "max hit@1": "2/2",
+        "max hit@3": "2/2",
+        "max hit@5": "2/2",
+        "max mrr@10": 1.0
+      },
+      "uz": {
+        "n": 2,
+        "needing": {
+          "1": 1,
+          "2": 1
+        },
+        "max hit@1": "1/2",
+        "max hit@3": "2/2",
+        "max hit@5": "2/2",
+        "max mrr@10": 0.75
+      }
+    },
+    "test": {
+      "all": {
+        "n": 30,
+        "needing": {
+          "1": 18,
+          "2": 10,
+          "3": 2
+        },
+        "max hit@1": "18/30",
+        "max hit@3": "30/30",
+        "max hit@5": "30/30",
+        "max mrr@10": 0.789
+      },
+      "en": {
+        "n": 10,
+        "needing": {
+          "1": 6,
+          "2": 4
+        },
+        "max hit@1": "6/10",
+        "max hit@3": "10/10",
+        "max hit@5": "10/10",
+        "max mrr@10": 0.8
+      },
+      "ru": {
+        "n": 10,
+        "needing": {
+          "1": 6,
+          "2": 3,
+          "3": 1
+        },
+        "max hit@1": "6/10",
+        "max hit@3": "10/10",
+        "max hit@5": "10/10",
+        "max mrr@10": 0.783
+      },
+      "uz": {
+        "n": 10,
+        "needing": {
+          "1": 6,
+          "2": 3,
+          "3": 1
+        },
+        "max hit@1": "6/10",
+        "max hit@3": "10/10",
+        "max hit@5": "10/10",
+        "max mrr@10": 0.783
+      }
+    }
+  },
+  "answer_types": {
+    "dev": {
+      "all": {
+        "answerable": 6,
+        "No": 2,
+        "Yes": 1,
+        "open": 3
+      },
+      "en": {
+        "answerable": 2,
+        "No": 1,
+        "Yes": 0,
+        "open": 1
+      },
+      "ru": {
+        "answerable": 2,
+        "No": 0,
+        "Yes": 1,
+        "open": 1
+      },
+      "uz": {
+        "answerable": 2,
+        "No": 1,
+        "Yes": 0,
+        "open": 1
+      }
+    },
+    "test": {
+      "all": {
+        "answerable": 30,
+        "No": 10,
+        "Yes": 10,
+        "open": 10
+      },
+      "en": {
+        "answerable": 10,
+        "No": 4,
+        "Yes": 2,
+        "open": 4
+      },
+      "ru": {
+        "answerable": 10,
+        "No": 2,
+        "Yes": 3,
+        "open": 5
+      },
+      "uz": {
+        "answerable": 10,
+        "No": 4,
+        "Yes": 5,
+        "open": 1
+      }
+    }
+  },
+  "split": "dev",
+  "chunks": {
+    "count": 83,
+    "max_tokens_observed": 300
+  },
+  "configs": {
+    "dense": {
+      "retrieval": {
+        "all": {
+          "n": 6,
+          "hit@1": 0.3333333333333333,
+          "hit@3": 0.6666666666666666,
+          "hit@5": 0.6666666666666666,
+          "mrr@10": 0.4444444444444444
+        },
+        "en": {
+          "n": 2,
+          "hit@1": 0.5,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr@10": 0.6666666666666666
+        },
+        "ru": {
+          "n": 2,
+          "hit@1": 0.5,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr@10": 0.6666666666666666
+        },
+        "uz": {
+          "n": 2,
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 0.0,
+          "mrr@10": 0.0
+        }
+      },
+      "refusal_gate": {
+        "own_top1": {
+          "threshold": 0.8168279230594635,
+          "balanced_accuracy": 0.75,
+          "answerable_passed": 0.5,
+          "unanswerable_refused": 1.0
+        }
+      },
+      "questions": [
+        {
+          "id": "D01",
+          "lang": "en",
+          "answerable": true,
+          "gold_docs": [
+            "PRD-04"
+          ],
+          "ranked_chunks": [
+            "PRD-04#3",
+            "PRD-04#1",
+            "PRD-04#2",
+            "WAR-02#3",
+            "WAR-02#1",
+            "RET-01#3",
+            "RET-02#1",
+            "RET-01#1",
+            "ACC-01#1",
+            "FAQ-01#1"
+          ],
+          "own_top1": 0.8683775067329407,
+          "dense_top1": 0.8683775067329407
+        },
+        {
+          "id": "D02",
+          "lang": "en",
+          "answerable": true,
+          "gold_docs": [
+            "FAQ-01"
+          ],
+          "ranked_chunks": [
+            "ACC-01#1",
+            "RET-01#3",
+            "FAQ-01#1",
+            "WAR-02#1",
+            "PRD-02#4",
+            "RET-01#1",
+            "FAQ-02#2",
+            "WAR-03#2",
+            "WAR-02#4",
+            "PRD-02#2"
+          ],
+          "own_top1": 0.8406274318695068,
+          "dense_top1": 0.8406274318695068
+        },
+        {
+          "id": "D03",
+          "lang": "ru",
+          "answerable": true,
+          "gold_docs": [
+            "SHIP-04"
+          ],
+          "ranked_chunks": [
+            "WAR-02#1",
+            "RET-01#1",
+            "SHIP-04#1",
+            "WAR-01#1",
+            "FAQ-02#3",
+            "WAR-03#2",
+            "RET-01#3",
+            "PRD-03#3",
+            "WAR-02#3",
+            "PRD-04#3"
+          ],
+          "own_top1": 0.7956053018569946,
+          "dense_top1": 0.7956053018569946
+        },
+        {
+          "id": "D04",
+          "lang": "ru",
+          "answerable": true,
+          "gold_docs": [
+            "ACC-02"
+          ],
+          "ranked_chunks": [
+            "ACC-02#1",
+            "ACC-02#2",
+            "ACC-02#3",
+            "RET-03#3",
+            "ACC-01#1",
+            "FAQ-01#2",
+            "ORD-01#1",
+            "RET-04#3",
+            "FAQ-02#1",
+            "FAQ-02#3"
+          ],
+          "own_top1": 0.8187578320503235,
+          "dense_top1": 0.8187578320503235
+        },
+        {
+          "id": "D05",
+          "lang": "uz",
+          "answerable": true,
+          "gold_docs": [
+            "PRD-01"
+          ],
+          "ranked_chunks": [
+            "ACC-01#1",
+            "ACC-01#2",
+            "FAQ-02#1",
+            "FAQ-01#1",
+            "CON-01#2",
+            "PRD-04#2",
+            "PRD-04#3",
+            "RET-03#3",
+            "ACC-02#2",
+            "RET-01#3"
+          ],
+          "own_top1": 0.7859584093093872,
+          "dense_top1": 0.7859584093093872
+        },
+        {
+          "id": "D06",
+          "lang": "uz",
+          "answerable": true,
+          "gold_docs": [
+            "PAY-03",
+            "PRD-03"
+          ],
+          "ranked_chunks": [
+            "PAY-03#3",
+            "SHIP-03#1",
+            "ACC-01#1",
+            "FAQ-02#1",
+            "SHIP-02#3",
+            "FAQ-01#2",
+            "SHIP-03#2",
+            "RET-03#3",
+            "PAY-03#2",
+            "RET-04#3"
+          ],
+          "own_top1": 0.7823911905288696,
+          "dense_top1": 0.7823911905288696
+        },
+        {
+          "id": "D07",
+          "lang": "en",
+          "answerable": false,
+          "gold_docs": [],
+          "ranked_chunks": [
+            "ACC-01#1",
+            "FAQ-01#1",
+            "SHIP-03#2",
+            "SHIP-03#3",
+            "RET-02#3",
+            "FAQ-02#1",
+            "FAQ-02#3",
+            "RET-03#3",
+            "SHIP-03#1",
+            "FAQ-01#2"
+          ],
+          "own_top1": 0.8148980140686035,
+          "dense_top1": 0.8148980140686035
+        },
+        {
+          "id": "D08",
+          "lang": "en",
+          "answerable": false,
+          "gold_docs": [],
+          "ranked_chunks": [
+            "ACC-01#1",
+            "PRD-05#2",
+            "FAQ-01#1",
+            "WAR-03#2",
+            "PRD-05#1",
+            "PRD-05#3",
+            "RET-01#3",
+            "ACC-01#2",
+            "WAR-02#1",
+            "FAQ-02#2"
+          ],
+          "own_top1": 0.8095807433128357,
+          "dense_top1": 0.8095807433128357
+        },
+        {
+          "id": "D09",
+          "lang": "ru",
+          "answerable": false,
+          "gold_docs": [],
+          "ranked_chunks": [
+            "ACC-01#1",
+            "FAQ-02#2",
+            "FAQ-02#3",
+            "FAQ-01#2",
+            "PAY-03#2",
+            "RET-04#3",
+            "FAQ-01#1",
+            "RET-03#3",
+            "ACC-02#1",
+            "FAQ-02#1"
+          ],
+          "own_top1": 0.7889516353607178,
+          "dense_top1": 0.7889516353607178
+        },
+        {
+          "id": "D10",
+          "lang": "uz",
+          "answerable": false,
+          "gold_docs": [],
+          "ranked_chunks": [
+            "ACC-01#1",
+            "WAR-02#1",
+            "PRD-03#3",
+            "FAQ-01#1",
+            "WAR-02#4",
+            "FAQ-02#1",
+            "FAQ-02#3",
+            "ACC-01#2",
+            "SHIP-03#1",
+            "FAQ-01#2"
+          ],
+          "own_top1": 0.7590681314468384,
+          "dense_top1": 0.7590681314468384
+        }
+      ]
+    },
+    "hybrid": {
+      "retrieval": {
+        "all": {
+          "n": 6,
+          "hit@1": 0.3333333333333333,
+          "hit@3": 0.6666666666666666,
+          "hit@5": 0.6666666666666666,
+          "mrr@10": 0.47222222222222227
+        },
+        "en": {
+          "n": 2,
+          "hit@1": 0.5,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr@10": 0.75
+        },
+        "ru": {
+          "n": 2,
+          "hit@1": 0.5,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr@10": 0.6666666666666666
+        },
+        "uz": {
+          "n": 2,
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 0.0,
+          "mrr@10": 0.0
+        }
+      },
+      "refusal_gate": {
+        "own_top1": {
+          "threshold": 0.03252247488101534,
+          "balanced_accuracy": 0.5833333333333334,
+          "answerable_passed": 0.16666666666666666,
+          "unanswerable_refused": 1.0
+        },
+        "dense_top1": {
+          "threshold": 0.8168279230594635,
+          "balanced_accuracy": 0.75,
+          "answerable_passed": 0.5,
+          "unanswerable_refused": 1.0
+        }
+      },
+      "questions": [
+        {
+          "id": "D01",
+          "lang": "en",
+          "answerable": true,
+          "gold_docs": [
+            "PRD-04"
+          ],
+          "ranked_chunks": [
+            "PRD-04#1",
+            "WAR-02#3",
+            "PRD-04#2",
+            "FAQ-01#1",
+            "RET-01#3",
+            "RET-02#1",
+            "PRD-04#3",
+            "FAQ-02#3",
+            "WAR-02#1",
+            "RET-01#1"
+          ],
+          "own_top1": 0.031054405392392875,
+          "dense_top1": 0.8683775067329407
+        },
+        {
+          "id": "D02",
+          "lang": "en",
+          "answerable": true,
+          "gold_docs": [
+            "FAQ-01"
+          ],
+          "ranked_chunks": [
+            "ACC-01#1",
+            "FAQ-01#1",
+            "FAQ-02#2",
+            "WAR-03#2",
+            "WAR-02#1",
+            "RET-01#3",
+            "FAQ-01#2",
+            "FAQ-02#3",
+            "WAR-02#4",
+            "PRD-05#2"
+          ],
+          "own_top1": 0.03278688524590164,
+          "dense_top1": 0.8406274318695068
+        },
+        {
+          "id": "D03",
+          "lang": "ru",
+          "answerable": true,
+          "gold_docs": [
+            "SHIP-04"
+          ],
+          "ranked_chunks": [
+            "WAR-02#1",
+            "RET-01#1",
+            "SHIP-04#1",
+            "WAR-01#1",
+            "FAQ-02#3",
+            "WAR-03#2",
+            "RET-01#3",
+            "PRD-03#3",
+            "WAR-02#3",
+            "PRD-04#3"
+          ],
+          "own_top1": 0.01639344262295082,
+          "dense_top1": 0.7956053018569946
+        },
+        {
+          "id": "D04",
+          "lang": "ru",
+          "answerable": true,
+          "gold_docs": [
+            "ACC-02"
+          ],
+          "ranked_chunks": [
+            "ACC-02#1",
+            "ACC-02#2",
+            "ACC-02#3",
+            "RET-03#3",
+            "ACC-01#1",
+            "FAQ-01#2",
+            "ORD-01#1",
+            "RET-04#3",
+            "FAQ-02#1",
+            "FAQ-02#3"
+          ],
+          "own_top1": 0.01639344262295082,
+          "dense_top1": 0.8187578320503235
+        },
+        {
+          "id": "D05",
+          "lang": "uz",
+          "answerable": true,
+          "gold_docs": [
+            "PRD-01"
+          ],
+          "ranked_chunks": [
+            "ACC-01#1",
+            "ACC-01#2",
+            "FAQ-02#1",
+            "FAQ-01#1",
+            "CON-01#2",
+            "PRD-04#2",
+            "PRD-04#3",
+            "RET-03#3",
+            "ACC-02#2",
+            "RET-01#3"
+          ],
+          "own_top1": 0.01639344262295082,
+          "dense_top1": 0.7859584093093872
+        },
+        {
+          "id": "D06",
+          "lang": "uz",
+          "answerable": true,
+          "gold_docs": [
+            "PAY-03",
+            "PRD-03"
+          ],
+          "ranked_chunks": [
+            "PAY-03#3",
+            "SHIP-03#1",
+            "ACC-01#1",
+            "FAQ-02#1",
+            "SHIP-02#3",
+            "FAQ-01#2",
+            "SHIP-03#2",
+            "RET-03#3",
+            "PAY-03#2",
+            "RET-04#3"
+          ],
+          "own_top1": 0.01639344262295082,
+          "dense_top1": 0.7823911905288696
+        },
+        {
+          "id": "D07",
+          "lang": "en",
+          "answerable": false,
+          "gold_docs": [],
+          "ranked_chunks": [
+            "FAQ-01#1",
+            "FAQ-01#2",
+            "FAQ-02#3",
+            "FAQ-02#1",
+            "FAQ-02#2",
+            "ACC-01#1",
+            "RET-03#3",
+            "SHIP-04#1",
+            "RET-02#3",
+            "SHIP-03#1"
+          ],
+          "own_top1": 0.03225806451612903,
+          "dense_top1": 0.8148980140686035
+        },
+        {
+          "id": "D08",
+          "lang": "en",
+          "answerable": false,
+          "gold_docs": [],
+          "ranked_chunks": [
+            "WAR-03#2",
+            "PRD-05#2",
+            "PRD-05#3",
+            "PRD-05#1",
+            "WAR-02#4",
+            "FAQ-01#1",
+            "PAY-01#2",
+            "RET-01#3",
+            "WAR-02#1",
+            "ACC-01#1"
+          ],
+          "own_top1": 0.03055037313432836,
+          "dense_top1": 0.8095807433128357
+        },
+        {
+          "id": "D09",
+          "lang": "ru",
+          "answerable": false,
+          "gold_docs": [],
+          "ranked_chunks": [
+            "ACC-01#1",
+            "FAQ-02#2",
+            "FAQ-02#3",
+            "FAQ-01#2",
+            "PAY-03#2",
+            "RET-04#3",
+            "FAQ-01#1",
+            "RET-03#3",
+            "ACC-02#1",
+            "FAQ-02#1"
+          ],
+          "own_top1": 0.01639344262295082,
+          "dense_top1": 0.7889516353607178
+        },
+        {
+          "id": "D10",
+          "lang": "uz",
+          "answerable": false,
+          "gold_docs": [],
+          "ranked_chunks": [
+            "ACC-01#1",
+            "WAR-02#1",
+            "PRD-03#3",
+            "FAQ-01#1",
+            "WAR-02#4",
+            "FAQ-02#1",
+            "FAQ-02#3",
+            "ACC-01#2",
+            "SHIP-03#1",
+            "FAQ-01#2"
+          ],
+          "own_top1": 0.01639344262295082,
+          "dense_top1": 0.7590681314468384
+        }
+      ]
+    }
+  }
+}

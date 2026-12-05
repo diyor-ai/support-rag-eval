@@ -1,0 +1,921 @@
+{
+  "ceilings": {
+    "dev": {
+      "all": {
+        "n": 6,
+        "needing": {
+          "1": 5,
+          "2": 1
+        },
+        "max hit@1": "5/6",
+        "max hit@3": "6/6",
+        "max hit@5": "6/6",
+        "max mrr@10": 0.917
+      },
+      "en": {
+        "n": 2,
+        "needing": {
+          "1": 2
+        },
+        "max hit@1": "2/2",
+        "max hit@3": "2/2",
+        "max hit@5": "2/2",
+        "max mrr@10": 1.0
+      },
+      "ru": {
+        "n": 2,
+        "needing": {
+          "1": 2
+        },
+        "max hit@1": "2/2",
+        "max hit@3": "2/2",
+        "max hit@5": "2/2",
+        "max mrr@10": 1.0
+      },
+      "uz": {
+        "n": 2,
+        "needing": {
+          "1": 1,
+          "2": 1
+        },
+        "max hit@1": "1/2",
+        "max hit@3": "2/2",
+        "max hit@5": "2/2",
+        "max mrr@10": 0.75
+      }
+    },
+    "test": {
+      "all": {
+        "n": 30,
+        "needing": {
+          "1": 18,
+          "2": 10,
+          "3": 2
+        },
+        "max hit@1": "18/30",
+        "max hit@3": "30/30",
+        "max hit@5": "30/30",
+        "max mrr@10": 0.789
+      },
+      "en": {
+        "n": 10,
+        "needing": {
+          "1": 6,
+          "2": 4
+        },
+        "max hit@1": "6/10",
+        "max hit@3": "10/10",
+        "max hit@5": "10/10",
+        "max mrr@10": 0.8
+      },
+      "ru": {
+        "n": 10,
+        "needing": {
+          "1": 6,
+          "2": 3,
+          "3": 1
+        },
+        "max hit@1": "6/10",
+        "max hit@3": "10/10",
+        "max hit@5": "10/10",
+        "max mrr@10": 0.783
+      },
+      "uz": {
+        "n": 10,
+        "needing": {
+          "1": 6,
+          "2": 3,
+          "3": 1
+        },
+        "max hit@1": "6/10",
+        "max hit@3": "10/10",
+        "max hit@5": "10/10",
+        "max mrr@10": 0.783
+      }
+    }
+  },
+  "answer_types": {
+    "dev": {
+      "all": {
+        "answerable": 6,
+        "No": 2,
+        "Yes": 1,
+        "open": 3
+      },
+      "en": {
+        "answerable": 2,
+        "No": 1,
+        "Yes": 0,
+        "open": 1
+      },
+      "ru": {
+        "answerable": 2,
+        "No": 0,
+        "Yes": 1,
+        "open": 1
+      },
+      "uz": {
+        "answerable": 2,
+        "No": 1,
+        "Yes": 0,
+        "open": 1
+      }
+    },
+    "test": {
+      "all": {
+        "answerable": 30,
+        "No": 10,
+        "Yes": 10,
+        "open": 10
+      },
+      "en": {
+        "answerable": 10,
+        "No": 4,
+        "Yes": 2,
+        "open": 4
+      },
+      "ru": {
+        "answerable": 10,
+        "No": 2,
+        "Yes": 3,
+        "open": 5
+      },
+      "uz": {
+        "answerable": 10,
+        "No": 4,
+        "Yes": 5,
+        "open": 1
+      }
+    }
+  },
+  "split": "dev",
+  "chunks": {
+    "count": 83,
+    "max_tokens_observed": 300
+  },
+  "translations": {
+    "D01": {
+      "lang": "en",
+      "question": "I've just opened my mattress topper. How soon can I sleep on it?",
+      "query": "mattress topper unpacking time before first use"
+    },
+    "D02": {
+      "lang": "en",
+      "question": "I ordered a lamp ten minutes ago and forgot the iron. Can you put it into the same order?",
+      "query": "add iron to existing order after placing order"
+    },
+    "D03": {
+      "lang": "ru",
+      "question": "Коробку привезли помятой, и внутри что-то сломано. До какого срока нужно вам об этом сообщить?",
+      "query": "Damaged package delivered with broken item inside: deadline to report damage"
+    },
+    "D04": {
+      "lang": "ru",
+      "question": "Все мои заказы уже доставлены, и открытых возвратов нет. Могу я сейчас удалить аккаунт?",
+      "query": "delete account after all orders delivered and no open returns"
+    },
+    "D05": {
+      "lang": "uz",
+      "question": "Yangi choynakni birinchi marta ishlatishdan oldin nima qilishim kerak?",
+      "query": "How to prepare a new teapot before first use"
+    },
+    "D06": {
+      "lang": "uz",
+      "question": "Karavotni uyga kelganda naqd pulga olsam bo'ladimi?",
+      "query": "Uzbek: \"Can I pay cash when the wardrobe is delivered to my home?\" (karavot = bed, not wardrobe). \"Karavot\" means bed. So: \"Can"
+    },
+    "D07": {
+      "lang": "en",
+      "question": "Do I collect any reward points when I shop with you?",
+      "query": "reward points earning on purchases"
+    },
+    "D08": {
+      "lang": "en",
+      "question": "Could you wrap the lamp as a present and add a handwritten card?",
+      "query": "gift wrapping and handwritten card option for lamp order"
+    },
+    "D09": {
+      "lang": "ru",
+      "question": "Покупаю для своей фирмы. Выставите ли вы счёт-фактуру с налоговым номером нашей компании?",
+      "query": "Invoice with company tax ID for business purchase"
+    },
+    "D10": {
+      "lang": "uz",
+      "question": "Talabalar uchun chegirma bormi?",
+      "query": "Student discount available?"
+    }
+  },
+  "configs": {
+    "a_dense_original": {
+      "retrieval": {
+        "all": {
+          "n": 6,
+          "hit@1": 0.3333333333333333,
+          "hit@3": 0.6666666666666666,
+          "hit@5": 0.6666666666666666,
+          "mrr@10": 0.4444444444444444
+        },
+        "en": {
+          "n": 2,
+          "hit@1": 0.5,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr@10": 0.6666666666666666
+        },
+        "ru": {
+          "n": 2,
+          "hit@1": 0.5,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr@10": 0.6666666666666666
+        },
+        "uz": {
+          "n": 2,
+          "hit@1": 0.0,
+          "hit@3": 0.0,
+          "hit@5": 0.0,
+          "mrr@10": 0.0
+        }
+      },
+      "questions": [
+        {
+          "id": "D01",
+          "lang": "en",
+          "answerable": true,
+          "gold_docs": [
+            "PRD-04"
+          ],
+          "query": "I've just opened my mattress topper. How soon can I sleep on it?",
+          "ranked_chunks": [
+            "PRD-04#3",
+            "PRD-04#1",
+            "PRD-04#2",
+            "WAR-02#3",
+            "WAR-02#1",
+            "RET-01#3",
+            "RET-02#1",
+            "RET-01#1",
+            "ACC-01#1",
+            "FAQ-01#1"
+          ]
+        },
+        {
+          "id": "D02",
+          "lang": "en",
+          "answerable": true,
+          "gold_docs": [
+            "FAQ-01"
+          ],
+          "query": "I ordered a lamp ten minutes ago and forgot the iron. Can you put it into the same order?",
+          "ranked_chunks": [
+            "ACC-01#1",
+            "RET-01#3",
+            "FAQ-01#1",
+            "WAR-02#1",
+            "PRD-02#4",
+            "RET-01#1",
+            "FAQ-02#2",
+            "WAR-03#2",
+            "WAR-02#4",
+            "PRD-02#2"
+          ]
+        },
+        {
+          "id": "D03",
+          "lang": "ru",
+          "answerable": true,
+          "gold_docs": [
+            "SHIP-04"
+          ],
+          "query": "Коробку привезли помятой, и внутри что-то сломано. До какого срока нужно вам об этом сообщить?",
+          "ranked_chunks": [
+            "WAR-02#1",
+            "RET-01#1",
+            "SHIP-04#1",
+            "WAR-01#1",
+            "FAQ-02#3",
+            "WAR-03#2",
+            "RET-01#3",
+            "PRD-03#3",
+            "WAR-02#3",
+            "PRD-04#3"
+          ]
+        },
+        {
+          "id": "D04",
+          "lang": "ru",
+          "answerable": true,
+          "gold_docs": [
+            "ACC-02"
+          ],
+          "query": "Все мои заказы уже доставлены, и открытых возвратов нет. Могу я сейчас удалить аккаунт?",
+          "ranked_chunks": [
+            "ACC-02#1",
+            "ACC-02#2",
+            "ACC-02#3",
+            "RET-03#3",
+            "ACC-01#1",
+            "FAQ-01#2",
+            "ORD-01#1",
+            "RET-04#3",
+            "FAQ-02#1",
+            "FAQ-02#3"
+          ]
+        },
+        {
+          "id": "D05",
+          "lang": "uz",
+          "answerable": true,
+          "gold_docs": [
+            "PRD-01"
+          ],
+          "query": "Yangi choynakni birinchi marta ishlatishdan oldin nima qilishim kerak?",
+          "ranked_chunks": [
+            "ACC-01#1",
+            "ACC-01#2",
+            "FAQ-02#1",
+            "FAQ-01#1",
+            "CON-01#2",
+            "PRD-04#2",
+            "PRD-04#3",
+            "RET-03#3",
+            "ACC-02#2",
+            "RET-01#3"
+          ]
+        },
+        {
+          "id": "D06",
+          "lang": "uz",
+          "answerable": true,
+          "gold_docs": [
+            "PAY-03",
+            "PRD-03"
+          ],
+          "query": "Karavotni uyga kelganda naqd pulga olsam bo'ladimi?",
+          "ranked_chunks": [
+            "PAY-03#3",
+            "SHIP-03#1",
+            "ACC-01#1",
+            "FAQ-02#1",
+            "SHIP-02#3",
+            "FAQ-01#2",
+            "SHIP-03#2",
+            "RET-03#3",
+            "PAY-03#2",
+            "RET-04#3"
+          ]
+        },
+        {
+          "id": "D07",
+          "lang": "en",
+          "answerable": false,
+          "gold_docs": [],
+          "query": "Do I collect any reward points when I shop with you?",
+          "ranked_chunks": [
+            "ACC-01#1",
+            "FAQ-01#1",
+            "SHIP-03#2",
+            "SHIP-03#3",
+            "RET-02#3",
+            "FAQ-02#1",
+            "FAQ-02#3",
+            "RET-03#3",
+            "SHIP-03#1",
+            "FAQ-01#2"
+          ]
+        },
+        {
+          "id": "D08",
+          "lang": "en",
+          "answerable": false,
+          "gold_docs": [],
+          "query": "Could you wrap the lamp as a present and add a handwritten card?",
+          "ranked_chunks": [
+            "ACC-01#1",
+            "PRD-05#2",
+            "FAQ-01#1",
+            "WAR-03#2",
+            "PRD-05#1",
+            "PRD-05#3",
+            "RET-01#3",
+            "ACC-01#2",
+            "WAR-02#1",
+            "FAQ-02#2"
+          ]
+        },
+        {
+          "id": "D09",
+          "lang": "ru",
+          "answerable": false,
+          "gold_docs": [],
+          "query": "Покупаю для своей фирмы. Выставите ли вы счёт-фактуру с налоговым номером нашей компании?",
+          "ranked_chunks": [
+            "ACC-01#1",
+            "FAQ-02#2",
+            "FAQ-02#3",
+            "FAQ-01#2",
+            "PAY-03#2",
+            "RET-04#3",
+            "FAQ-01#1",
+            "RET-03#3",
+            "ACC-02#1",
+            "FAQ-02#1"
+          ]
+        },
+        {
+          "id": "D10",
+          "lang": "uz",
+          "answerable": false,
+          "gold_docs": [],
+          "query": "Talabalar uchun chegirma bormi?",
+          "ranked_chunks": [
+            "ACC-01#1",
+            "WAR-02#1",
+            "PRD-03#3",
+            "FAQ-01#1",
+            "WAR-02#4",
+            "FAQ-02#1",
+            "FAQ-02#3",
+            "ACC-01#2",
+            "SHIP-03#1",
+            "FAQ-01#2"
+          ]
+        }
+      ]
+    },
+    "b_hybrid_translated": {
+      "retrieval": {
+        "all": {
+          "n": 6,
+          "hit@1": 0.6666666666666666,
+          "hit@3": 0.8333333333333334,
+          "hit@5": 0.8333333333333334,
+          "mrr@10": 0.75
+        },
+        "en": {
+          "n": 2,
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr@10": 1.0
+        },
+        "ru": {
+          "n": 2,
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr@10": 1.0
+        },
+        "uz": {
+          "n": 2,
+          "hit@1": 0.0,
+          "hit@3": 0.5,
+          "hit@5": 0.5,
+          "mrr@10": 0.25
+        }
+      },
+      "questions": [
+        {
+          "id": "D01",
+          "lang": "en",
+          "answerable": true,
+          "gold_docs": [
+            "PRD-04"
+          ],
+          "query": "mattress topper unpacking time before first use",
+          "ranked_chunks": [
+            "PRD-04#1",
+            "PRD-04#2",
+            "PRD-04#3",
+            "WAR-02#3",
+            "RET-01#3",
+            "RET-02#1",
+            "WAR-02#1",
+            "PRD-03#1",
+            "RET-01#1",
+            "FAQ-01#1"
+          ]
+        },
+        {
+          "id": "D02",
+          "lang": "en",
+          "answerable": true,
+          "gold_docs": [
+            "FAQ-01"
+          ],
+          "query": "add iron to existing order after placing order",
+          "ranked_chunks": [
+            "FAQ-01#1",
+            "ACC-02#2",
+            "PRD-02#4",
+            "PRD-02#3",
+            "PRD-02#2",
+            "RET-03#2",
+            "PAY-02#1",
+            "WAR-03#2",
+            "ACC-01#1",
+            "ORD-01#3"
+          ]
+        },
+        {
+          "id": "D03",
+          "lang": "ru",
+          "answerable": true,
+          "gold_docs": [
+            "SHIP-04"
+          ],
+          "query": "Damaged package delivered with broken item inside: deadline to report damage",
+          "ranked_chunks": [
+            "SHIP-04#1",
+            "SHIP-04#3",
+            "RET-03#2",
+            "SHIP-04#2",
+            "RET-02#4",
+            "RET-03#3",
+            "WAR-03#2",
+            "CON-01#2",
+            "RET-04#1",
+            "RET-01#3"
+          ]
+        },
+        {
+          "id": "D04",
+          "lang": "ru",
+          "answerable": true,
+          "gold_docs": [
+            "ACC-02"
+          ],
+          "query": "delete account after all orders delivered and no open returns",
+          "ranked_chunks": [
+            "ACC-02#2",
+            "ACC-01#1",
+            "ACC-02#1",
+            "ORD-01#1",
+            "ORD-01#3",
+            "ACC-02#3",
+            "RET-04#4",
+            "RET-03#2",
+            "SHIP-04#1",
+            "SHIP-04#2"
+          ]
+        },
+        {
+          "id": "D05",
+          "lang": "uz",
+          "answerable": true,
+          "gold_docs": [
+            "PRD-01"
+          ],
+          "query": "How to prepare a new teapot before first use",
+          "ranked_chunks": [
+            "PRD-02#2",
+            "PRD-01#1",
+            "PRD-04#3",
+            "ACC-01#2",
+            "RET-03#2",
+            "ACC-02#2",
+            "WAR-02#3",
+            "ACC-01#3",
+            "PRD-05#2",
+            "PAY-03#3"
+          ]
+        },
+        {
+          "id": "D06",
+          "lang": "uz",
+          "answerable": true,
+          "gold_docs": [
+            "PAY-03",
+            "PRD-03"
+          ],
+          "query": "Uzbek: \"Can I pay cash when the wardrobe is delivered to my home?\" (karavot = bed, not wardrobe). \"Karavot\" means bed. So: \"Can",
+          "ranked_chunks": [
+            "PAY-03#3",
+            "FAQ-01#1",
+            "FAQ-01#2",
+            "FAQ-02#2",
+            "SHIP-03#1",
+            "PAY-01#1",
+            "FAQ-02#3",
+            "FAQ-02#1",
+            "SHIP-03#3",
+            "PAY-03#2"
+          ]
+        },
+        {
+          "id": "D07",
+          "lang": "en",
+          "answerable": false,
+          "gold_docs": [],
+          "query": "reward points earning on purchases",
+          "ranked_chunks": [
+            "PAY-03#3",
+            "RET-04#1",
+            "RET-01#2",
+            "RET-03#3",
+            "RET-02#3",
+            "PAY-01#1",
+            "PAY-03#1",
+            "SHIP-02#3",
+            "RET-04#2",
+            "PAY-02#2"
+          ]
+        },
+        {
+          "id": "D08",
+          "lang": "en",
+          "answerable": false,
+          "gold_docs": [],
+          "query": "gift wrapping and handwritten card option for lamp order",
+          "ranked_chunks": [
+            "SHIP-02#2",
+            "PAY-01#2",
+            "PAY-01#1",
+            "PRD-05#1",
+            "FAQ-01#2",
+            "WAR-02#4",
+            "WAR-03#2",
+            "PAY-03#2",
+            "PRD-05#2",
+            "FAQ-01#1"
+          ]
+        },
+        {
+          "id": "D09",
+          "lang": "ru",
+          "answerable": false,
+          "gold_docs": [],
+          "query": "Invoice with company tax ID for business purchase",
+          "ranked_chunks": [
+            "RET-02#4",
+            "ACC-01#1",
+            "FAQ-01#3",
+            "FAQ-02#3",
+            "WAR-01#3",
+            "FAQ-02#1",
+            "RET-04#4",
+            "RET-03#3",
+            "CON-01#2",
+            "PAY-03#3"
+          ]
+        },
+        {
+          "id": "D10",
+          "lang": "uz",
+          "answerable": false,
+          "gold_docs": [],
+          "query": "Student discount available?",
+          "ranked_chunks": [
+            "SHIP-03#1",
+            "PAY-03#2",
+            "SHIP-01#1",
+            "ORD-01#3",
+            "PAY-03#1",
+            "PRD-02#1",
+            "PRD-02#3",
+            "ACC-01#1",
+            "FAQ-01#1",
+            "RET-03#3"
+          ]
+        }
+      ]
+    },
+    "c_dense_translated": {
+      "retrieval": {
+        "all": {
+          "n": 6,
+          "hit@1": 0.6666666666666666,
+          "hit@3": 0.8333333333333334,
+          "hit@5": 0.8333333333333334,
+          "mrr@10": 0.75
+        },
+        "en": {
+          "n": 2,
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr@10": 1.0
+        },
+        "ru": {
+          "n": 2,
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr@10": 1.0
+        },
+        "uz": {
+          "n": 2,
+          "hit@1": 0.0,
+          "hit@3": 0.5,
+          "hit@5": 0.5,
+          "mrr@10": 0.25
+        }
+      },
+      "questions": [
+        {
+          "id": "D01",
+          "lang": "en",
+          "answerable": true,
+          "gold_docs": [
+            "PRD-04"
+          ],
+          "query": "mattress topper unpacking time before first use",
+          "ranked_chunks": [
+            "PRD-04#1",
+            "PRD-04#2",
+            "PRD-04#3",
+            "WAR-02#3",
+            "RET-02#1",
+            "RET-01#3",
+            "WAR-02#1",
+            "ACC-01#1",
+            "RET-01#1",
+            "FAQ-01#1"
+          ]
+        },
+        {
+          "id": "D02",
+          "lang": "en",
+          "answerable": true,
+          "gold_docs": [
+            "FAQ-01"
+          ],
+          "query": "add iron to existing order after placing order",
+          "ranked_chunks": [
+            "FAQ-01#1",
+            "ACC-01#1",
+            "ACC-02#2",
+            "FAQ-01#2",
+            "ORD-01#3",
+            "RET-03#2",
+            "PRD-02#4",
+            "PAY-02#1",
+            "CON-01#2",
+            "FAQ-02#2"
+          ]
+        },
+        {
+          "id": "D03",
+          "lang": "ru",
+          "answerable": true,
+          "gold_docs": [
+            "SHIP-04"
+          ],
+          "query": "Damaged package delivered with broken item inside: deadline to report damage",
+          "ranked_chunks": [
+            "SHIP-04#1",
+            "SHIP-04#3",
+            "FAQ-02#3",
+            "RET-03#2",
+            "SHIP-04#2",
+            "RET-02#4",
+            "FAQ-02#2",
+            "RET-04#1",
+            "FAQ-01#1",
+            "WAR-03#1"
+          ]
+        },
+        {
+          "id": "D04",
+          "lang": "ru",
+          "answerable": true,
+          "gold_docs": [
+            "ACC-02"
+          ],
+          "query": "delete account after all orders delivered and no open returns",
+          "ranked_chunks": [
+            "ACC-02#2",
+            "ACC-02#3",
+            "ACC-02#1",
+            "ACC-01#1",
+            "FAQ-01#2",
+            "RET-04#4",
+            "ORD-01#1",
+            "ORD-01#3",
+            "ORD-01#2",
+            "RET-03#3"
+          ]
+        },
+        {
+          "id": "D05",
+          "lang": "uz",
+          "answerable": true,
+          "gold_docs": [
+            "PRD-01"
+          ],
+          "query": "How to prepare a new teapot before first use",
+          "ranked_chunks": [
+            "PRD-02#2",
+            "PRD-01#2",
+            "PRD-05#2",
+            "PRD-04#2",
+            "ACC-01#1",
+            "PRD-02#3",
+            "WAR-03#2",
+            "CON-01#2",
+            "ACC-01#2",
+            "PRD-01#1"
+          ]
+        },
+        {
+          "id": "D06",
+          "lang": "uz",
+          "answerable": true,
+          "gold_docs": [
+            "PAY-03",
+            "PRD-03"
+          ],
+          "query": "Uzbek: \"Can I pay cash when the wardrobe is delivered to my home?\" (karavot = bed, not wardrobe). \"Karavot\" means bed. So: \"Can",
+          "ranked_chunks": [
+            "SHIP-03#1",
+            "PAY-03#3",
+            "FAQ-01#1",
+            "PAY-01#1",
+            "ACC-01#1",
+            "PAY-03#2",
+            "FAQ-02#2",
+            "FAQ-01#2",
+            "PAY-02#2",
+            "RET-01#3"
+          ]
+        },
+        {
+          "id": "D07",
+          "lang": "en",
+          "answerable": false,
+          "gold_docs": [],
+          "query": "reward points earning on purchases",
+          "ranked_chunks": [
+            "ACC-01#1",
+            "FAQ-01#1",
+            "RET-04#3",
+            "RET-03#3",
+            "FAQ-01#2",
+            "FAQ-02#3",
+            "SHIP-03#3",
+            "SHIP-03#2",
+            "RET-01#3",
+            "RET-01#2"
+          ]
+        },
+        {
+          "id": "D08",
+          "lang": "en",
+          "answerable": false,
+          "gold_docs": [],
+          "query": "gift wrapping and handwritten card option for lamp order",
+          "ranked_chunks": [
+            "ACC-01#1",
+            "FAQ-01#1",
+            "CON-01#2",
+            "FAQ-01#2",
+            "FAQ-02#2",
+            "SHIP-02#2",
+            "PAY-01#2",
+            "ACC-02#2",
+            "WAR-03#2",
+            "RET-01#3"
+          ]
+        },
+        {
+          "id": "D09",
+          "lang": "ru",
+          "answerable": false,
+          "gold_docs": [],
+          "query": "Invoice with company tax ID for business purchase",
+          "ranked_chunks": [
+            "ACC-01#1",
+            "FAQ-01#2",
+            "FAQ-01#1",
+            "FAQ-02#1",
+            "CON-01#2",
+            "ACC-02#2",
+            "FAQ-02#2",
+            "RET-02#4",
+            "FAQ-02#3",
+            "PAY-03#2"
+          ]
+        },
+        {
+          "id": "D10",
+          "lang": "uz",
+          "answerable": false,
+          "gold_docs": [],
+          "query": "Student discount available?",
+          "ranked_chunks": [
+            "ACC-01#1",
+            "FAQ-01#1",
+            "SHIP-03#1",
+            "RET-03#3",
+            "SHIP-02#3",
+            "PAY-03#3",
+            "ACC-02#1",
+            "ACC-02#2",
+            "FAQ-01#2",
+            "SHIP-01#1"
+          ]
+        }
+      ]
+    }
+  }
+}
