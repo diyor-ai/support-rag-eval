@@ -156,15 +156,21 @@ def manual_sample(rows: list[dict]) -> list[dict]:
     return pick
 
 
-def export_manual(rows: list[dict], path: Path) -> None:
+def export_manual(rows: list[dict], path: Path, judge_path: Path) -> None:
+    """Blind sheet for the author (no judge output) + a separate file with the judge's verdicts."""
     import csv
+    sample = manual_sample(rows)
     with path.open("w", encoding="utf-8", newline="") as f:
         w = csv.writer(f)
-        w.writerow(["id", "lang", "answerable", "question", "gold_answer", "answer", "cited_docs",
-                    "judge_verdict", "judge_reason", "author_verdict"])
-        for r in manual_sample(rows):
+        w.writerow(["id", "lang", "answerable", "question", "gold_answer", "answer", "cited_docs", "author_verdict"])
+        for r in sample:
             w.writerow([r["id"], r["lang"], r["answerable"], r["question"], r["gold_answer"] or "", r["answer"],
-                        " ".join(r["cited_docs"]), r["verdict"], r["judge_reason"], ""])
+                        " ".join(r["cited_docs"]), ""])
+    with judge_path.open("w", encoding="utf-8", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["id", "judge_verdict", "judge_reason"])
+        for r in sample:
+            w.writerow([r["id"], r["verdict"], r["judge_reason"]])
 
 
 def main() -> int:
@@ -197,7 +203,7 @@ def main() -> int:
     out = args.out or ROOT / "results" / f"{args.split}_generation_{args.config}.json"
     out.write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     if args.manual_csv:
-        export_manual(rows, args.manual_csv)
+        export_manual(rows, args.manual_csv, ROOT / "results" / f"manual_check_judge_{args.split}.csv")
     print(f"wrote {out.relative_to(ROOT)}")
     return 0
 

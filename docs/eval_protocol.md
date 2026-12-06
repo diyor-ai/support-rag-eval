@@ -1,9 +1,8 @@
-# Evaluation protocol (DRAFT, not frozen)
+# Evaluation protocol (frozen by tag `pre-test-freeze`)
 
-**Status: DRAFT. Not tagged.** The git tag `pre-test-freeze` does not exist yet and the test set has not
-been touched by any Stage 3 code (`tools/run_generation.py` and `tools/eval_retrieval.py` refuse
-`--split test` without that tag). Sections 1-2 are copied from `docs/eval_metrics_draft.md` without change
-except the numbers marked "recompute"; sections 3-9 are new.
+**Status: frozen.** Committed and tagged `pre-test-freeze` before the test set is run. The test set is
+run once (section 7). `tools/run_generation.py` and `tools/eval_retrieval.py` refuse `--split test` without
+that tag. Sections 1-2 are copied from `docs/eval_metrics_draft.md`; sections 0 and 3-9 are new.
 
 ## 0. Pipeline and configurations
 
@@ -57,7 +56,7 @@ All four are reported overall and per language (EN, RU, UZ).
 
 A chunk belongs to one document, so a question that needs two or three documents can never score on
 hit@1, and its best reciprocal rank is 1/2 or 1/3. The protocol states these ceilings and every
-results table prints them. For the current drafts:
+results table prints them. For the frozen files:
 
 | set | questions | needing 1 / 2 / 3 docs | max hit@1 | max hit@3 | max hit@5 | max MRR@10 |
 |---|---:|---|---:|---:|---:|---:|
@@ -67,7 +66,7 @@ results table prints them. For the current drafts:
 | test, UZ | 10 | 6 / 3 / 1 | 6/10 | 10/10 | 10/10 | 0.783 |
 | dev | 6 | 5 / 1 / 0 | 5/6 | 6/6 | 6/6 | 0.917 |
 
-These numbers are **recomputed from the frozen question files** by `tools/eval_retrieval.py --ceilings-only` and printed in every results table (the values above were taken from the drafts).
+These numbers are **recomputed from the frozen question files** by `tools/eval_retrieval.py --ceilings-only` and printed in every results table (checked: the values above match the frozen files).
 
 ### Known weakness: credit is per document
 
@@ -90,7 +89,7 @@ An answerable question is **yes/no-type** if its `gold_answer` begins with the w
 and **open-type** otherwise. The results state how many gold answers are "No", "Yes" and open, and
 report answer correctness **separately** for yes/no-type and open-type questions.
 
-For the current drafts:
+For the frozen files:
 
 | set | answerable | "No" | "Yes" | open |
 |---|---:|---:|---:|---:|
@@ -169,8 +168,8 @@ Output exactly one JSON object and nothing else: {"verdict": "correct_refusal" |
 
 **Source correctness** is computed by code, not by the LLM: for an answerable question it is true if for
 **every** required fact, at least one cited document is in the acceptable set of that fact (`gold_docs[i]`
-plus `alt_docs`), i.e. a cited document contains the needed fact. It is not defined for unanswerable
-questions. Citing extra documents is not penalised here (one dev refusal cited 5 documents), so this metric
+plus `alt_docs`), i.e. a cited document contains the needed fact. It is **not defined for unanswerable
+questions: refusals are excluded from source correctness** (n = 30 answerable questions, 10 per language). Citing extra documents is not penalised here (one dev refusal cited 5 documents), so this metric
 shows whether the needed source was cited, not whether the citations are tidy.
 
 ## 5. Reported results
@@ -201,16 +200,18 @@ ablation, plus config (c) retrieval metrics. For every table, n and the structur
 
 No per-language conclusion is drawn from a difference smaller than the interval widths.
 
-## 6. Manual check of the judge
+## 6. Manual check of the judge (blind)
 
-After the test run, `tools/run_generation.py --manual-csv eval/manual_check.csv` exports **12 test answers**:
-per language 3 answerable + 1 unanswerable (4 per language; 9 answerable, 3 unanswerable), chosen by a
-seeded hash (`sha256("20261206" + id)`, lowest first), not by looking at results. The CSV holds question,
-reference answer, model answer, cited docs, the judge's verdict and reason, and an empty `author_verdict`
-column. The author grades blind to the judge column if wanted, using the same rubrics. We report
-**agreement** = share of the 12 where the author's verdict equals the judge's (3-level for answerable,
-2-level for unanswerable) and list every disagreement. Official scores are the judge's; disagreements are
-reported, not used to rescore, and 12 items can only show gross problems, not a small bias.
+After the test run, `tools/run_generation.py --manual-csv eval/manual_check.csv` exports **12 test answers**
+of the primary config (b): per language 3 answerable + 1 unanswerable (4 per language; 9 answerable, 3
+unanswerable), chosen by a seeded hash (`sha256("20261206" + id)`, lowest first), not by looking at results.
+`eval/manual_check.csv` holds question, reference answer, model answer, cited docs and an empty
+`author_verdict` column. It does **not** contain the judge's verdict or reason: those are written to a
+separate file (`results/manual_check_judge_test.csv`), which the author does not open before grading. The
+author grades with the same rubrics (3-level for answerable, 2-level for unanswerable). Only afterwards is
+**agreement** computed = share of the 12 where the author's verdict equals the judge's, with every
+disagreement listed. Official scores are the judge's; disagreements are reported, not used to rescore, and 12
+items can only show gross problems, not a small bias. Until the author has graded, agreement is "pending".
 
 ## 7. Determinism and reruns
 
