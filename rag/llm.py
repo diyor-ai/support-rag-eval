@@ -57,6 +57,7 @@ def call(messages: list[dict], system: str = "", max_tokens: int = 256,
     with LOG_PATH.open("a", encoding="utf-8") as f:
         f.write(json.dumps({"ts": time.strftime("%Y-%m-%dT%H:%M:%S"), "purpose": purpose,
                             "model": model, "cached": result["cached"], "status": result["status"],
+                            "latency_s": result.get("latency_s"),
                             "input_tokens": result["input_tokens"],
                             "output_tokens": result["output_tokens"],
                             **({"error": result.get("error"),
@@ -66,6 +67,7 @@ def call(messages: list[dict], system: str = "", max_tokens: int = 256,
 
 
 def _post(body: dict) -> dict:
+    t0 = time.perf_counter()
     req = urllib.request.Request(
         URL, data=json.dumps(body).encode(), method="POST",
         headers={"x-api-key": api_key(), "anthropic-version": "2023-06-01",
@@ -82,7 +84,7 @@ def _post(body: dict) -> dict:
             pass
     text = "".join(b.get("text", "") for b in data.get("content", []) if b.get("type") == "text")
     usage = data.get("usage", {})
-    out = {"status": status, "text": text, "input_tokens": usage.get("input_tokens", 0),
+    out = {"status": status, "latency_s": round(time.perf_counter() - t0, 3), "text": text, "input_tokens": usage.get("input_tokens", 0),
            "output_tokens": usage.get("output_tokens", 0)}
     if status != 200:
         err_obj = data.get("error") or {}

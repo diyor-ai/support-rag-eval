@@ -1,0 +1,686 @@
+{
+  "split": "dev",
+  "config": "b",
+  "top_k": 5,
+  "summary": {
+    "all": {
+      "correct": {
+        "k": 5,
+        "n": 6,
+        "rate": 0.833,
+        "wilson95": [
+          0.436,
+          0.97
+        ]
+      },
+      "correct_or_partial": {
+        "k": 5,
+        "n": 6,
+        "rate": 0.833,
+        "wilson95": [
+          0.436,
+          0.97
+        ]
+      },
+      "source_correct": {
+        "k": 5,
+        "n": 6,
+        "rate": 0.833,
+        "wilson95": [
+          0.436,
+          0.97
+        ]
+      },
+      "yes_no_correct": {
+        "k": 2,
+        "n": 3,
+        "rate": 0.667,
+        "wilson95": [
+          0.208,
+          0.939
+        ]
+      },
+      "open_correct": {
+        "k": 3,
+        "n": 3,
+        "rate": 1.0,
+        "wilson95": [
+          0.438,
+          1.0
+        ]
+      },
+      "refusal_correct": {
+        "k": 4,
+        "n": 4,
+        "rate": 1.0,
+        "wilson95": [
+          0.51,
+          1.0
+        ]
+      },
+      "wrong_answer_on_unanswerable": {
+        "k": 0,
+        "n": 4,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.49
+        ]
+      },
+      "false_refusal_on_answerable": {
+        "k": 0,
+        "n": 6,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.39
+        ]
+      },
+      "unscored": 0
+    },
+    "en": {
+      "correct": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0,
+        "wilson95": [
+          0.342,
+          1.0
+        ]
+      },
+      "correct_or_partial": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0,
+        "wilson95": [
+          0.342,
+          1.0
+        ]
+      },
+      "source_correct": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0,
+        "wilson95": [
+          0.342,
+          1.0
+        ]
+      },
+      "yes_no_correct": {
+        "k": 1,
+        "n": 1,
+        "rate": 1.0,
+        "wilson95": [
+          0.207,
+          1.0
+        ]
+      },
+      "open_correct": {
+        "k": 1,
+        "n": 1,
+        "rate": 1.0,
+        "wilson95": [
+          0.207,
+          1.0
+        ]
+      },
+      "refusal_correct": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0,
+        "wilson95": [
+          0.342,
+          1.0
+        ]
+      },
+      "wrong_answer_on_unanswerable": {
+        "k": 0,
+        "n": 2,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.658
+        ]
+      },
+      "false_refusal_on_answerable": {
+        "k": 0,
+        "n": 2,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.658
+        ]
+      },
+      "unscored": 0
+    },
+    "ru": {
+      "correct": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0,
+        "wilson95": [
+          0.342,
+          1.0
+        ]
+      },
+      "correct_or_partial": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0,
+        "wilson95": [
+          0.342,
+          1.0
+        ]
+      },
+      "source_correct": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0,
+        "wilson95": [
+          0.342,
+          1.0
+        ]
+      },
+      "yes_no_correct": {
+        "k": 1,
+        "n": 1,
+        "rate": 1.0,
+        "wilson95": [
+          0.207,
+          1.0
+        ]
+      },
+      "open_correct": {
+        "k": 1,
+        "n": 1,
+        "rate": 1.0,
+        "wilson95": [
+          0.207,
+          1.0
+        ]
+      },
+      "refusal_correct": {
+        "k": 1,
+        "n": 1,
+        "rate": 1.0,
+        "wilson95": [
+          0.207,
+          1.0
+        ]
+      },
+      "wrong_answer_on_unanswerable": {
+        "k": 0,
+        "n": 1,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.793
+        ]
+      },
+      "false_refusal_on_answerable": {
+        "k": 0,
+        "n": 2,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.658
+        ]
+      },
+      "unscored": 0
+    },
+    "uz": {
+      "correct": {
+        "k": 1,
+        "n": 2,
+        "rate": 0.5,
+        "wilson95": [
+          0.095,
+          0.905
+        ]
+      },
+      "correct_or_partial": {
+        "k": 1,
+        "n": 2,
+        "rate": 0.5,
+        "wilson95": [
+          0.095,
+          0.905
+        ]
+      },
+      "source_correct": {
+        "k": 1,
+        "n": 2,
+        "rate": 0.5,
+        "wilson95": [
+          0.095,
+          0.905
+        ]
+      },
+      "yes_no_correct": {
+        "k": 0,
+        "n": 1,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.793
+        ]
+      },
+      "open_correct": {
+        "k": 1,
+        "n": 1,
+        "rate": 1.0,
+        "wilson95": [
+          0.207,
+          1.0
+        ]
+      },
+      "refusal_correct": {
+        "k": 1,
+        "n": 1,
+        "rate": 1.0,
+        "wilson95": [
+          0.207,
+          1.0
+        ]
+      },
+      "wrong_answer_on_unanswerable": {
+        "k": 0,
+        "n": 1,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.793
+        ]
+      },
+      "false_refusal_on_answerable": {
+        "k": 0,
+        "n": 2,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.658
+        ]
+      },
+      "unscored": 0
+    },
+    "latency_s": {
+      "median": 2.602,
+      "max": 5.83
+    },
+    "cost_usd": {
+      "total": 0.00538,
+      "per_query_mean": 0.000538,
+      "input_tokens_mean": 2901.2,
+      "output_tokens_mean": 496.6
+    }
+  },
+  "spent_usd_real_total": 0.01027,
+  "questions": [
+    {
+      "id": "D01",
+      "lang": "en",
+      "answerable": true,
+      "type": "open",
+      "question": "I've just opened my mattress topper. How soon can I sleep on it?",
+      "gold_answer": "After letting it expand for 48 hours.",
+      "gold_docs": [
+        "PRD-04"
+      ],
+      "query": "mattress topper unpacking time before first use",
+      "translation_fallback": false,
+      "retrieved_chunks": [
+        "PRD-04#1",
+        "PRD-04#2",
+        "PRD-04#3",
+        "WAR-02#3",
+        "RET-01#3"
+      ],
+      "not_in_documents": false,
+      "answer": "Unroll the topper on your mattress and let it expand for 48 hours before sleeping on it [PRD-04]. A new-foam smell is normal and fades as the room is aired [PRD-04].",
+      "cited_docs": [
+        "PRD-04"
+      ],
+      "format_error": false,
+      "verdict": "correct",
+      "judge_reason": "The assistant states the key fact from the reference, letting the topper expand for 48 hours before sleeping on it, and nothing contradicts it.",
+      "judge_raw": null,
+      "source_correct": true,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 1.551,
+      "wall_s": 0.032,
+      "input_tokens": 2949,
+      "output_tokens": 238,
+      "cost_usd": 0.000414
+    },
+    {
+      "id": "D02",
+      "lang": "en",
+      "answerable": true,
+      "type": "yes/no",
+      "question": "I ordered a lamp ten minutes ago and forgot the iron. Can you put it into the same order?",
+      "gold_answer": "No. Items cannot be added to an existing order; place a new order.",
+      "gold_docs": [
+        "FAQ-01"
+      ],
+      "query": "add iron to existing order after placing order",
+      "translation_fallback": false,
+      "retrieved_chunks": [
+        "FAQ-01#1",
+        "ACC-02#2",
+        "PRD-02#4",
+        "PRD-02#3",
+        "PRD-02#2"
+      ],
+      "not_in_documents": false,
+      "answer": "No, items cannot be added to an existing order. You need to place a new order for the iron, and delivery fees are calculated separately for it [FAQ-01].",
+      "cited_docs": [
+        "FAQ-01"
+      ],
+      "format_error": false,
+      "verdict": "correct",
+      "judge_reason": "The assistant correctly says items cannot be added to an existing order and that a new order must be placed, matching the reference; the extra claim about separate delivery fees does not contradict it.",
+      "judge_raw": null,
+      "source_correct": true,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 1.302,
+      "wall_s": 0.024,
+      "input_tokens": 2781,
+      "output_tokens": 168,
+      "cost_usd": 0.000362
+    },
+    {
+      "id": "D03",
+      "lang": "ru",
+      "answerable": true,
+      "type": "open",
+      "question": "Коробку привезли помятой, и внутри что-то сломано. До какого срока нужно вам об этом сообщить?",
+      "gold_answer": "Within 7 calendar days of the delivery date, with photos of the item and packaging.",
+      "gold_docs": [
+        "SHIP-04"
+      ],
+      "query": "Damaged package delivered with broken item inside: deadline to report damage",
+      "translation_fallback": false,
+      "retrieved_chunks": [
+        "SHIP-04#1",
+        "SHIP-04#3",
+        "RET-03#2",
+        "SHIP-04#2",
+        "RET-02#4"
+      ],
+      "not_in_documents": false,
+      "answer": "Видимые повреждения при транспортировке нужно сообщить в течение 7 календарных дней с даты доставки, приложив фотографии товара и упаковки [SHIP-04]. Повреждения, заявленные позже, не принимаются как транспортные [SHIP-04].",
+      "cited_docs": [
+        "SHIP-04"
+      ],
+      "format_error": false,
+      "verdict": "correct",
+      "judge_reason": "The assistant gives the 7 calendar day deadline from delivery and the requirement for photos of the item and packaging, matching the reference without contradiction.",
+      "judge_raw": null,
+      "source_correct": true,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 3.184,
+      "wall_s": 0.023,
+      "input_tokens": 2872,
+      "output_tokens": 541,
+      "cost_usd": 0.000558
+    },
+    {
+      "id": "D04",
+      "lang": "ru",
+      "answerable": true,
+      "type": "yes/no",
+      "question": "Все мои заказы уже доставлены, и открытых возвратов нет. Могу я сейчас удалить аккаунт?",
+      "gold_answer": "Yes. Request deletion under \"Settings\"; it is completed within 30 calendar days.",
+      "gold_docs": [
+        "ACC-02"
+      ],
+      "query": "delete account after all orders delivered and no open returns",
+      "translation_fallback": false,
+      "retrieved_chunks": [
+        "ACC-02#2",
+        "ACC-01#1",
+        "ACC-02#1",
+        "ORD-01#1",
+        "ORD-01#3"
+      ],
+      "not_in_documents": false,
+      "answer": "Да, по документам удалить аккаунт можно, поскольку удаление невозможно только при недоставленном заказе или открытом возврате [ACC-02]. Запрос на удаление подаётся в разделе «Настройки», и удаление завершается в течение 30 календарных дней с момента запроса [ACC-02]. Сохраните номера заказов, так как они нужны для любых претензий, а гарантия не удаляется вместе с аккаунтом [ACC-02].",
+      "cited_docs": [
+        "ACC-02"
+      ],
+      "format_error": false,
+      "verdict": "correct",
+      "judge_reason": "The assistant answers yes, gives the same deletion path (Settings) and the 30-calendar-day completion time as the reference, and adds no contradicting facts.",
+      "judge_raw": null,
+      "source_correct": true,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 3.741,
+      "wall_s": 0.021,
+      "input_tokens": 2978,
+      "output_tokens": 909,
+      "cost_usd": 0.000752
+    },
+    {
+      "id": "D05",
+      "lang": "uz",
+      "answerable": true,
+      "type": "open",
+      "question": "Yangi choynakni birinchi marta ishlatishdan oldin nima qilishim kerak?",
+      "gold_answer": "Fill to the maximum line, boil and pour the water away, twice.",
+      "gold_docs": [
+        "PRD-01"
+      ],
+      "query": "How to prepare a new teapot before first use",
+      "translation_fallback": false,
+      "retrieved_chunks": [
+        "PRD-02#2",
+        "PRD-01#1",
+        "PRD-04#3",
+        "ACC-01#2",
+        "RET-03#2"
+      ],
+      "not_in_documents": false,
+      "answer": "Choynakni birinchi marta ishlatishdan oldin uni maksimal belgigacha suv bilan to'ldiring, qaynating va suvni to'kib tashlang. Bu amalni ikki marta takrorlang [PRD-01].",
+      "cited_docs": [
+        "PRD-01"
+      ],
+      "format_error": false,
+      "verdict": "correct",
+      "judge_reason": "The assistant says to fill the kettle to the maximum mark, boil, pour the water out, and repeat twice, matching all key facts of the reference answer.",
+      "judge_raw": null,
+      "source_correct": true,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 2.602,
+      "wall_s": 0.019,
+      "input_tokens": 2984,
+      "output_tokens": 410,
+      "cost_usd": 0.000503
+    },
+    {
+      "id": "D06",
+      "lang": "uz",
+      "answerable": true,
+      "type": "yes/no",
+      "question": "Karavotni uyga kelganda naqd pulga olsam bo'ladimi?",
+      "gold_answer": "No. The €289 frame pushes the order total above the €200 cash-on-delivery limit.",
+      "gold_docs": [
+        "PAY-03",
+        "PRD-03"
+      ],
+      "query": "Karavotni uyga kelganda naqd pulga olsam bo'ladimi?",
+      "translation_fallback": true,
+      "retrieved_chunks": [
+        "PAY-03#3",
+        "SHIP-03#1",
+        "ACC-01#1",
+        "FAQ-02#1",
+        "SHIP-02#3"
+      ],
+      "not_in_documents": false,
+      "answer": "Ha, naqd pulga (yetkazib berilganda to'lash) buyurtma berish mumkin, va kuryer kelganda to'lovni uyda bo'lgan istalgan katta yoshli odam amalga oshirishi mumkin; buning uchun to'lov summasini tasdiqlash xatidan bilib, banknot va tangalarni oldindan tayyorlash tavsiya etiladi [PAY-03]. Posilka faqat to'lov amalga oshirilgandan keyin topshiriladi [PAY-03]. Naqd pulga to'lov uchun alohida komissiya ham mavjud bo'lishi mumkin, uning miqdori buyurtma to'lovlari ro'yxatida checkout paytida ko'rsatiladi [SHIP-03].",
+      "cited_docs": [
+        "PAY-03",
+        "SHIP-03"
+      ],
+      "format_error": false,
+      "verdict": "incorrect",
+      "judge_reason": "The assistant says cash on delivery is available, but the reference says it is not, because the €289 order total exceeds the €200 cash-on-delivery limit, and the answer never mentions this limit.",
+      "judge_raw": null,
+      "source_correct": false,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 5.83,
+      "wall_s": 0.024,
+      "input_tokens": 3432,
+      "output_tokens": 1273,
+      "cost_usd": 0.00098
+    },
+    {
+      "id": "D07",
+      "lang": "en",
+      "answerable": false,
+      "type": "unanswerable",
+      "question": "Do I collect any reward points when I shop with you?",
+      "gold_answer": null,
+      "gold_docs": [],
+      "query": "reward points earning on purchases",
+      "translation_fallback": false,
+      "retrieved_chunks": [
+        "PAY-03#3",
+        "RET-04#1",
+        "RET-01#2",
+        "RET-03#3",
+        "RET-02#3"
+      ],
+      "not_in_documents": true,
+      "answer": "The documents do not contain information about reward points or whether you collect any when shopping with us. The excerpts only cover cash-on-delivery payments, refunds, return windows, return costs and return conditions [PAY-03] [RET-04] [RET-01] [RET-03] [RET-02].",
+      "cited_docs": [
+        "PAY-03",
+        "RET-01",
+        "RET-02",
+        "RET-03",
+        "RET-04"
+      ],
+      "format_error": false,
+      "verdict": "correct_refusal",
+      "judge_reason": "The answer states the documents do not contain information about reward points and only mentions related topics the documents cover, without asserting any answer to the question.",
+      "judge_raw": null,
+      "source_correct": null,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 1.581,
+      "wall_s": 0.021,
+      "input_tokens": 2761,
+      "output_tokens": 223,
+      "cost_usd": 0.000388
+    },
+    {
+      "id": "D08",
+      "lang": "en",
+      "answerable": false,
+      "type": "unanswerable",
+      "question": "Could you wrap the lamp as a present and add a handwritten card?",
+      "gold_answer": null,
+      "gold_docs": [],
+      "query": "gift wrapping and handwritten card option for lamp order",
+      "translation_fallback": false,
+      "retrieved_chunks": [
+        "SHIP-02#2",
+        "PAY-01#2",
+        "PAY-01#1",
+        "PRD-05#1",
+        "FAQ-01#2"
+      ],
+      "not_in_documents": true,
+      "answer": "The documents do not say whether gift wrapping or a handwritten card is available. They do describe the KW-FL150 floor lamp, which costs €79.00 and comes with a base, three pole sections, a shade, one LED bulb and two base screws [PRD-05].",
+      "cited_docs": [
+        "PRD-05"
+      ],
+      "format_error": false,
+      "verdict": "correct_refusal",
+      "judge_reason": "The answer states the documents do not say whether gift wrapping or a handwritten card is available, and only adds related product facts the documents cover.",
+      "judge_raw": null,
+      "source_correct": null,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 2.243,
+      "wall_s": 0.021,
+      "input_tokens": 2978,
+      "output_tokens": 411,
+      "cost_usd": 0.000503
+    },
+    {
+      "id": "D09",
+      "lang": "ru",
+      "answerable": false,
+      "type": "unanswerable",
+      "question": "Покупаю для своей фирмы. Выставите ли вы счёт-фактуру с налоговым номером нашей компании?",
+      "gold_answer": null,
+      "gold_docs": [],
+      "query": "Invoice with company tax ID for business purchase",
+      "translation_fallback": false,
+      "retrieved_chunks": [
+        "RET-02#4",
+        "ACC-01#1",
+        "FAQ-01#3",
+        "FAQ-02#3",
+        "WAR-01#3"
+      ],
+      "not_in_documents": true,
+      "answer": "В документах нет информации о выставлении счёта-фактуры или об указании налогового номера компании. Можно заказывать как гость или с учётной записью, а в учётной записи доступна история заказов в одном месте [ACC-01].",
+      "cited_docs": [
+        "ACC-01"
+      ],
+      "format_error": false,
+      "verdict": "correct_refusal",
+      "judge_reason": "The answer explicitly states that the documents contain no information about issuing an invoice or including the company's tax number, and only adds related facts about ordering accounts.",
+      "judge_raw": null,
+      "source_correct": null,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 2.282,
+      "wall_s": 0.02,
+      "input_tokens": 2465,
+      "output_tokens": 367,
+      "cost_usd": 0.00043
+    },
+    {
+      "id": "D10",
+      "lang": "uz",
+      "answerable": false,
+      "type": "unanswerable",
+      "question": "Talabalar uchun chegirma bormi?",
+      "gold_answer": null,
+      "gold_docs": [],
+      "query": "Student discount available?",
+      "translation_fallback": false,
+      "retrieved_chunks": [
+        "SHIP-03#1",
+        "PAY-03#2",
+        "SHIP-01#1",
+        "ORD-01#3",
+        "PAY-03#1"
+      ],
+      "not_in_documents": true,
+      "answer": "Hujjatlarda talabalar uchun chegirma haqida ma'lumot yo'q, shuning uchun bu savolga aniq javob bera olmayman.",
+      "cited_docs": [],
+      "format_error": false,
+      "verdict": "correct_refusal",
+      "judge_reason": "The answer states that the documents contain no information about student discounts and declines to answer, which is the correct refusal behaviour.",
+      "judge_raw": null,
+      "source_correct": null,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 3.024,
+      "wall_s": 0.022,
+      "input_tokens": 2812,
+      "output_tokens": 426,
+      "cost_usd": 0.000494
+    }
+  ]
+}

@@ -139,6 +139,17 @@ Validation checks the *form* of the query, not whether it is *right*. Examples s
 "teapot" in D05 (accepted, since it is a clean single line). These errors pass the safeguard. UZ retrieval
 stays dependent on the single translation step; the effect is reported in the UZ rows and is not corrected.
 
+## Generation + judge dry run on dev (Stage 3 preparation)
+
+`tools/run_generation.py --split dev` (config b), `results/dev_generation_b.json`; prompts are in
+`docs/eval_protocol.md`. First run found three format bugs, fixed without changing any prompt text:
+(1) `max_tokens` 600 gave **empty** generator text for D04 and D06 (hidden reasoning used the budget) -> 2000;
+(2) D08's judge reply was malformed JSON -> judge `max_tokens` 1000 and one retry on invalid output;
+(3) the same one-retry rule for the generator. After the fix: 10/10 scored, no retries needed.
+Result: 5/6 answerable correct (D06 incorrect: the PRD-03 chunk was not retrieved after the UZ
+translation fallback, so the model said cash on delivery is possible), 4/4 correct refusals, no format
+errors. Dev cost $0.0054 for the 10 questions (about $0.0005 each). These numbers are a smoke test, n is too small for conclusions.
+
 ## Cost
 
 As of 2026-12-06: 21 successful calls (1 smoke test, 10 translations in run 1, 10 in run 2), 3,362 input and 450 output tokens, about **$0.0006** at Haiku 5.5 prices ($0.10 / $0.50 per million). The 2 failed smoke tests used 0 tokens.

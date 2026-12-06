@@ -39,21 +39,27 @@ def validate(query: str) -> str | None:
     return None
 
 
+def usage(r: dict) -> dict:
+    return {"input_tokens": r["input_tokens"], "output_tokens": r["output_tokens"],
+            "latency_s": r.get("latency_s"), "cached": r["cached"]}
+
+
 def to_english_query(question: str) -> dict:
     """Returns {"query", "translation_fallback", "attempts", "rejected"}.
 
     The same prompt is sent up to twice (the retry has its own cache slot). If both outputs fail
     validation, the ORIGINAL question is used for retrieval and translation_fallback is True.
     """
-    rejected = []
+    rejected, calls = [], []
     for attempt in (0, 1):
         r = llm.call([{"role": "user", "content": f"<question>{question}</question>"}], system=SYSTEM,
                      max_tokens=60, purpose="query_translation", slot=attempt)
         if r["status"] != 200:
             raise RuntimeError(f"query translation failed: {r.get('error')}: {r.get('error_message')}")
+        calls.append(usage(r))
         query = r["text"].strip()
         reason = validate(query)
         if reason is None:
-            return {"query": query, "translation_fallback": False, "attempts": attempt + 1, "rejected": rejected}
+            return {"query": query, "translation_fallback": False, "attempts": attempt + 1, "rejected": rejected, "calls": calls}
         rejected.append({"output": query, "reason": reason})
-    return {"query": question, "translation_fallback": True, "attempts": 2, "rejected": rejected}
+    return {"query": question, "translation_fallback": True, "attempts": 2, "rejected": rejected, "calls": calls}
