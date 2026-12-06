@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support RAG demo</title>
+<style>
+  :root { --bg:#fff; --fg:#1d2127; --muted:#5b6470; --line:#d9dde3; --accent:#1f5fbf; --warn:#fff4d6; --warnfg:#5c4300; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#14171c; --fg:#e6e9ee; --muted:#9aa4b2; --line:#2b313a; --accent:#7fb0ff; --warn:#3a3118; --warnfg:#f3dfa0; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.5 system-ui,sans-serif; }
+  .banner { background:var(--warn); color:var(--warnfg); text-align:center; padding:8px 16px; font-weight:600; }
+  main { max-width:720px; margin:0 auto; padding:16px; }
+  textarea { width:100%; box-sizing:border-box; min-height:80px; padding:8px; font:inherit; color:inherit; background:var(--bg); border:1px solid var(--line); border-radius:6px; }
+  button { margin-top:8px; padding:8px 16px; font:inherit; border:0; border-radius:6px; background:var(--accent); color:#fff; cursor:pointer; }
+  button:disabled { opacity:.5; }
+  #answer { margin-top:16px; white-space:pre-wrap; }
+  .cite { color:var(--accent); background:none; border:0; padding:0; margin:0; font:inherit; cursor:pointer; text-decoration:underline; }
+  #source { margin-top:12px; padding:12px; border:1px solid var(--line); border-radius:6px; white-space:pre-wrap; font-size:14px; }
+  #source h3 { margin:0 0 8px; font-size:14px; color:var(--muted); }
+  .muted { color:var(--muted); font-size:14px; }
+</style>
+</head>
+<body>
+<div class="banner">Fictional company — demo data</div>
+<main>
+  <h1>Ask the help centre</h1>
+  <p class="muted">English, Russian or Uzbek. The answer comes only from the store's help pages; click a [doc-id] to see the text it came from.</p>
+  <textarea id="q" placeholder="e.g. Can I pay cash on delivery for a steam iron?"></textarea>
+  <button id="go">Ask</button>
+  <div id="answer" role="status"></div>
+  <div id="source" hidden></div>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+let sources = {};
+function show(docId) {
+  const chunks = sources[docId] || [];
+  const box = $("source"); box.hidden = false; box.textContent = "";
+  for (const c of chunks) {
+    const h = document.createElement("h3"); h.textContent = c.chunk_id + " — " + c.title;
+    const p = document.createElement("div"); p.textContent = c.text;
+    box.append(h, p);
+  }
+  if (!chunks.length) box.textContent = "No retrieved text for " + docId + ".";
+}
+function render(text) {
+  const out = $("answer"); out.textContent = "";
+  for (const part of text.split(/(\[[A-Z]+-\d+\])/)) {
+    const m = part.match(/^\[([A-Z]+-\d+)\]$/);
+    if (m && sources[m[1]]) {
+      const b = document.createElement("button"); b.className = "cite"; b.textContent = part;
+      b.onclick = () => show(m[1]); out.append(b);
+    } else out.append(document.createTextNode(part));
+  }
+}
+$("go").onclick = async () => {
+  const q = $("q").value.trim(); if (q.length < 3) return;
+  $("go").disabled = true; $("answer").textContent = "…"; $("source").hidden = true;
+  try {
+    const r = await fetch("/api/ask", {method:"POST", headers:{"content-type":"application/json"}, body:JSON.stringify({question:q})});
+    const d = await r.json();
+    if (!r.ok) { $("answer").textContent = "Error: " + (d.detail || r.status); return; }
+    sources = {};
+    for (const c of d.sources) (sources[c.doc_id] ||= []).push(c);
+    render(d.answer);
+  } catch (e) { $("answer").textContent = "Error: " + e; }
+  finally { $("go").disabled = false; }
+};
+</script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+id,judge_verdict,judge_reason
+T33,correct_refusal,"The answer states the documents do not say whether assembly is offered for an extra fee, and only mentions related facts (assembly time, listed charges) that the documents cover."
+T04,correct,"The assistant correctly answers No and states that cash on delivery is available only for Zone 1 addresses, matching the reference; the extra zone detail does not contradict it."
+T10,correct,"The answer gives the same decision as the reference (No, chat is unavailable Sundays since support is closed) and notes email is available any time, with extra hour details that do not contradict it."
+T03,correct,"The assistant gives Thursday as the arrival day, citing the 11:00 cut-off, Wednesday dispatch, and next-working-day arrival, all matching the reference."
+T35,correct_refusal,"The answer states the documents do not contain information about self-pickup or avoiding delivery fees, and only mentions related facts about the confirmation email."
+T20,correct,"The assistant gives the 7-day depot hold and the Zone 2 standard fee of €12.90 for resending, matching the reference's key facts without contradiction."
+T18,correct,"The assistant says yes, the address can be changed to another address in the same zone before dispatch, matching the reference, and adds extra steps that do not contradict it."
+T15,correct,"The assistant gives the correct decision (no return for change of mind) and the key 14-calendar-day window for electrical items, correctly noting the 20 days have passed; the extra warranty note doesn't contradict the reference."
+T39,correct_refusal,"The answer states the documents contain no information about old bed removal service, and only mentions related delivery facts the documents cover."
+T21,incorrect,"The assistant claims the delivery terms are unavailable, whereas the reference states the goods total €158 exceeds the €120 Zone 2 threshold, so standard delivery is free."
+T26,correct,"The assistant answers yes, states the E27 socket and the 12 W maximum, and correctly concludes that a 10 W E27 LED bulb fits; the extra dimmer note does not contradict the reference."
+T24,incorrect,"The assistant says the return window for change-of-mind returns isn't in the documents and so eligibility can't be confirmed, contradicting the reference's yes within the 14-day window. It also doesn't identify the €11.90 Zone 2 label as the applicable cost."

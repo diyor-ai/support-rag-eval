@@ -1,0 +1,1815 @@
+{
+  "split": "test",
+  "config": "b",
+  "top_k": 5,
+  "summary": {
+    "all": {
+      "correct": {
+        "k": 18,
+        "n": 30,
+        "rate": 0.6,
+        "wilson95": [
+          0.423,
+          0.754
+        ]
+      },
+      "correct_or_partial": {
+        "k": 24,
+        "n": 30,
+        "rate": 0.8,
+        "wilson95": [
+          0.627,
+          0.905
+        ]
+      },
+      "source_correct": {
+        "k": 22,
+        "n": 30,
+        "rate": 0.733,
+        "wilson95": [
+          0.556,
+          0.858
+        ]
+      },
+      "yes_no_correct": {
+        "k": 13,
+        "n": 20,
+        "rate": 0.65,
+        "wilson95": [
+          0.433,
+          0.819
+        ]
+      },
+      "open_correct": {
+        "k": 5,
+        "n": 10,
+        "rate": 0.5,
+        "wilson95": [
+          0.237,
+          0.763
+        ]
+      },
+      "refusal_correct": {
+        "k": 10,
+        "n": 10,
+        "rate": 1.0,
+        "wilson95": [
+          0.722,
+          1.0
+        ]
+      },
+      "wrong_answer_on_unanswerable": {
+        "k": 0,
+        "n": 10,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.278
+        ]
+      },
+      "false_refusal_on_answerable": {
+        "k": 10,
+        "n": 30,
+        "rate": 0.333,
+        "wilson95": [
+          0.192,
+          0.512
+        ]
+      },
+      "unscored": 0
+    },
+    "en": {
+      "correct": {
+        "k": 7,
+        "n": 10,
+        "rate": 0.7,
+        "wilson95": [
+          0.397,
+          0.892
+        ]
+      },
+      "correct_or_partial": {
+        "k": 8,
+        "n": 10,
+        "rate": 0.8,
+        "wilson95": [
+          0.49,
+          0.943
+        ]
+      },
+      "source_correct": {
+        "k": 8,
+        "n": 10,
+        "rate": 0.8,
+        "wilson95": [
+          0.49,
+          0.943
+        ]
+      },
+      "yes_no_correct": {
+        "k": 4,
+        "n": 6,
+        "rate": 0.667,
+        "wilson95": [
+          0.3,
+          0.903
+        ]
+      },
+      "open_correct": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75,
+        "wilson95": [
+          0.301,
+          0.954
+        ]
+      },
+      "refusal_correct": {
+        "k": 4,
+        "n": 4,
+        "rate": 1.0,
+        "wilson95": [
+          0.51,
+          1.0
+        ]
+      },
+      "wrong_answer_on_unanswerable": {
+        "k": 0,
+        "n": 4,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.49
+        ]
+      },
+      "false_refusal_on_answerable": {
+        "k": 2,
+        "n": 10,
+        "rate": 0.2,
+        "wilson95": [
+          0.057,
+          0.51
+        ]
+      },
+      "unscored": 0
+    },
+    "ru": {
+      "correct": {
+        "k": 7,
+        "n": 10,
+        "rate": 0.7,
+        "wilson95": [
+          0.397,
+          0.892
+        ]
+      },
+      "correct_or_partial": {
+        "k": 9,
+        "n": 10,
+        "rate": 0.9,
+        "wilson95": [
+          0.596,
+          0.982
+        ]
+      },
+      "source_correct": {
+        "k": 7,
+        "n": 10,
+        "rate": 0.7,
+        "wilson95": [
+          0.397,
+          0.892
+        ]
+      },
+      "yes_no_correct": {
+        "k": 5,
+        "n": 5,
+        "rate": 1.0,
+        "wilson95": [
+          0.566,
+          1.0
+        ]
+      },
+      "open_correct": {
+        "k": 2,
+        "n": 5,
+        "rate": 0.4,
+        "wilson95": [
+          0.118,
+          0.769
+        ]
+      },
+      "refusal_correct": {
+        "k": 3,
+        "n": 3,
+        "rate": 1.0,
+        "wilson95": [
+          0.438,
+          1.0
+        ]
+      },
+      "wrong_answer_on_unanswerable": {
+        "k": 0,
+        "n": 3,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.562
+        ]
+      },
+      "false_refusal_on_answerable": {
+        "k": 2,
+        "n": 10,
+        "rate": 0.2,
+        "wilson95": [
+          0.057,
+          0.51
+        ]
+      },
+      "unscored": 0
+    },
+    "uz": {
+      "correct": {
+        "k": 4,
+        "n": 10,
+        "rate": 0.4,
+        "wilson95": [
+          0.168,
+          0.687
+        ]
+      },
+      "correct_or_partial": {
+        "k": 7,
+        "n": 10,
+        "rate": 0.7,
+        "wilson95": [
+          0.397,
+          0.892
+        ]
+      },
+      "source_correct": {
+        "k": 7,
+        "n": 10,
+        "rate": 0.7,
+        "wilson95": [
+          0.397,
+          0.892
+        ]
+      },
+      "yes_no_correct": {
+        "k": 4,
+        "n": 9,
+        "rate": 0.444,
+        "wilson95": [
+          0.189,
+          0.733
+        ]
+      },
+      "open_correct": {
+        "k": 0,
+        "n": 1,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.793
+        ]
+      },
+      "refusal_correct": {
+        "k": 3,
+        "n": 3,
+        "rate": 1.0,
+        "wilson95": [
+          0.438,
+          1.0
+        ]
+      },
+      "wrong_answer_on_unanswerable": {
+        "k": 0,
+        "n": 3,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.562
+        ]
+      },
+      "false_refusal_on_answerable": {
+        "k": 6,
+        "n": 10,
+        "rate": 0.6,
+        "wilson95": [
+          0.313,
+          0.832
+        ]
+      },
+      "unscored": 0
+    },
+    "latency_s": {
+      "median": 5.389,
+      "max": 11.847
+    },
+    "cost_usd": {
+      "total": 0.02844,
+      "per_query_mean": 0.000711,
+      "input_tokens_mean": 3020.0,
+      "output_tokens_mean": 817.6
+    }
+  },
+  "spent_usd_real_total": 0.03871,
+  "questions": [
+    {
+      "id": "T01",
+      "lang": "en",
+      "answerable": true,
+      "type": "open",
+      "question": "I live on an island and I'm eyeing the KW-BF160. What will getting it to me cost in total fees?",
+      "gold_answer": "€19 in total: standard delivery is free (the €289 bed is over the €120 Zone 2 threshold), but the €19 bulky-item fee still applies.",
+      "gold_docs": [
+        "SHIP-03",
+        "PRD-03"
+      ],
+      "query": "KW-BF160 shipping fees to island",
+      "translation_fallback": false,
+      "retrieved_chunks": [
+        "SHIP-03#1",
+        "RET-01#1",
+        "PRD-03#1",
+        "PRD-03#3",
+        "RET-02#1"
+      ],
+      "not_in_documents": false,
+      "answer": "For an island address (Zone 2), standard delivery is free when the goods total is €120.00 or more [SHIP-03]. The KW-BF160 costs €289.00 [PRD-03], so delivery is free and your only fee is the €19.00 bulky-item fee, which applies in addition to delivery [SHIP-03]. Express delivery is not available in Zone 2 [SHIP-03].",
+      "cited_docs": [
+        "PRD-03",
+        "SHIP-03"
+      ],
+      "format_error": false,
+      "verdict": "correct",
+      "judge_reason": "The assistant gives the same total as the reference: free standard delivery because €289 exceeds the €120 Zone 2 threshold, plus the €19 bulky-item fee, for a total of €19.",
+      "judge_raw": null,
+      "source_correct": true,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 5.478,
+      "wall_s": 4.982,
+      "input_tokens": 3127,
+      "output_tokens": 727,
+      "cost_usd": 0.000676
+    },
+    {
+      "id": "T02",
+      "lang": "en",
+      "answerable": true,
+      "type": "yes/no",
+      "question": "I boiled water in my new kettle once and then decided I don't like it. It arrived five days ago. Can I send it back for my money?",
+      "gold_answer": "No. A used electrical item cannot be returned for change of mind (faulty items are a warranty matter).",
+      "gold_docs": [
+        "RET-02"
+      ],
+      "query": "kettle return policy within 30 days refund after delivery",
+      "translation_fallback": false,
+      "retrieved_chunks": [
+        "RET-01#1",
+        "WAR-02#2",
+        "RET-03#2",
+        "RET-03#1",
+        "WAR-02#3"
+      ],
+      "not_in_documents": false,
+      "answer": "Yes, the KW-K17 kettle is an electrical item with a 14-calendar-day change-of-mind window that starts on the delivery date, so you are still within it [RET-01]. To start, choose \"Return item\" in the \"Orders\" section of your account; the return label costs €5.90 in Zone 1 or €11.90 in Zone 2, and that cost is deducted from your refund [RET-03]. The documents do not say whether boiling water in the kettle affects its eligibility for a change-of-mind return.",
+      "cited_docs": [
+        "RET-01",
+        "RET-03"
+      ],
+      "format_error": false,
+      "verdict": "incorrect",
+      "judge_reason": "The assistant says the customer can return the kettle for a change of mind and says the documents don't address whether use affects eligibility, which contradicts the reference that a used electrical item cannot be returned for change of mind.",
+      "judge_raw": null,
+      "source_correct": false,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 6.042,
+      "wall_s": 6.854,
+      "input_tokens": 3020,
+      "output_tokens": 1066,
+      "cost_usd": 0.000835
+    },
+    {
+      "id": "T03",
+      "lang": "en",
+      "answerable": true,
+      "type": "open",
+      "question": "If I pick the fastest shipping to a mainland address at half past eleven on a Tuesday morning, which day should the parcel reach me? No holidays that week.",
+      "gold_answer": "Thursday: it misses the 11:00 cut-off, is dispatched Wednesday and arrives the next working day.",
+      "gold_docs": [
+        "SHIP-01",
+        "SHIP-02"
+      ],
+      "query": "fastest shipping delivery time mainland address order placed Tuesday morning",
+      "translation_fallback": false,
+      "retrieved_chunks": [
+        "FAQ-01#1",
+        "SHIP-02#1",
+        "SHIP-01#2",
+        "SHIP-01#1",
+        "SHIP-02#2"
+      ],
+      "not_in_documents": false,
+      "answer": "Express is the fastest option and is available for Zone 1 (mainland) addresses [SHIP-01]. Because 11:30 is after the 11:00 Express cut-off, the order is dispatched on Wednesday, the next working day [SHIP-02]. Express arrives on the first working day after dispatch, so the parcel should reach you on Thursday [SHIP-01].",
+      "cited_docs": [
+        "SHIP-01",
+        "SHIP-02"
+      ],
+      "format_error": false,
+      "verdict": "correct",
+      "judge_reason": "The assistant gives Thursday as the arrival day, citing the 11:00 cut-off, Wednesday dispatch, and next-working-day arrival, all matching the reference.",
+      "judge_raw": null,
+      "source_correct": true,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 4.416,
+      "wall_s": 4.443,
+      "input_tokens": 3231,
+      "output_tokens": 570,
+      "cost_usd": 0.000608
+    },
+    {
+      "id": "T04",
+      "lang": "en",
+      "answerable": true,
+      "type": "yes/no",
+      "question": "I'm in Zone 2. Can I give the courier cash for a steam iron when it shows up?",
+      "gold_answer": "No. Cash on delivery is available for Zone 1 addresses only.",
+      "gold_docs": [
+        "PAY-03"
+      ],
+      "query": "cash on delivery payment for steam iron shipping zone 2",
+      "translation_fallback": false,
+      "retrieved_chunks": [
+        "PAY-03#2",
+        "PAY-03#1",
+        "SHIP-03#2",
+        "SHIP-01#1",
+        "SHIP-03#1"
+      ],
+      "not_in_documents": false,
+      "answer": "No. Cash on delivery is available only when the delivery address is in Zone 1 [PAY-03], and Zone 2 covers islands and remote areas [SHIP-01], so the option cannot be selected for your address [PAY-03].",
+      "cited_docs": [
+        "PAY-03",
+        "SHIP-01"
+      ],
+      "format_error": false,
+      "verdict": "correct",
+      "judge_reason": "The assistant correctly answers No and states that cash on delivery is available only for Zone 1 addresses, matching the reference; the extra zone detail does not contradict it.",
+      "judge_raw": null,
+      "source_correct": true,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 4.408,
+      "wall_s": 4.803,
+      "input_tokens": 2965,
+      "output_tokens": 574,
+      "cost_usd": 0.000584
+    },
+    {
+      "id": "T05",
+      "lang": "en",
+      "answerable": true,
+      "type": "yes/no",
+      "question": "The light bulb that was included with my floor lamp burnt out after two months. Is that a warranty case?",
+      "gold_answer": "No. The light bulb is not covered by the warranty.",
+      "gold_docs": [
+        "WAR-02"
+      ],
+      "query": "floor lamp included light bulb burnt out warranty coverage",
+      "translation_fallback": false,
+      "retrieved_chunks": [
+        "WAR-02#1",
+        "WAR-02#4",
+        "PRD-05#3",
+        "PRD-05#1",
+        "PRD-05#2"
+      ],
+      "not_in_documents": false,
+      "answer": "No, the light bulb is not covered. The floor lamp's light bulb is excluded from the warranty because it is a consumable item [WAR-02]. The rest of the KW-FL150 floor lamp is covered for 18 months from the delivery date [WAR-02].",
+      "cited_docs": [
+        "WAR-02"
+      ],
+      "format_error": false,
+      "verdict": "correct",
+      "judge_reason": "The assistant gives the correct decision that the light bulb is not covered, matching the reference, and adds consistent detail about consumables without contradicting it.",
+      "judge_raw": null,
+      "source_correct": true,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 4.482,
+      "wall_s": 5.081,
+      "input_tokens": 2817,
+      "output_tokens": 486,
+      "cost_usd": 0.000525
+    },
+    {
+      "id": "T06",
+      "lang": "en",
+      "answerable": true,
+      "type": "yes/no",
+      "question": "I got a steam iron from the clearance section ten months ago and now it won't heat up. Will you still do something about it, even though it was final sale?",
+      "gold_answer": "Yes. The warranty covers clearance items, and the iron's 12-month warranty is still running.",
+      "gold_docs": [
+        "WAR-01",
+        "WAR-02"
+      ],
+      "query": "steam iron clearance final sale warranty defective not heating return policy",
+      "translation_fallback": false,
+      "retrieved_chunks": [
+        "RET-02#1",
+        "PRD-02#3",
+        "RET-01#1",
+        "WAR-01#1",
+        "RET-02#2"
+      ],
+      "not_in_documents": true,
+      "answer": "Yes, the warranty still applies to faulty clearance items, and final sale only removes change-of-mind returns [WAR-01][RET-02]. The documents do not state the warranty length, so I can't confirm that this iron is still covered ten months after delivery; if it still won't heat up after the troubleshooting steps, unplug it and make a warranty claim [PRD-02].",
+      "cited_docs": [
+        "PRD-02",
+        "RET-02",
+        "WAR-01"
+      ],
+      "format_error": false,
+      "verdict": "partial",
+      "judge_reason": "The assistant correctly says yes, the warranty covers faulty clearance items, but it omits the 12-month warranty length and wrongly claims the documents don't state it, so it cannot confirm the iron is still covered.",
+      "judge_raw": null,
+      "source_correct": false,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 6.885,
+      "wall_s": 7.485,
+      "input_tokens": 2983,
+      "output_tokens": 1150,
+      "cost_usd": 0.000873
+    },
+    {
+      "id": "T07",
+      "lang": "en",
+      "answerable": true,
+      "type": "open",
+      "question": "My bank transfer for a standard-delivery order landed with you on Wednesday at 3 pm. When does the parcel leave? Ordinary week.",
+      "gold_answer": "Thursday: the order counts as placed when the payment arrives, which is after the 14:00 cut-off.",
+      "gold_docs": [
+        "PAY-02",
+        "SHIP-02"
+      ],
+      "query": "bank transfer payment standard delivery dispatch time after payment received",
+      "translation_fallback": false,
+      "retrieved_chunks": [
+        "PAY-02#1",
+        "ORD-01#3",
+        "PAY-02#2",
+        "SHIP-02#3",
+        "SHIP-01#2"
+      ],
+      "not_in_documents": true,
+      "answer": "The documents do not say when a Wednesday 3 pm order is dispatched, because the dispatch cut-off times are on a page that is not included. A bank-transfer order counts as placed when the payment arrives [PAY-02], and the delivery time is counted from dispatch, with cut-offs explained on the order cut-off page [SHIP-01]. You can check for the \"Dispatched\" status in your account orders section [SHIP-02].",
+      "cited_docs": [
+        "PAY-02",
+        "SHIP-01",
+        "SHIP-02"
+      ],
+      "format_error": false,
+      "verdict": "incorrect",
+      "judge_reason": "The reference states the parcel leaves Thursday because the payment arrived after the 14:00 cut-off, but the assistant says the documents don't specify the dispatch timing and gives no Thursday answer.",
+      "judge_raw": null,
+      "source_correct": true,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 4.688,
+      "wall_s": 5.042,
+      "input_tokens": 3160,
+      "output_tokens": 724,
+      "cost_usd": 0.000678
+    },
+    {
+      "id": "T08",
+      "lang": "en",
+      "answerable": true,
+      "type": "open",
+      "question": "I asked for a new password last night and the link in the email is dead this morning. Why?",
+      "gold_answer": "The reset link is valid for only 60 minutes (and only the newest link works). Request a new one.",
+      "gold_docs": [
+        "ACC-01"
+      ],
+      "query": "password reset link expired or invalid",
+      "translation_fallback": false,
+      "retrieved_chunks": [
+        "ACC-01#3",
+        "ACC-01#1",
+        "ACC-01#2",
+        "ACC-02#2",
+        "ACC-02#1"
+      ],
+      "not_in_documents": false,
+      "answer": "Reset links are valid for 60 minutes, so a link from last night has likely expired [ACC-01]. If you requested more than one link, only the newest one works [ACC-01]. Request a new reset link from the sign-in page and use it promptly [ACC-01].",
+      "cited_docs": [
+        "ACC-01"
+      ],
+      "format_error": false,
+      "verdict": "correct",
+      "judge_reason": "The answer gives the 60-minute validity, notes that only the newest link works, and advises requesting a new link, matching the reference fully without contradiction.",
+      "judge_raw": null,
+      "source_correct": true,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 4.064,
+      "wall_s": 4.776,
+      "input_tokens": 2849,
+      "output_tokens": 480,
+      "cost_usd": 0.000525
+    },
+    {
+      "id": "T09",
+      "lang": "en",
+      "answerable": true,
+      "type": "yes/no",
+      "question": "The only item in my order turned out to be defective and you're giving me my money back. Does the shipping charge I paid come back to me too?",
+      "gold_answer": "Yes. When a faulty item is refunded and that refunds the whole order, the delivery fee is refunded too.",
+      "gold_docs": [
+        "RET-04"
+      ],
+      "query": "refund shipping charge for defective item returned order",
+      "translation_fallback": false,
+      "retrieved_chunks": [
+        "SHIP-04#1",
+        "RET-03#2",
+        "RET-04#1",
+        "RET-04#3",
+        "RET-04#4"
+      ],
+      "not_in_documents": false,
+      "answer": "Yes. For a faulty item where a refund is due, delivery fees are refunded if the whole order is refunded, so because your only item is the whole order, your shipping charge is included [RET-04]. For example, a €50.00 faulty item with €4.90 delivery paid is refunded €54.90 [RET-04].",
+      "cited_docs": [
+        "RET-04"
+      ],
+      "format_error": false,
+      "verdict": "correct",
+      "judge_reason": "The assistant answers yes, explains that shipping is refunded when the whole order is refunded (which applies since the only item is the order), matching the reference; the example figures are illustrative and do not contradict it.",
+      "judge_raw": null,
+      "source_correct": true,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 4.603,
+      "wall_s": 5.321,
+      "input_tokens": 2991,
+      "output_tokens": 523,
+      "cost_usd": 0.000561
+    },
+    {
+      "id": "T10",
+      "lang": "en",
+      "answerable": true,
+      "type": "yes/no",
+      "question": "Can someone chat with me on your website on a Sunday afternoon?",
+      "gold_answer": "No. Live chat is answered only during opening hours and support is closed on Sundays; email can be sent any time.",
+      "gold_docs": [
+        "CON-01"
+      ],
+      "query": "live chat support hours Sunday",
+      "translation_fallback": false,
+      "retrieved_chunks": [
+        "CON-01#1",
+        "CON-01#2",
+        "CON-01#3",
+        "FAQ-01#2",
+        "PAY-01#2"
+      ],
+      "not_in_documents": false,
+      "answer": "No. Live chat is answered only during opening hours, and support is closed on Sundays [CON-01]. Live chat is available Monday to Friday 09:00–18:00 and Saturday 10:00–14:00, Kettlewick time [CON-01]. You can email support at any time, and we reply to general questions within 3 calendar days [CON-01].",
+      "cited_docs": [
+        "CON-01"
+      ],
+      "format_error": false,
+      "verdict": "correct",
+      "judge_reason": "The answer gives the same decision as the reference (No, chat is unavailable Sundays since support is closed) and notes email is available any time, with extra hour details that do not contradict it.",
+      "judge_raw": null,
+      "source_correct": true,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 4.024,
+      "wall_s": 5.272,
+      "input_tokens": 2864,
+      "output_tokens": 486,
+      "cost_usd": 0.000529
+    },
+    {
+      "id": "T11",
+      "lang": "ru",
+      "answerable": true,
+      "type": "open",
+      "question": "Я оплатил заказ картой в субботу днём. Когда его отправят? Праздников на этой неделе нет.",
+      "gold_answer": "On Monday, the next working day; nothing is dispatched at weekends.",
+      "gold_docs": [
+        "SHIP-02"
+      ],
+      "query": "When will my order ship after paying by card on Saturday afternoon?",
+      "translation_fallback": false,
+      "retrieved_chunks": [
+        "FAQ-01#2",
+        "PAY-02#2",
+        "PAY-01#1",
+        "PAY-02#1",
+        "CON-01#3"
+      ],
+      "not_in_documents": true,
+      "answer": "В документах нет сроков отправки заказов, оплаченных картой, поэтому точную дату отправки назвать нельзя. Известно, что оплата картой подтверждается сразу и заказ принимается, как только платёж подтверждён [PAY-01]. Если платёж не прошёл, заказ не создаётся, и можно попробовать снова при оформлении [PAY-01].",
+      "cited_docs": [
+        "PAY-01"
+      ],
+      "format_error": false,
+      "verdict": "incorrect",
+      "judge_reason": "The reference says the order ships on Monday (next working day, nothing dispatched at weekends), but the assistant claims no dispatch timing is available and gives no date, contradicting the expected answer.",
+      "judge_raw": null,
+      "source_correct": false,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 4.555,
+      "wall_s": 4.628,
+      "input_tokens": 3057,
+      "output_tokens": 569,
+      "cost_usd": 0.00059
+    },
+    {
+      "id": "T12",
+      "lang": "ru",
+      "answerable": true,
+      "type": "open",
+      "question": "Хочу заказать только паровой утюг с обычной доставкой по материку. Сколько возьмут за доставку?",
+      "gold_answer": "€4.90: the €45 iron is below the €60 free-delivery threshold for Zone 1.",
+      "gold_docs": [
+        "PRD-02",
+        "SHIP-03"
+      ],
+      "query": "Steam iron standard shipping fee mainland delivery",
+      "translation_fallback": false,
+      "retrieved_chunks": [
+        "SHIP-03#1",
+        "SHIP-01#1",
+        "SHIP-03#2",
+        "PAY-03#1",
+        "PRD-02#3"
+      ],
+      "not_in_documents": false,
+      "answer": "Для стандартной доставки в Зоне 1 (материк) плата составляет €4.90, если сумма товаров меньше €60.00. При сумме товаров €60.00 и выше доставка бесплатна [SHIP-03]. Цена самого утюга в документах не указана, поэтому точную сумму доставки назвать нельзя.",
+      "cited_docs": [
+        "SHIP-03"
+      ],
+      "format_error": false,
+      "verdict": "partial",
+      "judge_reason": "The answer gives the correct €4.90 fee and the €60 threshold, but wrongly claims the iron's price is unavailable, so it never concludes that the €45 order incurs €4.90.",
+      "judge_raw": null,
+      "source_correct": false,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 5.582,
+      "wall_s": 7.553,
+      "input_tokens": 3112,
+      "output_tokens": 1242,
+      "cost_usd": 0.000932
+    },
+    {
+      "id": "T13",
+      "lang": "ru",
+      "answerable": true,
+      "type": "yes/no",
+      "question": "Начал собирать кровать, прикрутил пару деталей и понял, что она мне не подходит. Можно вернуть?",
+      "gold_answer": "No. A partly assembled bed frame counts as assembled and cannot be returned for change of mind.",
+      "gold_docs": [
+        "RET-02"
+      ],
+      "query": "return opened bed frame after partial assembly, returns policy",
+      "translation_fallback": false,
+      "retrieved_chunks": [
+        "RET-02#3",
+        "RET-02#1",
+        "RET-01#3",
+        "RET-01#1",
+        "FAQ-02#1"
+      ],
+      "not_in_documents": false,
+      "answer": "Если это кровать KW-BF160, то возврат по желанию покупателя невозможен: такая рама подлежит возврату только в несобранном виде, а частично собранная считается собранной [RET-02]. Срок для такого возврата составляет 30 календарных дней от даты доставки [RET-01]. Документы не указывают, как обстоит дело с другими моделями кроватей, а гарантия действует на неисправные собранные рамы [RET-02].",
+      "cited_docs": [
+        "RET-01",
+        "RET-02"
+      ],
+      "format_error": false,
+      "verdict": "correct",
+      "judge_reason": "The answer gives the reference's decision (no return) and its key reason (a partly assembled frame counts as assembled), and nothing contradicts the reference, though it adds a model-specific caveat.",
+      "judge_raw": null,
+      "source_correct": true,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 5.389,
+      "wall_s": 7.612,
+      "input_tokens": 3041,
+      "output_tokens": 1199,
+      "cost_usd": 0.000904
+    },
+    {
+      "id": "T14",
+      "lang": "ru",
+      "answerable": true,
+      "type": "open",
+      "question": "Посылку с возвратом вы уже получили на складе. Сколько максимум ждать деньги?",
+      "gold_answer": "Up to 10 working days from the day the warehouse receives the item.",
+      "gold_docs": [
+        "RET-04"
+      ],
+      "query": "Refund timing after return package received at warehouse",
+      "translation_fallback": false,
+      "retrieved_chunks": [
+        "RET-04#1",
+        "RET-04#4",
+        "SHIP-04#1",
+        "SHIP-04#2",
+        "RET-03#1"
+      ],
+      "not_in_documents": false,
+      "answer": "Возврат оформляется в течение 10 рабочих дней, и отсчет начинается со дня, когда мы получаем товар на складе [RET-04]. Рабочими днями считаются понедельник–пятница, кроме 1 января и 25 декабря [RET-04]. Деньги поступят на тот же способ оплаты, которым был оплачен заказ, а когда они появятся на счете, решает ваш банк или поставщик карты [RET-04].",
+      "cited_docs": [
+        "RET-04"
+      ],
+      "format_error": false,
+      "verdict": "correct",
+      "judge_reason": "The answer gives the key fact of 10 working days counted from the day the warehouse receives the item, and nothing contradicts it.",
+      "judge_raw": null,
+      "source_correct": true,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 3.513,
+      "wall_s": 6.209,
+      "input_tokens": 2989,
+      "output_tokens": 860,
+      "cost_usd": 0.000729
+    },
+    {
+      "id": "T15",
+      "lang": "ru",
+      "answerable": true,
+      "type": "yes/no",
+      "question": "Чайник привезли 20 дней назад, я его даже не включал. Могу вернуть просто потому что передумал?",
+      "gold_answer": "No. Electrical items have a 14 calendar day change-of-mind window.",
+      "gold_docs": [
+        "RET-01"
+      ],
+      "query": "Return policy for unused kettle after 20 days, changed mind",
+      "translation_fallback": false,
+      "retrieved_chunks": [
+        "RET-01#1",
+        "RET-02#1",
+        "RET-03#1",
+        "WAR-02#2",
+        "RET-01#3"
+      ],
+      "not_in_documents": false,
+      "answer": "Чайник KW-K17 относится к электрическим товарам, для которых срок возврата при отказе от покупки составляет 14 календарных дней с даты доставки [RET-01]. Так как с доставки прошло 20 дней, срок уже истёк, и вернуть чайник только из-за передумывания нельзя [RET-01]. Если чайник неисправен, на него распространяется гарантия, а ограничения возврата её не отменяют [RET-02].",
+      "cited_docs": [
+        "RET-01",
+        "RET-02"
+      ],
+      "format_error": false,
+      "verdict": "correct",
+      "judge_reason": "The assistant gives the correct decision (no return for change of mind) and the key 14-calendar-day window for electrical items, correctly noting the 20 days have passed; the extra warranty note doesn't contradict the reference.",
+      "judge_raw": null,
+      "source_correct": true,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 4.802,
+      "wall_s": 5.363,
+      "input_tokens": 2986,
+      "output_tokens": 733,
+      "cost_usd": 0.000665
+    },
+    {
+      "id": "T16",
+      "lang": "ru",
+      "answerable": true,
+      "type": "yes/no",
+      "question": "Можно налить в чайник уксус, чтобы убрать накипь?",
+      "gold_answer": "Yes. Fill it with equal parts water and white vinegar, leave for 60 minutes, pour it away, then boil fresh water twice and discard it.",
+      "gold_docs": [
+        "PRD-01"
+      ],
+      "query": "Can I use vinegar in the kettle to remove limescale?",
+      "translation_fallback": false,
+      "retrieved_chunks": [
+        "PRD-01#1",
+        "PRD-01#3",
+        "WAR-02#1",
+        "FAQ-01#1",
+        "WAR-02#4"
+      ],
+      "not_in_documents": false,
+      "answer": "Да. Для удаления накипи инструкция предписывает заполнить чайник равными частями воды и белого уксуса, оставить на 60 минут, слить, затем дважды прокипятить свежую воду и слить её [PRD-01]. Чистить от накипи нужно каждые 4 недели при жесткой воде и каждые 8 недель при обычной [PRD-01].",
+      "cited_docs": [
+        "PRD-01"
+      ],
+      "format_error": false,
+      "verdict": "correct",
+      "judge_reason": "The answer gives the yes decision and every key step from the reference (equal parts water and white vinegar, 60 minutes, pour out, boil fresh water twice and discard), and the extra cleaning-frequency detail does not contradict it.",
+      "judge_raw": null,
+      "source_correct": true,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 11.847,
+      "wall_s": 13.093,
+      "input_tokens": 2893,
+      "output_tokens": 737,
+      "cost_usd": 0.000658
+    },
+    {
+      "id": "T17",
+      "lang": "ru",
+      "answerable": true,
+      "type": "yes/no",
+      "question": "Я собрал кровать сразу после доставки, а через три года треснула рама. Это ещё гарантийный случай?",
+      "gold_answer": "Yes, if it is a manufacturing or material fault: assembled frames are covered and the frame warranty is 5 years.",
+      "gold_docs": [
+        "WAR-01",
+        "WAR-02"
+      ],
+      "query": "warranty claim bed frame cracked after three years",
+      "translation_fallback": false,
+      "retrieved_chunks": [
+        "WAR-02#1",
+        "RET-02#1",
+        "WAR-01#3",
+        "WAR-03#1",
+        "WAR-01#2"
+      ],
+      "not_in_documents": false,
+      "answer": "Если это рама кровати KW-BF160, на нее действует гарантия 5 лет с даты доставки, поэтому трещина через три года попадает в гарантийный срок [WAR-02], а сборка не лишает гарантии неисправные собранные рамы кроватей [RET-02]. Является ли трещина производственным дефектом или следствием неправильного использования либо случайного повреждения, решается при рассмотрении заявки [WAR-01]; заявку нужно отправить по email или в живой чат до окончания гарантийного срока, приложив номер заказа, описание неисправности и хотя бы одно фото [WAR-03].",
+      "cited_docs": [
+        "RET-02",
+        "WAR-01",
+        "WAR-02",
+        "WAR-03"
+      ],
+      "format_error": false,
+      "verdict": "correct",
+      "judge_reason": "The assistant confirms the frame is under warranty (5 years) for a three-year-old crack, states assembly does not void coverage for faulty frames, and notes the manufacturing-vs-misuse distinction, matching the reference's yes with the key conditions.",
+      "judge_raw": null,
+      "source_correct": true,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 7.136,
+      "wall_s": 7.163,
+      "input_tokens": 3028,
+      "output_tokens": 1130,
+      "cost_usd": 0.000868
+    },
+    {
+      "id": "T18",
+      "lang": "ru",
+      "answerable": true,
+      "type": "yes/no",
+      "question": "Заказ ещё не отправили. Можно перенаправить его к родителям, если они живут в той же зоне доставки?",
+      "gold_answer": "Yes. Before dispatch the address can be changed to another address in the same zone.",
+      "gold_docs": [
+        "ORD-01"
+      ],
+      "query": "Redirect order delivery to another address before shipment, same delivery zone",
+      "translation_fallback": false,
+      "retrieved_chunks": [
+        "ORD-01#1",
+        "ORD-01#2",
+        "SHIP-01#1",
+        "ACC-02#2",
+        "PAY-03#2"
+      ],
+      "not_in_documents": false,
+      "answer": "Да, если заказ ещё не отправлен, адрес доставки можно изменить на другой адрес в той же зоне [ORD-01]. Для этого откройте заказ в аккаунте, выберите «Change address», введите новый адрес с полным почтовым индексом и проверьте, что зона совпадает с прежней [ORD-01]. Если новый адрес в другой зоне, заказ нужно отменить и оформить новый [ORD-01].",
+      "cited_docs": [
+        "ORD-01"
+      ],
+      "format_error": false,
+      "verdict": "correct",
+      "judge_reason": "The assistant says yes, the address can be changed to another address in the same zone before dispatch, matching the reference, and adds extra steps that do not contradict it.",
+      "judge_raw": null,
+      "source_correct": true,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 5.686,
+      "wall_s": 5.074,
+      "input_tokens": 3263,
+      "output_tokens": 835,
+      "cost_usd": 0.000744
+    },
+    {
+      "id": "T19",
+      "lang": "ru",
+      "answerable": true,
+      "type": "open",
+      "question": "Беру наматрасник с оплатой наличными при получении, доставка обычная по материку. Сколько всего отдать курьеру?",
+      "gold_answer": "€122: €119 topper, free delivery (over €60), plus the €3 cash-on-delivery fee.",
+      "gold_docs": [
+        "PRD-04",
+        "SHIP-03",
+        "PAY-03"
+      ],
+      "query": "cash on delivery total cost mattress protector standard shipping mainland",
+      "translation_fallback": false,
+      "retrieved_chunks": [
+        "SHIP-03#1",
+        "PAY-03#1",
+        "SHIP-04#1",
+        "PAY-03#2",
+        "SHIP-03#2"
+      ],
+      "not_in_documents": true,
+      "answer": "Документы не содержат цену наматрасника, поэтому точную сумму назвать нельзя. Итог складывается из стоимости товаров, доставки и комиссии за наложенный платёж €3.00 [PAY-03]. Стандартная доставка по материку стоит €4.90, а при сумме товаров от €60.00 бесплатна [SHIP-03]; наложенный платёж доступен только если итог заказа не превышает €200.00 [PAY-03].",
+      "cited_docs": [
+        "PAY-03",
+        "SHIP-03"
+      ],
+      "format_error": false,
+      "verdict": "partial",
+      "judge_reason": "The answer hedges that the product price is unavailable and never gives the €122 total, though it correctly states the €3 cash-on-delivery fee and free delivery over €60.",
+      "judge_raw": null,
+      "source_correct": false,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 5.577,
+      "wall_s": 7.38,
+      "input_tokens": 3016,
+      "output_tokens": 1204,
+      "cost_usd": 0.000904
+    },
+    {
+      "id": "T20",
+      "lang": "ru",
+      "answerable": true,
+      "type": "open",
+      "question": "Живу в отдалённом районе, курьер два раза не застал меня дома. Сколько посылка будет ждать и во что обойдётся повторная отправка, если я не успею забрать? Оплачивал картой, товар не крупногабаритный.",
+      "gold_answer": "Held at the carrier depot for 7 calendar days; sending it out again costs the Zone 2 standard fee, €12.90.",
+      "gold_docs": [
+        "SHIP-04",
+        "SHIP-03"
+      ],
+      "query": "Failed delivery twice remote area: storage time for parcel and redelivery fee if not picked up, card payment, non-bulky item",
+      "translation_fallback": false,
+      "retrieved_chunks": [
+        "SHIP-04#1",
+        "FAQ-01#2",
+        "RET-04#1",
+        "SHIP-03#1",
+        "SHIP-03#4"
+      ],
+      "not_in_documents": false,
+      "answer": "После второй неудачной попытки доставки посылка хранится в депо перевозчика 7 календарных дней, и её можно забрать там [SHIP-04]. Если её не забрать, она возвращается на наш склад, а для повторной отправки вы платите стандартную плату за доставку для вашей зоны заново, даже если первая доставка была бесплатной [SHIP-04]. Отдалённые районы относятся к Зоне 2, где стандартная доставка стоит €12,90 [SHIP-03].",
+      "cited_docs": [
+        "SHIP-03",
+        "SHIP-04"
+      ],
+      "format_error": false,
+      "verdict": "correct",
+      "judge_reason": "The assistant gives the 7-day depot hold and the Zone 2 standard fee of €12.90 for resending, matching the reference's key facts without contradiction.",
+      "judge_raw": null,
+      "source_correct": true,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 5.865,
+      "wall_s": 5.927,
+      "input_tokens": 3114,
+      "output_tokens": 1003,
+      "cost_usd": 0.000813
+    },
+    {
+      "id": "T21",
+      "lang": "uz",
+      "answerable": true,
+      "type": "yes/no",
+      "question": "Orolda yashayman. Topper bilan choynakni birga olsam, oddiy dostavka tekin bo'ladimi?",
+      "gold_answer": "Yes. The goods total is €158 (€119 + €39), above the €120 Zone 2 threshold, so standard delivery is free.",
+      "gold_docs": [
+        "PRD-04",
+        "PRD-01",
+        "SHIP-03"
+      ],
+      "query": "Orolda yashayman. Topper bilan choynakni birga olsam, oddiy dostavka tekin bo'ladimi?",
+      "translation_fallback": true,
+      "retrieved_chunks": [
+        "PRD-04#2",
+        "WAR-02#1",
+        "PRD-04#3",
+        "WAR-02#3",
+        "RET-02#3"
+      ],
+      "not_in_documents": true,
+      "answer": "Hujjatlarda yetkazib berish narxi yoki bepul yetkazib berish shartlari haqida ma'lumot yo'q, shuning uchun topper va choynak birga olinganda oddiy yetkazib berish bepul bo'ladimi, aytib bera olmayman.",
+      "cited_docs": [],
+      "format_error": false,
+      "verdict": "incorrect",
+      "judge_reason": "The assistant claims the delivery terms are unavailable, whereas the reference states the goods total €158 exceeds the €120 Zone 2 threshold, so standard delivery is free.",
+      "judge_raw": null,
+      "source_correct": false,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 7.115,
+      "wall_s": 5.272,
+      "input_tokens": 3186,
+      "output_tokens": 718,
+      "cost_usd": 0.000678
+    },
+    {
+      "id": "T22",
+      "lang": "uz",
+      "answerable": true,
+      "type": "yes/no",
+      "question": "Topperning yopiq gigiyena paketini ochib qo'ydim, lekin yoqmadi. Endi qaytarib bersam bo'ladimi?",
+      "gold_answer": "No. The topper can be returned for change of mind only if the sealed hygiene bag is unopened.",
+      "gold_docs": [
+        "RET-02"
+      ],
+      "query": "Topperning yopiq gigiyena paketini ochib qo'ydim, lekin yoqmadi. Endi qaytarib bersam bo'ladimi?",
+      "translation_fallback": true,
+      "retrieved_chunks": [
+        "ACC-01#1",
+        "FAQ-02#1",
+        "RET-02#3",
+        "ACC-02#1",
+        "RET-03#3"
+      ],
+      "not_in_documents": true,
+      "answer": "Hujjatlarda gigiyena paketi ochilgan topperni qaytarish haqida aniq javob yo'q. Hujjatlarda faqat tashqi qutisi ochilgan, lekin gigiyena paketi hali yopiq bo'lgan topper uchun fikr o'zgarishi bo'yicha qaytarish muddat ichida ruxsat etilgani ko'rsatilgan [RET-02]. Qaytarish uchun sabab ko'rsatish shart emas, lekin fikr o'zgarishi bo'yicha qaytarishda qutidagi barcha narsalar bo'lishi kerak [FAQ-02].",
+      "cited_docs": [
+        "FAQ-02",
+        "RET-02"
+      ],
+      "format_error": false,
+      "verdict": "partial",
+      "judge_reason": "The answer gives the key condition (return allowed only when the hygiene bag is still sealed) but hedges by saying there is no clear answer for an opened bag, instead of stating the definitive 'No'.",
+      "judge_raw": null,
+      "source_correct": true,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 8.276,
+      "wall_s": 9.824,
+      "input_tokens": 3392,
+      "output_tokens": 1588,
+      "cost_usd": 0.001133
+    },
+    {
+      "id": "T23",
+      "lang": "uz",
+      "answerable": true,
+      "type": "yes/no",
+      "question": "Choynak kelganiga 20 kun bo'ldi. Hozir saytda ro'yxatdan o'tkazsam, kafolati uzayadimi?",
+      "gold_answer": "Yes. Registration within 30 calendar days of delivery, in the \"My products\" section of the account page, adds 6 months.",
+      "gold_docs": [
+        "WAR-02"
+      ],
+      "query": "Teapot arrived 20 days ago; does registering on the site extend the warranty?",
+      "translation_fallback": false,
+      "retrieved_chunks": [
+        "WAR-02#3",
+        "WAR-02#2",
+        "WAR-01#1",
+        "ACC-02#1",
+        "SHIP-04#1"
+      ],
+      "not_in_documents": true,
+      "answer": "Hujjatlarga ko'ra, KW-K17 choynagini yetkazilgan kundan boshlab 30 kalendar kuni ichida ro'yxatdan o'tkazsangiz, kafolat 6 oyga uzayib, jami 30 oyga yetadi [WAR-02]. Ro'yxatdan o'tkazish faqat hisobingizdagi «Mening mahsulotlarim» bo'limida mumkin, email, telefon yoki chat orqali emas [WAR-02]. Hujjatlarda sizning choynagingiz KW-K17 modeli ekani aytilmagan, shuning uchun uzaytirish sizga tegishli yoki yo'qligini aniqlab bo'lmaydi [WAR-02].",
+      "cited_docs": [
+        "WAR-02"
+      ],
+      "format_error": false,
+      "verdict": "partial",
+      "judge_reason": "The answer gives the 30-day window, 6-month extension, and My products section, but it hedges that the extension may not apply because the model is unconfirmed and never states that 20 days is still within the window.",
+      "judge_raw": null,
+      "source_correct": true,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 7.376,
+      "wall_s": 10.045,
+      "input_tokens": 3119,
+      "output_tokens": 1702,
+      "cost_usd": 0.001163
+    },
+    {
+      "id": "T24",
+      "lang": "uz",
+      "answerable": true,
+      "type": "yes/no",
+      "question": "Torsher orolga yetib kelganiga 10 kun bo'ldi, hali ishlatmadim. Fikrimdan qaytdim — qaytarsam bo'ladimi va bu menga qanchaga tushadi?",
+      "gold_answer": "Yes, it is within the 14 calendar day window; the Zone 2 return label costs €11.90, deducted from the refund.",
+      "gold_docs": [
+        "RET-01",
+        "RET-03"
+      ],
+      "query": "Return policy for unused item delivered 10 days ago, return shipping cost",
+      "translation_fallback": false,
+      "retrieved_chunks": [
+        "RET-03#1",
+        "RET-02#2",
+        "RET-03#2",
+        "RET-04#1",
+        "RET-01#3"
+      ],
+      "not_in_documents": true,
+      "answer": "Hujjatlarda sizning mahsulotingiz uchun fikr o'zgartirish bo'yicha qaytarish muddati ko'rsatilmagan, shuning uchun qaytarish mumkinligini tasdiqlab bo'lmaydi [RET-01]. Mahsulot ishlatilmagan bo'lishi va qadoqdagi barcha narsalar to'liq saqlangan bo'lishi kerak [RET-02]. Xarajat manzilingizga bog'liq: materik uchun bitta posilka €5.90, orollar va uzoq hududlar uchun €11.90, yirik buyumni yig'ib olish €29.00, bu summa pul qaytarishdan ushlab qolinadi [RET-03][RET-04].",
+      "cited_docs": [
+        "RET-01",
+        "RET-02",
+        "RET-03",
+        "RET-04"
+      ],
+      "format_error": false,
+      "verdict": "incorrect",
+      "judge_reason": "The assistant says the return window for change-of-mind returns isn't in the documents and so eligibility can't be confirmed, contradicting the reference's yes within the 14-day window. It also doesn't identify the €11.90 Zone 2 label as the applicable cost.",
+      "judge_raw": null,
+      "source_correct": true,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 8.806,
+      "wall_s": 9.793,
+      "input_tokens": 3282,
+      "output_tokens": 1673,
+      "cost_usd": 0.001165
+    },
+    {
+      "id": "T25",
+      "lang": "uz",
+      "answerable": true,
+      "type": "open",
+      "question": "Kafolat bo'yicha ariza bermoqchiman. Nimalarni jo'natishim kerak va javob qachon keladi?",
+      "gold_answer": "Order number, a short fault description and at least one photo, by email or live chat; reply within 7 calendar days.",
+      "gold_docs": [
+        "WAR-03"
+      ],
+      "query": "Kafolat bo'yicha ariza bermoqchiman. Nimalarni jo'natishim kerak va javob qachon keladi?",
+      "translation_fallback": true,
+      "retrieved_chunks": [
+        "SHIP-02#3",
+        "FAQ-02#1",
+        "RET-03#3",
+        "SHIP-03#4",
+        "RET-01#3"
+      ],
+      "not_in_documents": true,
+      "answer": "Hujjatlarda kafolat bo'yicha ariza uchun nimalarni jo'natish kerakligi va javob qachon kelishi haqida ma'lumot yo'q. Bog'liq ma'lumot: mahsulot boshqa egasiga o'tganda qolgan kafolat yangi egasiga o'tadi va u buyurtma raqamiga ega bo'lishi kerak [FAQ-02]. Nuqsonli mahsulotni qaytarishda qaytarish summasidan hech narsa ushlanmaydi [RET-03].",
+      "cited_docs": [
+        "FAQ-02",
+        "RET-03"
+      ],
+      "format_error": false,
+      "verdict": "incorrect",
+      "judge_reason": "The assistant says the information about what to send for a warranty claim and when a reply comes is not available, whereas the reference gives the order number, fault description, photo, and 7-day reply time.",
+      "judge_raw": null,
+      "source_correct": false,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 8.294,
+      "wall_s": 7.521,
+      "input_tokens": 3249,
+      "output_tokens": 1005,
+      "cost_usd": 0.000827
+    },
+    {
+      "id": "T26",
+      "lang": "uz",
+      "answerable": true,
+      "type": "yes/no",
+      "question": "Torsherga 10 vattlik E27 LED lampochka qo'ysam bo'ladimi?",
+      "gold_answer": "Yes. The lamp takes an E27 LED bulb of no more than 12 W.",
+      "gold_docs": [
+        "PRD-05"
+      ],
+      "query": "Torsherga 10 W E27 LED bulb compatibility",
+      "translation_fallback": false,
+      "retrieved_chunks": [
+        "PRD-05#1",
+        "PRD-05#2",
+        "PRD-05#3",
+        "WAR-02#4",
+        "ACC-01#1"
+      ],
+      "not_in_documents": false,
+      "answer": "Ha, KW-FL150 torshergasi E27 soketli va 12 Vt dan oshmaydigan LED lampochkalarni qabul qiladi, shuning uchun 10 Vt E27 LED lampochka mos keladi [PRD-05]. Lampa dimmer kalitlar yoki dimmer rozetkalar bilan mos emas [PRD-05].",
+      "cited_docs": [
+        "PRD-05"
+      ],
+      "format_error": false,
+      "verdict": "correct",
+      "judge_reason": "The assistant answers yes, states the E27 socket and the 12 W maximum, and correctly concludes that a 10 W E27 LED bulb fits; the extra dimmer note does not contradict the reference.",
+      "judge_raw": null,
+      "source_correct": true,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 3.623,
+      "wall_s": 4.282,
+      "input_tokens": 2903,
+      "output_tokens": 475,
+      "cost_usd": 0.000528
+    },
+    {
+      "id": "T27",
+      "lang": "uz",
+      "answerable": true,
+      "type": "yes/no",
+      "question": "Orolda emasman, asosiy hududda yashayman. Karavotni tezkor yetkazib berish bilan buyurtma qilsam bo'ladimi?",
+      "gold_answer": "No. The bed frame is a bulky item, and express delivery is not available for orders containing a bulky item.",
+      "gold_docs": [
+        "SHIP-01",
+        "SHIP-03"
+      ],
+      "query": "Orolda emasman, asosiy hududda yashayman. Karavotni tezkor yetkazib berish bilan buyurtma qilsam bo'ladimi?",
+      "translation_fallback": true,
+      "retrieved_chunks": [
+        "SHIP-03#1",
+        "SHIP-01#1",
+        "SHIP-02#3",
+        "PAY-03#2",
+        "SHIP-03#2"
+      ],
+      "not_in_documents": false,
+      "answer": "Yo'q, bu mumkin emas. Asosiy hududdagi (1-zona) manzillar uchun tezkor yetkazib berish odatda mavjud, lekin gabaritli mahsulot bo'lgan buyurtmada u mavjud emas [SHIP-01]. KW-BF160 karavoti gabaritli mahsulot hisoblanadi [SHIP-03], shuning uchun uni standart yetkazib berish bilan buyurtma qilishingiz kerak bo'ladi, bunda 1-zona uchun 2–4 ish kuni ketadi [SHIP-01].",
+      "cited_docs": [
+        "SHIP-01",
+        "SHIP-03"
+      ],
+      "format_error": false,
+      "verdict": "correct",
+      "judge_reason": "The assistant answers no, states that express delivery is unavailable for orders containing a bulky item, and identifies the bed frame as bulky, matching the reference.",
+      "judge_raw": null,
+      "source_correct": true,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 6.961,
+      "wall_s": 6.515,
+      "input_tokens": 3437,
+      "output_tokens": 1007,
+      "cost_usd": 0.000847
+    },
+    {
+      "id": "T28",
+      "lang": "uz",
+      "answerable": true,
+      "type": "yes/no",
+      "question": "tezkor dostavka tanlasam, kuryerga naqd pul bilan to'lasam bo'ladimi?",
+      "gold_answer": "No. Cash on delivery works only with standard delivery.",
+      "gold_docs": [
+        "PAY-03"
+      ],
+      "query": "Express delivery with cash payment to courier",
+      "translation_fallback": false,
+      "retrieved_chunks": [
+        "PAY-01#1",
+        "PAY-03#1",
+        "PAY-03#2",
+        "SHIP-03#1",
+        "PAY-03#3"
+      ],
+      "not_in_documents": false,
+      "answer": "Yo'q, tezkor dostavka bilan kuryerga naqd pul bilan to'lab bo'lmaydi, chunki naqd to'lov faqat standart yetkazib berish bo'lganda mavjud [PAY-03]. Tezkor yetkazib berish (narxi €9.90 dan, Zone 1 uchun) alohida xizmat sifatida ko'rsatilgan [SHIP-03]. Boshqa to'lov usulini tanlashingiz kerak [PAY-03].",
+      "cited_docs": [
+        "PAY-03",
+        "SHIP-03"
+      ],
+      "format_error": false,
+      "verdict": "correct",
+      "judge_reason": "The assistant answers 'No' and states that cash on delivery is only available with standard delivery, matching the reference; the extra shipping price detail does not contradict it.",
+      "judge_raw": null,
+      "source_correct": true,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 5.319,
+      "wall_s": 5.219,
+      "input_tokens": 3123,
+      "output_tokens": 753,
+      "cost_usd": 0.000689
+    },
+    {
+      "id": "T29",
+      "lang": "uz",
+      "answerable": true,
+      "type": "yes/no",
+      "question": "Topperni 2 yil ishlatdim, o'rtasi 2,5 sm cho'kib qoldi. Bu kafolatga kiradimi? Sizlarga jo'natish uchun pul to'laymanmi?",
+      "gold_answer": "Yes: deeper than 2 cm within the 3-year warranty is covered, and sending it for inspection is free.",
+      "gold_docs": [
+        "WAR-02",
+        "WAR-03"
+      ],
+      "query": "Mattress warranty coverage for sagging after 2 years and who pays return shipping",
+      "translation_fallback": false,
+      "retrieved_chunks": [
+        "WAR-02#1",
+        "WAR-01#3",
+        "WAR-02#3",
+        "RET-02#1",
+        "FAQ-02#3"
+      ],
+      "not_in_documents": true,
+      "answer": "Agar bu KW-MT5 matras ustki qatlami bo'lsa, kafolat muddati yetkazib berilgan kundan boshlab 3 yil, shuning uchun 2 yil ishlatish bu muddat ichida [WAR-02]. Mattress topper uchun doimiy cho'kish odamsiz o'lchanganda 2 sm dan chuqur bo'lsa kafolat qamroviga kiradi, lekin 2,5 sm ning doimiy ekanligini tasdiqlash kerak [WAR-02]. Jo'natish uchun to'lov kerakmi yoki yo'qmi, hujjatlarda aytilmagan; da'vo qilish bo'yicha ko'rsatma esa [FAQ-02] da berilgan.",
+      "cited_docs": [
+        "FAQ-02",
+        "WAR-02"
+      ],
+      "format_error": false,
+      "verdict": "partial",
+      "judge_reason": "The assistant correctly says the 2.5 cm dip is covered within the 3-year warranty, but it hedges on the decision and says the shipping cost is not stated, when the reference says sending it for inspection is free.",
+      "judge_raw": null,
+      "source_correct": false,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 7.957,
+      "wall_s": 9.115,
+      "input_tokens": 3205,
+      "output_tokens": 1595,
+      "cost_usd": 0.001118
+    },
+    {
+      "id": "T30",
+      "lang": "uz",
+      "answerable": true,
+      "type": "yes/no",
+      "question": "Buyurtmadan bitta narsani qaytardim, qolganining summasi bepul dostavka chegarasidan kam bo'lib qoldi. Endi mendan dostavka puli olinadimi?",
+      "gold_answer": "No. A partial return never adds a delivery fee afterwards.",
+      "gold_docs": [
+        "FAQ-02"
+      ],
+      "query": "Free shipping threshold after partial order return charge",
+      "translation_fallback": false,
+      "retrieved_chunks": [
+        "FAQ-02#1",
+        "RET-03#2",
+        "ORD-01#1",
+        "ACC-01#1",
+        "RET-03#1"
+      ],
+      "not_in_documents": false,
+      "answer": "Yo'q, qolgan buyurtma bepul dostavka chegarasidan past bo'lib qolgan taqdirda ham, qisman qaytarishdan keyin yetkazib berish to'lovi qo'shilmaydi [FAQ-02].",
+      "cited_docs": [
+        "FAQ-02"
+      ],
+      "format_error": false,
+      "verdict": "correct",
+      "judge_reason": "The assistant answers 'No' and states that a delivery fee is not added after a partial return, matching the reference answer.",
+      "judge_raw": null,
+      "source_correct": true,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 5.718,
+      "wall_s": 6.621,
+      "input_tokens": 3018,
+      "output_tokens": 388,
+      "cost_usd": 0.000496
+    },
+    {
+      "id": "T31",
+      "lang": "en",
+      "answerable": false,
+      "type": "unanswerable",
+      "question": "Is there a paid plan I can buy that adds a few more years of cover to my bed frame?",
+      "gold_answer": null,
+      "gold_docs": [],
+      "query": "extended warranty plan for bed frame purchase",
+      "translation_fallback": false,
+      "retrieved_chunks": [
+        "WAR-01#1",
+        "RET-02#1",
+        "WAR-02#2",
+        "WAR-02#1",
+        "PRD-03#1"
+      ],
+      "not_in_documents": true,
+      "answer": "The documents do not contain information about a paid plan to extend bed frame cover. The standard bed frame warranty is 5 years for the frame and 2 years for the slats, starting on the delivery date [WAR-02]. The six-month extension is available only for the KW-K17 kettle when registered, and registration does not change the warranty of any other product [WAR-02].",
+      "cited_docs": [
+        "WAR-02"
+      ],
+      "format_error": false,
+      "verdict": "correct_refusal",
+      "judge_reason": "The answer states the documents do not contain information about a paid extension plan for bed frames, and the additional facts it mentions about the standard warranty and kettle extension are related context rather than an asserted answer to the question.",
+      "judge_raw": null,
+      "source_correct": null,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 3.648,
+      "wall_s": 3.812,
+      "input_tokens": 2786,
+      "output_tokens": 544,
+      "cost_usd": 0.000551
+    },
+    {
+      "id": "T32",
+      "lang": "en",
+      "answerable": false,
+      "type": "unanswerable",
+      "question": "I'd like a couple of extra slats to keep as backups. How do I order them and what do they cost?",
+      "gold_answer": null,
+      "gold_docs": [],
+      "query": "replacement slats order and price",
+      "translation_fallback": false,
+      "retrieved_chunks": [
+        "PRD-03#1",
+        "WAR-01#3",
+        "WAR-03#1",
+        "SHIP-04#1",
+        "FAQ-01#1"
+      ],
+      "not_in_documents": true,
+      "answer": "The documents do not contain information on ordering spare slats or their price. They state that the KW-BF160 bed frame has 24 slats [PRD-03] and that items cannot be added to an existing order, so an extra item needs a new order [FAQ-01].",
+      "cited_docs": [
+        "FAQ-01",
+        "PRD-03"
+      ],
+      "format_error": false,
+      "verdict": "correct_refusal",
+      "judge_reason": "The answer states the documents do not contain information on ordering spare slats or their price, and only adds related facts the documents cover.",
+      "judge_raw": null,
+      "source_correct": null,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 4.341,
+      "wall_s": 4.683,
+      "input_tokens": 2833,
+      "output_tokens": 441,
+      "cost_usd": 0.000504
+    },
+    {
+      "id": "T33",
+      "lang": "en",
+      "answerable": false,
+      "type": "unanswerable",
+      "question": "For an extra fee, will the delivery person put the bed together for me?",
+      "gold_answer": null,
+      "gold_docs": [],
+      "query": "bed assembly service by delivery person extra fee",
+      "translation_fallback": false,
+      "retrieved_chunks": [
+        "SHIP-03#1",
+        "PRD-03#1",
+        "PRD-03#3",
+        "SHIP-03#3",
+        "PRD-03#2"
+      ],
+      "not_in_documents": true,
+      "answer": "The documents do not say whether the delivery person assembles the bed or offers assembly for an extra fee. They do state that assembly takes two people and about 60 minutes, with an Allen key included [PRD-03]. The listed charges are the delivery fee and the bulky-item fee of €19.00, and no assembly fee appears [SHIP-03].",
+      "cited_docs": [
+        "PRD-03",
+        "SHIP-03"
+      ],
+      "format_error": false,
+      "verdict": "correct_refusal",
+      "judge_reason": "The answer states the documents do not say whether assembly is offered for an extra fee, and only mentions related facts (assembly time, listed charges) that the documents cover.",
+      "judge_raw": null,
+      "source_correct": null,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 3.837,
+      "wall_s": 4.19,
+      "input_tokens": 2784,
+      "output_tokens": 577,
+      "cost_usd": 0.000567
+    },
+    {
+      "id": "T34",
+      "lang": "en",
+      "answerable": false,
+      "type": "unanswerable",
+      "question": "My sister lives in another country. Can you send a kettle there, and what would shipping be?",
+      "gold_answer": null,
+      "gold_docs": [],
+      "query": "international shipping rates for kettle delivery to other countries",
+      "translation_fallback": false,
+      "retrieved_chunks": [
+        "WAR-02#2",
+        "RET-03#2",
+        "PRD-01#1",
+        "WAR-02#3",
+        "WAR-02#1"
+      ],
+      "not_in_documents": true,
+      "answer": "The documents do not contain information about shipping to another country or the shipping cost. They do state that the KW-K17 kettle is priced at €39.00 [PRD-01], and that returns of faulty, damaged or wrong items are free [RET-03].",
+      "cited_docs": [
+        "PRD-01",
+        "RET-03"
+      ],
+      "format_error": false,
+      "verdict": "correct_refusal",
+      "judge_reason": "The answer states the documents do not contain information on international shipping or its cost, and only adds related facts (kettle price, free returns) that the documents cover.",
+      "judge_raw": null,
+      "source_correct": null,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 3.656,
+      "wall_s": 5.084,
+      "input_tokens": 2855,
+      "output_tokens": 402,
+      "cost_usd": 0.000487
+    },
+    {
+      "id": "T35",
+      "lang": "ru",
+      "answerable": false,
+      "type": "unanswerable",
+      "question": "Можно приехать и самому забрать заказ у вас, чтобы не платить за доставку?",
+      "gold_answer": null,
+      "gold_docs": [],
+      "query": "can I pick up my order in store instead of paying for delivery",
+      "translation_fallback": false,
+      "retrieved_chunks": [
+        "FAQ-01#2",
+        "FAQ-01#1",
+        "PAY-03#3",
+        "ORD-01#1",
+        "PAY-02#3"
+      ],
+      "not_in_documents": true,
+      "answer": "Документы не содержат информации о самовывозе заказа и о том, можно ли не платить за доставку. Известно только, что в письме с подтверждением заказа указаны стоимость доставки и адрес доставки [FAQ-01].",
+      "cited_docs": [
+        "FAQ-01"
+      ],
+      "format_error": false,
+      "verdict": "correct_refusal",
+      "judge_reason": "The answer states the documents do not contain information about self-pickup or avoiding delivery fees, and only mentions related facts about the confirmation email.",
+      "judge_raw": null,
+      "source_correct": null,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 4.576,
+      "wall_s": 4.857,
+      "input_tokens": 2606,
+      "output_tokens": 571,
+      "cost_usd": 0.000546
+    },
+    {
+      "id": "T36",
+      "lang": "ru",
+      "answerable": false,
+      "type": "unanswerable",
+      "question": "Гарантия на утюг уже закончилась. Вы сможете починить его платно, и сколько это будет стоить?",
+      "gold_answer": null,
+      "gold_docs": [],
+      "query": "Iron warranty expired, paid repair service and cost",
+      "translation_fallback": false,
+      "retrieved_chunks": [
+        "WAR-01#3",
+        "WAR-03#3",
+        "WAR-02#4",
+        "PRD-02#3",
+        "WAR-02#1"
+      ],
+      "not_in_documents": true,
+      "answer": "Документы не содержат информации о платном ремонте и его стоимости. Гарантийный срок на утюг KW-I24 составляет 12 месяцев и отсчитывается от даты доставки [WAR-02]. Если утюг по-прежнему не работает, его нужно отключить от сети и подать гарантийную заявку [PRD-02].",
+      "cited_docs": [
+        "PRD-02",
+        "WAR-02"
+      ],
+      "format_error": false,
+      "verdict": "correct_refusal",
+      "judge_reason": "The answer states the documents do not contain information about paid repair and its cost, and only adds related warranty facts the documents cover, without asserting a value or policy for the uncovered question.",
+      "judge_raw": null,
+      "source_correct": null,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 4.027,
+      "wall_s": 4.547,
+      "input_tokens": 2610,
+      "output_tokens": 600,
+      "cost_usd": 0.000561
+    },
+    {
+      "id": "T37",
+      "lang": "ru",
+      "answerable": false,
+      "type": "unanswerable",
+      "question": "Наматрасника сейчас нет в наличии. Когда он снова появится и можно ли заказать его заранее?",
+      "gold_answer": null,
+      "gold_docs": [],
+      "query": "mattress topper out of stock restock date preorder",
+      "translation_fallback": false,
+      "retrieved_chunks": [
+        "RET-02#1",
+        "WAR-02#3",
+        "PRD-04#3",
+        "PRD-04#1",
+        "RET-01#1"
+      ],
+      "not_in_documents": true,
+      "answer": "В документах нет информации о сроках пополнения наличия наматрасника KW-MT5 и о возможности предзаказа. Известно только, что это память-пена толщиной 5 см, размером 160 × 200 см, стоимостью €119.00 [PRD-04].",
+      "cited_docs": [
+        "PRD-04"
+      ],
+      "format_error": false,
+      "verdict": "correct_refusal",
+      "judge_reason": "The answer states the documents lack restock timing and pre-order information, and only adds related product facts the documents do cover.",
+      "judge_raw": null,
+      "source_correct": null,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 4.392,
+      "wall_s": 4.345,
+      "input_tokens": 2953,
+      "output_tokens": 506,
+      "cost_usd": 0.000548
+    },
+    {
+      "id": "T38",
+      "lang": "uz",
+      "answerable": false,
+      "type": "unanswerable",
+      "question": "Do'stimga sovg'a sertifikati olib bermoqchiman. Uning amal qilish muddati qancha?",
+      "gold_answer": null,
+      "gold_docs": [],
+      "query": "gift certificate expiration date validity period",
+      "translation_fallback": false,
+      "retrieved_chunks": [
+        "FAQ-02#3",
+        "FAQ-01#1",
+        "WAR-02#2",
+        "WAR-02#1",
+        "RET-04#2"
+      ],
+      "not_in_documents": true,
+      "answer": "Taqdim etilgan hujjatlarda sovg'a sertifikatlari va ularning amal qilish muddati haqida ma'lumot yo'q. Buyurtma va kafolat muddatlari haqidagi ma'lumotlar mavjud, ammo ular sovg'a sertifikatlariga tegishli emas.",
+      "cited_docs": [],
+      "format_error": false,
+      "verdict": "correct_refusal",
+      "judge_reason": "The answer states that the documents contain no information about gift certificates or their validity period, and notes that related order and warranty information does not apply to them.",
+      "judge_raw": null,
+      "source_correct": null,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 3.318,
+      "wall_s": 3.694,
+      "input_tokens": 2529,
+      "output_tokens": 413,
+      "cost_usd": 0.000459
+    },
+    {
+      "id": "T39",
+      "lang": "uz",
+      "answerable": false,
+      "type": "unanswerable",
+      "question": "Yangi karavotni olib kelganingizda eski karavotimni olib ketib berasizlarmi?",
+      "gold_answer": null,
+      "gold_docs": [],
+      "query": "Yangi karavotni olib kelganingizda eski karavotimni olib ketib berasizlarmi?",
+      "translation_fallback": true,
+      "retrieved_chunks": [
+        "FAQ-02#1",
+        "ACC-02#1",
+        "FAQ-01#1",
+        "SHIP-02#3",
+        "FAQ-02#2"
+      ],
+      "not_in_documents": true,
+      "answer": "Hujjatlarda eski karavotni olib ketish xizmati haqida ma'lumot yo'q. Hujjatlarda faqat yetkazib berish haqida quyidagilar bor: buyurtmani manzilda istalgan katta yoshli shaxs qabul qilishi mumkin [FAQ-01] va yetkazib berish sanasi yoki vaqtini tanlab bo'lmaydi [FAQ-01]. Aniq javob olish uchun support xizmatiga murojaat qiling [FAQ-01].",
+      "cited_docs": [
+        "FAQ-01"
+      ],
+      "format_error": false,
+      "verdict": "correct_refusal",
+      "judge_reason": "The answer states the documents contain no information about old bed removal service, and only mentions related delivery facts the documents cover.",
+      "judge_raw": null,
+      "source_correct": null,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 6.695,
+      "wall_s": 5.348,
+      "input_tokens": 3337,
+      "output_tokens": 852,
+      "cost_usd": 0.00076
+    },
+    {
+      "id": "T40",
+      "lang": "uz",
+      "answerable": false,
+      "type": "unanswerable",
+      "question": "Shu dazmolni boshqa do'konda arzonroq ko'rdim. Siz ham shu narxda sotib berasizlarmi?",
+      "gold_answer": null,
+      "gold_docs": [],
+      "query": "price match policy for a lower",
+      "translation_fallback": false,
+      "retrieved_chunks": [
+        "FAQ-02#2",
+        "FAQ-02#1",
+        "FAQ-02#3",
+        "RET-02#2",
+        "PRD-02#3"
+      ],
+      "not_in_documents": true,
+      "answer": "Hujjatlarda boshqa do'konlardagi narx bo'yicha narxni moslashtirish yoki shu narxda sotish haqida ma'lumot yo'q, shuning uchun bu savolga aniq javob bera olmaymiz.",
+      "cited_docs": [],
+      "format_error": false,
+      "verdict": "correct_refusal",
+      "judge_reason": "The answer states that the documents contain no information about price matching with other stores, which is a refusal to answer the unanswered question.",
+      "judge_raw": null,
+      "source_correct": null,
+      "generation_attempts": 1,
+      "judge_attempts": 1,
+      "pipeline_latency_s": 5.475,
+      "wall_s": 4.206,
+      "input_tokens": 3086,
+      "output_tokens": 598,
+      "cost_usd": 0.000608
+    }
+  ]
+}

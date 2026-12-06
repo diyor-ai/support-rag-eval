@@ -1,0 +1,14 @@
+{
+  "since": "2026-12-06T17:12:41",
+  "calls": {
+    "query_translation": 47,
+    "generation": 76,
+    "judge": 76
+  },
+  "by_purpose": {
+    "query_translation": 0.001685,
+    "generation": 0.040899,
+    "judge": 0.010075
+  },
+  "total_usd": 0.052659
+}

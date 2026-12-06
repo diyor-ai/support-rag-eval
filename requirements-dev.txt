@@ -1,0 +1,4 @@
+# Enough to run the tests in CI: no torch, no model download, no API calls.
+pytest
+fastapi
+httpx

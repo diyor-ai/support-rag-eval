@@ -1,0 +1,3622 @@
+{
+  "ceilings": {
+    "dev": {
+      "all": {
+        "n": 6,
+        "needing": {
+          "1": 5,
+          "2": 1
+        },
+        "max hit@1": "5/6",
+        "max hit@3": "6/6",
+        "max hit@5": "6/6",
+        "max mrr@10": 0.917
+      },
+      "en": {
+        "n": 2,
+        "needing": {
+          "1": 2
+        },
+        "max hit@1": "2/2",
+        "max hit@3": "2/2",
+        "max hit@5": "2/2",
+        "max mrr@10": 1.0
+      },
+      "ru": {
+        "n": 2,
+        "needing": {
+          "1": 2
+        },
+        "max hit@1": "2/2",
+        "max hit@3": "2/2",
+        "max hit@5": "2/2",
+        "max mrr@10": 1.0
+      },
+      "uz": {
+        "n": 2,
+        "needing": {
+          "1": 1,
+          "2": 1
+        },
+        "max hit@1": "1/2",
+        "max hit@3": "2/2",
+        "max hit@5": "2/2",
+        "max mrr@10": 0.75
+      }
+    },
+    "test": {
+      "all": {
+        "n": 30,
+        "needing": {
+          "1": 18,
+          "2": 10,
+          "3": 2
+        },
+        "max hit@1": "18/30",
+        "max hit@3": "30/30",
+        "max hit@5": "30/30",
+        "max mrr@10": 0.789
+      },
+      "en": {
+        "n": 10,
+        "needing": {
+          "1": 6,
+          "2": 4
+        },
+        "max hit@1": "6/10",
+        "max hit@3": "10/10",
+        "max hit@5": "10/10",
+        "max mrr@10": 0.8
+      },
+      "ru": {
+        "n": 10,
+        "needing": {
+          "1": 6,
+          "2": 3,
+          "3": 1
+        },
+        "max hit@1": "6/10",
+        "max hit@3": "10/10",
+        "max hit@5": "10/10",
+        "max mrr@10": 0.783
+      },
+      "uz": {
+        "n": 10,
+        "needing": {
+          "1": 6,
+          "2": 3,
+          "3": 1
+        },
+        "max hit@1": "6/10",
+        "max hit@3": "10/10",
+        "max hit@5": "10/10",
+        "max mrr@10": 0.783
+      }
+    }
+  },
+  "answer_types": {
+    "dev": {
+      "all": {
+        "answerable": 6,
+        "No": 2,
+        "Yes": 1,
+        "open": 3
+      },
+      "en": {
+        "answerable": 2,
+        "No": 1,
+        "Yes": 0,
+        "open": 1
+      },
+      "ru": {
+        "answerable": 2,
+        "No": 0,
+        "Yes": 1,
+        "open": 1
+      },
+      "uz": {
+        "answerable": 2,
+        "No": 1,
+        "Yes": 0,
+        "open": 1
+      }
+    },
+    "test": {
+      "all": {
+        "answerable": 30,
+        "No": 10,
+        "Yes": 10,
+        "open": 10
+      },
+      "en": {
+        "answerable": 10,
+        "No": 4,
+        "Yes": 2,
+        "open": 4
+      },
+      "ru": {
+        "answerable": 10,
+        "No": 2,
+        "Yes": 3,
+        "open": 5
+      },
+      "uz": {
+        "answerable": 10,
+        "No": 4,
+        "Yes": 5,
+        "open": 1
+      }
+    }
+  },
+  "split": "test",
+  "chunks": {
+    "count": 83,
+    "max_tokens_observed": 300
+  },
+  "translations": {
+    "T01": {
+      "lang": "en",
+      "question": "I live on an island and I'm eyeing the KW-BF160. What will getting it to me cost in total fees?",
+      "query": "KW-BF160 shipping fees to island",
+      "translation_fallback": false,
+      "attempts": 1,
+      "rejected": [],
+      "calls": [
+        {
+          "input_tokens": 198,
+          "output_tokens": 16,
+          "latency_s": 1.889,
+          "cached": false
+        }
+      ]
+    },
+    "T02": {
+      "lang": "en",
+      "question": "I boiled water in my new kettle once and then decided I don't like it. It arrived five days ago. Can I send it back for my money?",
+      "query": "kettle return policy within 30 days refund after delivery",
+      "translation_fallback": false,
+      "attempts": 1,
+      "rejected": [],
+      "calls": [
+        {
+          "input_tokens": 204,
+          "output_tokens": 19,
+          "latency_s": 0.916,
+          "cached": false
+        }
+      ]
+    },
+    "T03": {
+      "lang": "en",
+      "question": "If I pick the fastest shipping to a mainland address at half past eleven on a Tuesday morning, which day should the parcel reach me? No holidays that week.",
+      "query": "fastest shipping delivery time mainland address order placed Tuesday morning",
+      "translation_fallback": false,
+      "attempts": 1,
+      "rejected": [],
+      "calls": [
+        {
+          "input_tokens": 214,
+          "output_tokens": 26,
+          "latency_s": 1.232,
+          "cached": false
+        }
+      ]
+    },
+    "T04": {
+      "lang": "en",
+      "question": "I'm in Zone 2. Can I give the courier cash for a steam iron when it shows up?",
+      "query": "cash on delivery payment for steam iron shipping zone 2",
+      "translation_fallback": false,
+      "attempts": 1,
+      "rejected": [],
+      "calls": [
+        {
+          "input_tokens": 194,
+          "output_tokens": 22,
+          "latency_s": 1.03,
+          "cached": false
+        }
+      ]
+    },
+    "T05": {
+      "lang": "en",
+      "question": "The light bulb that was included with my floor lamp burnt out after two months. Is that a warranty case?",
+      "query": "floor lamp included light bulb burnt out warranty coverage",
+      "translation_fallback": false,
+      "attempts": 1,
+      "rejected": [],
+      "calls": [
+        {
+          "input_tokens": 195,
+          "output_tokens": 22,
+          "latency_s": 1.036,
+          "cached": false
+        }
+      ]
+    },
+    "T06": {
+      "lang": "en",
+      "question": "I got a steam iron from the clearance section ten months ago and now it won't heat up. Will you still do something about it, even though it was final sale?",
+      "query": "steam iron clearance final sale warranty defective not heating return policy",
+      "translation_fallback": false,
+      "attempts": 1,
+      "rejected": [],
+      "calls": [
+        {
+          "input_tokens": 207,
+          "output_tokens": 23,
+          "latency_s": 1.221,
+          "cached": false
+        }
+      ]
+    },
+    "T07": {
+      "lang": "en",
+      "question": "My bank transfer for a standard-delivery order landed with you on Wednesday at 3 pm. When does the parcel leave? Ordinary week.",
+      "query": "bank transfer payment standard delivery dispatch time after payment received",
+      "translation_fallback": false,
+      "attempts": 1,
+      "rejected": [],
+      "calls": [
+        {
+          "input_tokens": 211,
+          "output_tokens": 23,
+          "latency_s": 1.112,
+          "cached": false
+        }
+      ]
+    },
+    "T08": {
+      "lang": "en",
+      "question": "I asked for a new password last night and the link in the email is dead this morning. Why?",
+      "query": "password reset link expired or invalid",
+      "translation_fallback": false,
+      "attempts": 1,
+      "rejected": [],
+      "calls": [
+        {
+          "input_tokens": 188,
+          "output_tokens": 12,
+          "latency_s": 1.022,
+          "cached": false
+        }
+      ]
+    },
+    "T09": {
+      "lang": "en",
+      "question": "The only item in my order turned out to be defective and you're giving me my money back. Does the shipping charge I paid come back to me too?",
+      "query": "refund shipping charge for defective item returned order",
+      "translation_fallback": false,
+      "attempts": 1,
+      "rejected": [],
+      "calls": [
+        {
+          "input_tokens": 203,
+          "output_tokens": 16,
+          "latency_s": 1.432,
+          "cached": false
+        }
+      ]
+    },
+    "T10": {
+      "lang": "en",
+      "question": "Can someone chat with me on your website on a Sunday afternoon?",
+      "query": "live chat support hours Sunday",
+      "translation_fallback": false,
+      "attempts": 1,
+      "rejected": [],
+      "calls": [
+        {
+          "input_tokens": 185,
+          "output_tokens": 12,
+          "latency_s": 1.021,
+          "cached": false
+        }
+      ]
+    },
+    "T11": {
+      "lang": "ru",
+      "question": "Я оплатил заказ картой в субботу днём. Когда его отправят? Праздников на этой неделе нет.",
+      "query": "When will my order ship after paying by card on Saturday afternoon?",
+      "translation_fallback": false,
+      "attempts": 1,
+      "rejected": [],
+      "calls": [
+        {
+          "input_tokens": 202,
+          "output_tokens": 23,
+          "latency_s": 1.257,
+          "cached": false
+        }
+      ]
+    },
+    "T12": {
+      "lang": "ru",
+      "question": "Хочу заказать только паровой утюг с обычной доставкой по материку. Сколько возьмут за доставку?",
+      "query": "Steam iron standard shipping fee mainland delivery",
+      "translation_fallback": false,
+      "attempts": 1,
+      "rejected": [],
+      "calls": [
+        {
+          "input_tokens": 202,
+          "output_tokens": 20,
+          "latency_s": 1.12,
+          "cached": false
+        }
+      ]
+    },
+    "T13": {
+      "lang": "ru",
+      "question": "Начал собирать кровать, прикрутил пару деталей и понял, что она мне не подходит. Можно вернуть?",
+      "query": "return opened bed frame after partial assembly, returns policy",
+      "translation_fallback": false,
+      "attempts": 1,
+      "rejected": [],
+      "calls": [
+        {
+          "input_tokens": 204,
+          "output_tokens": 20,
+          "latency_s": 1.003,
+          "cached": false
+        }
+      ]
+    },
+    "T14": {
+      "lang": "ru",
+      "question": "Посылку с возвратом вы уже получили на складе. Сколько максимум ждать деньги?",
+      "query": "Refund timing after return package received at warehouse",
+      "translation_fallback": false,
+      "attempts": 1,
+      "rejected": [],
+      "calls": [
+        {
+          "input_tokens": 196,
+          "output_tokens": 16,
+          "latency_s": 1.125,
+          "cached": false
+        }
+      ]
+    },
+    "T15": {
+      "lang": "ru",
+      "question": "Чайник привезли 20 дней назад, я его даже не включал. Могу вернуть просто потому что передумал?",
+      "query": "Return policy for unused kettle after 20 days, changed mind",
+      "translation_fallback": false,
+      "attempts": 1,
+      "rejected": [],
+      "calls": [
+        {
+          "input_tokens": 202,
+          "output_tokens": 22,
+          "latency_s": 1.021,
+          "cached": false
+        }
+      ]
+    },
+    "T16": {
+      "lang": "ru",
+      "question": "Можно налить в чайник уксус, чтобы убрать накипь?",
+      "query": "Can I use vinegar in the kettle to remove limescale?",
+      "translation_fallback": false,
+      "attempts": 1,
+      "rejected": [],
+      "calls": [
+        {
+          "input_tokens": 187,
+          "output_tokens": 22,
+          "latency_s": 1.12,
+          "cached": false
+        }
+      ]
+    },
+    "T17": {
+      "lang": "ru",
+      "question": "Я собрал кровать сразу после доставки, а через три года треснула рама. Это ещё гарантийный случай?",
+      "query": "warranty claim bed frame cracked after three years",
+      "translation_fallback": false,
+      "attempts": 1,
+      "rejected": [],
+      "calls": [
+        {
+          "input_tokens": 202,
+          "output_tokens": 17,
+          "latency_s": 1.371,
+          "cached": false
+        }
+      ]
+    },
+    "T18": {
+      "lang": "ru",
+      "question": "Заказ ещё не отправили. Можно перенаправить его к родителям, если они живут в той же зоне доставки?",
+      "query": "Redirect order delivery to another address before shipment, same delivery zone",
+      "translation_fallback": false,
+      "attempts": 2,
+      "rejected": [
+        {
+          "output": "Russian question: order not shipped yet, can it be redirected to parents' address if they live in the same delivery zone?\n\nQuery: change delivery address for order not yet shipped\n\n<br>\n\nAct",
+          "reason": "more than one line"
+        }
+      ],
+      "calls": [
+        {
+          "input_tokens": 203,
+          "output_tokens": 60,
+          "latency_s": 1.132,
+          "cached": false
+        },
+        {
+          "input_tokens": 203,
+          "output_tokens": 24,
+          "latency_s": 1.042,
+          "cached": false
+        }
+      ]
+    },
+    "T19": {
+      "lang": "ru",
+      "question": "Беру наматрасник с оплатой наличными при получении, доставка обычная по материку. Сколько всего отдать курьеру?",
+      "query": "cash on delivery total cost mattress protector standard shipping mainland",
+      "translation_fallback": false,
+      "attempts": 1,
+      "rejected": [],
+      "calls": [
+        {
+          "input_tokens": 207,
+          "output_tokens": 24,
+          "latency_s": 1.062,
+          "cached": false
+        }
+      ]
+    },
+    "T20": {
+      "lang": "ru",
+      "question": "Живу в отдалённом районе, курьер два раза не застал меня дома. Сколько посылка будет ждать и во что обойдётся повторная отправка, если я не успею забрать? Оплачивал картой, товар не крупногабаритный.",
+      "query": "Failed delivery twice remote area: storage time for parcel and redelivery fee if not picked up, card payment, non-bulky item",
+      "translation_fallback": false,
+      "attempts": 1,
+      "rejected": [],
+      "calls": [
+        {
+          "input_tokens": 245,
+          "output_tokens": 44,
+          "latency_s": 1.206,
+          "cached": false
+        }
+      ]
+    },
+    "T21": {
+      "lang": "uz",
+      "question": "Orolda yashayman. Topper bilan choynakni birga olsam, oddiy dostavka tekin bo'ladimi?",
+      "query": "Orolda yashayman. Topper bilan choynakni birga olsam, oddiy dostavka tekin bo'ladimi?",
+      "translation_fallback": true,
+      "attempts": 2,
+      "rejected": [
+        {
+          "output": "Uzbek question: \"I live abroad (far away?). If I buy a topper together with a teapot, will regular delivery be free?\" Actually \"Orolda yashayman\" means \"I live in",
+          "reason": "more than 25 words"
+        },
+        {
+          "output": "Uzbek question: \"I live abroad (or 'on the way'? 'Orolda' means 'on the island'/'in Orol'... actually 'Orolda' = in Orol (",
+          "reason": "label prefix"
+        }
+      ],
+      "calls": [
+        {
+          "input_tokens": 207,
+          "output_tokens": 60,
+          "latency_s": 1.33,
+          "cached": false
+        },
+        {
+          "input_tokens": 207,
+          "output_tokens": 60,
+          "latency_s": 1.809,
+          "cached": false
+        }
+      ]
+    },
+    "T22": {
+      "lang": "uz",
+      "question": "Topperning yopiq gigiyena paketini ochib qo'ydim, lekin yoqmadi. Endi qaytarib bersam bo'ladimi?",
+      "query": "Topperning yopiq gigiyena paketini ochib qo'ydim, lekin yoqmadi. Endi qaytarib bersam bo'ladimi?",
+      "translation_fallback": true,
+      "attempts": 2,
+      "rejected": [
+        {
+          "output": "Translation: \"I opened the sealed hygiene package of a topper, but didn't like it. Can I return it now?\" Query: return opened hygiene product mattress topper policy.\n\nActually",
+          "reason": "more than one line"
+        },
+        {
+          "output": "Translation: \"I opened the sealed hygiene package of a topper, but didn't like it. Can I return it now?\"\n\nQuery: return opened mattress topper hygiene product after opening",
+          "reason": "more than one line"
+        }
+      ],
+      "calls": [
+        {
+          "input_tokens": 218,
+          "output_tokens": 60,
+          "latency_s": 1.182,
+          "cached": false
+        },
+        {
+          "input_tokens": 218,
+          "output_tokens": 59,
+          "latency_s": 1.238,
+          "cached": false
+        }
+      ]
+    },
+    "T23": {
+      "lang": "uz",
+      "question": "Choynak kelganiga 20 kun bo'ldi. Hozir saytda ro'yxatdan o'tkazsam, kafolati uzayadimi?",
+      "query": "Teapot arrived 20 days ago; does registering on the site extend the warranty?",
+      "translation_fallback": false,
+      "attempts": 1,
+      "rejected": [],
+      "calls": [
+        {
+          "input_tokens": 218,
+          "output_tokens": 29,
+          "latency_s": 1.018,
+          "cached": false
+        }
+      ]
+    },
+    "T24": {
+      "lang": "uz",
+      "question": "Torsher orolga yetib kelganiga 10 kun bo'ldi, hali ishlatmadim. Fikrimdan qaytdim — qaytarsam bo'ladimi va bu menga qanchaga tushadi?",
+      "query": "Return policy for unused item delivered 10 days ago, return shipping cost",
+      "translation_fallback": false,
+      "attempts": 1,
+      "rejected": [],
+      "calls": [
+        {
+          "input_tokens": 241,
+          "output_tokens": 26,
+          "latency_s": 2.048,
+          "cached": false
+        }
+      ]
+    },
+    "T25": {
+      "lang": "uz",
+      "question": "Kafolat bo'yicha ariza bermoqchiman. Nimalarni jo'natishim kerak va javob qachon keladi?",
+      "query": "Kafolat bo'yicha ariza bermoqchiman. Nimalarni jo'natishim kerak va javob qachon keladi?",
+      "translation_fallback": true,
+      "attempts": 2,
+      "rejected": [
+        {
+          "output": "Uzbek question: \"I want to file a warranty claim. What do I need to send and when will the response come?\"\n\nQuery: warranty claim how to submit required documents response time",
+          "reason": "more than one line"
+        },
+        {
+          "output": "Uzbek: \"I want to submit a warranty claim. What do I need to send and when will I get a response?\"\n\nQuery: warranty claim submission required documents and response time",
+          "reason": "more than one line"
+        }
+      ],
+      "calls": [
+        {
+          "input_tokens": 210,
+          "output_tokens": 53,
+          "latency_s": 1.098,
+          "cached": false
+        },
+        {
+          "input_tokens": 210,
+          "output_tokens": 53,
+          "latency_s": 1.071,
+          "cached": false
+        }
+      ]
+    },
+    "T26": {
+      "lang": "uz",
+      "question": "Torsherga 10 vattlik E27 LED lampochka qo'ysam bo'ladimi?",
+      "query": "Torsherga 10 W E27 LED bulb compatibility",
+      "translation_fallback": false,
+      "attempts": 1,
+      "rejected": [],
+      "calls": [
+        {
+          "input_tokens": 198,
+          "output_tokens": 23,
+          "latency_s": 0.955,
+          "cached": false
+        }
+      ]
+    },
+    "T27": {
+      "lang": "uz",
+      "question": "Orolda emasman, asosiy hududda yashayman. Karavotni tezkor yetkazib berish bilan buyurtma qilsam bo'ladimi?",
+      "query": "Orolda emasman, asosiy hududda yashayman. Karavotni tezkor yetkazib berish bilan buyurtma qilsam bo'ladimi?",
+      "translation_fallback": true,
+      "attempts": 2,
+      "rejected": [
+        {
+          "output": "",
+          "reason": "empty"
+        },
+        {
+          "output": "Uzbek question: \"I'm not on the road (not on the way?), I live in the main area. Can I order the bed with express delivery?\" Actually \"Orolda emasman\" = \"I'm",
+          "reason": "more than 25 words"
+        }
+      ],
+      "calls": [
+        {
+          "input_tokens": 219,
+          "output_tokens": 60,
+          "latency_s": 1.227,
+          "cached": false
+        },
+        {
+          "input_tokens": 219,
+          "output_tokens": 60,
+          "latency_s": 1.173,
+          "cached": false
+        }
+      ]
+    },
+    "T28": {
+      "lang": "uz",
+      "question": "tezkor dostavka tanlasam, kuryerga naqd pul bilan to'lasam bo'ladimi?",
+      "query": "Express delivery with cash payment to courier",
+      "translation_fallback": false,
+      "attempts": 1,
+      "rejected": [],
+      "calls": [
+        {
+          "input_tokens": 203,
+          "output_tokens": 15,
+          "latency_s": 1.372,
+          "cached": false
+        }
+      ]
+    },
+    "T29": {
+      "lang": "uz",
+      "question": "Topperni 2 yil ishlatdim, o'rtasi 2,5 sm cho'kib qoldi. Bu kafolatga kiradimi? Sizlarga jo'natish uchun pul to'laymanmi?",
+      "query": "Mattress warranty coverage for sagging after 2 years and who pays return shipping",
+      "translation_fallback": false,
+      "attempts": 1,
+      "rejected": [],
+      "calls": [
+        {
+          "input_tokens": 240,
+          "output_tokens": 29,
+          "latency_s": 1.525,
+          "cached": false
+        }
+      ]
+    },
+    "T30": {
+      "lang": "uz",
+      "question": "Buyurtmadan bitta narsani qaytardim, qolganining summasi bepul dostavka chegarasidan kam bo'lib qoldi. Endi mendan dostavka puli olinadimi?",
+      "query": "Free shipping threshold after partial order return charge",
+      "translation_fallback": false,
+      "attempts": 1,
+      "rejected": [],
+      "calls": [
+        {
+          "input_tokens": 233,
+          "output_tokens": 17,
+          "latency_s": 0.992,
+          "cached": false
+        }
+      ]
+    },
+    "T31": {
+      "lang": "en",
+      "question": "Is there a paid plan I can buy that adds a few more years of cover to my bed frame?",
+      "query": "extended warranty plan for bed frame purchase",
+      "translation_fallback": false,
+      "attempts": 1,
+      "rejected": [],
+      "calls": [
+        {
+          "input_tokens": 192,
+          "output_tokens": 17,
+          "latency_s": 1.125,
+          "cached": false
+        }
+      ]
+    },
+    "T32": {
+      "lang": "en",
+      "question": "I'd like a couple of extra slats to keep as backups. How do I order them and what do they cost?",
+      "query": "replacement slats order and price",
+      "translation_fallback": false,
+      "attempts": 1,
+      "rejected": [],
+      "calls": [
+        {
+          "input_tokens": 194,
+          "output_tokens": 10,
+          "latency_s": 1.109,
+          "cached": false
+        }
+      ]
+    },
+    "T33": {
+      "lang": "en",
+      "question": "For an extra fee, will the delivery person put the bed together for me?",
+      "query": "bed assembly service by delivery person extra fee",
+      "translation_fallback": false,
+      "attempts": 1,
+      "rejected": [],
+      "calls": [
+        {
+          "input_tokens": 184,
+          "output_tokens": 17,
+          "latency_s": 1.049,
+          "cached": false
+        }
+      ]
+    },
+    "T34": {
+      "lang": "en",
+      "question": "My sister lives in another country. Can you send a kettle there, and what would shipping be?",
+      "query": "international shipping rates for kettle delivery to other countries",
+      "translation_fallback": false,
+      "attempts": 1,
+      "rejected": [],
+      "calls": [
+        {
+          "input_tokens": 190,
+          "output_tokens": 19,
+          "latency_s": 1.222,
+          "cached": false
+        }
+      ]
+    },
+    "T35": {
+      "lang": "ru",
+      "question": "Можно приехать и самому забрать заказ у вас, чтобы не платить за доставку?",
+      "query": "can I pick up my order in store instead of paying for delivery",
+      "translation_fallback": false,
+      "attempts": 1,
+      "rejected": [],
+      "calls": [
+        {
+          "input_tokens": 194,
+          "output_tokens": 20,
+          "latency_s": 0.971,
+          "cached": false
+        }
+      ]
+    },
+    "T36": {
+      "lang": "ru",
+      "question": "Гарантия на утюг уже закончилась. Вы сможете починить его платно, и сколько это будет стоить?",
+      "query": "Iron warranty expired, paid repair service and cost",
+      "translation_fallback": false,
+      "attempts": 1,
+      "rejected": [],
+      "calls": [
+        {
+          "input_tokens": 202,
+          "output_tokens": 19,
+          "latency_s": 1.175,
+          "cached": false
+        }
+      ]
+    },
+    "T37": {
+      "lang": "ru",
+      "question": "Наматрасника сейчас нет в наличии. Когда он снова появится и можно ли заказать его заранее?",
+      "query": "mattress topper out of stock restock date preorder",
+      "translation_fallback": false,
+      "attempts": 1,
+      "rejected": [],
+      "calls": [
+        {
+          "input_tokens": 201,
+          "output_tokens": 17,
+          "latency_s": 1.174,
+          "cached": false
+        }
+      ]
+    },
+    "T38": {
+      "lang": "uz",
+      "question": "Do'stimga sovg'a sertifikati olib bermoqchiman. Uning amal qilish muddati qancha?",
+      "query": "gift certificate expiration date validity period",
+      "translation_fallback": false,
+      "attempts": 1,
+      "rejected": [],
+      "calls": [
+        {
+          "input_tokens": 204,
+          "output_tokens": 14,
+          "latency_s": 1.058,
+          "cached": false
+        }
+      ]
+    },
+    "T39": {
+      "lang": "uz",
+      "question": "Yangi karavotni olib kelganingizda eski karavotimni olib ketib berasizlarmi?",
+      "query": "Yangi karavotni olib kelganingizda eski karavotimni olib ketib berasizlarmi?",
+      "translation_fallback": true,
+      "attempts": 2,
+      "rejected": [
+        {
+          "output": "Uzbek question: \"When you deliver the new bed, will you take away my old bed?\"\n\nQuery: haul away old bed when delivering new bed",
+          "reason": "more than one line"
+        },
+        {
+          "output": "Uzbek question: \"When you deliver the new bed, do you take away my old bed?\"\n\nQuery: haul away old bed when delivering new bed",
+          "reason": "more than one line"
+        }
+      ],
+      "calls": [
+        {
+          "input_tokens": 199,
+          "output_tokens": 47,
+          "latency_s": 1.452,
+          "cached": false
+        },
+        {
+          "input_tokens": 199,
+          "output_tokens": 47,
+          "latency_s": 1.242,
+          "cached": false
+        }
+      ]
+    },
+    "T40": {
+      "lang": "uz",
+      "question": "Shu dazmolni boshqa do'konda arzonroq ko'rdim. Siz ham shu narxda sotib berasizlarmi?",
+      "query": "price match policy for a lower",
+      "translation_fallback": false,
+      "attempts": 2,
+      "rejected": [
+        {
+          "output": "",
+          "reason": "empty"
+        }
+      ],
+      "calls": [
+        {
+          "input_tokens": 212,
+          "output_tokens": 60,
+          "latency_s": 1.244,
+          "cached": false
+        },
+        {
+          "input_tokens": 212,
+          "output_tokens": 60,
+          "latency_s": 1.29,
+          "cached": false
+        }
+      ]
+    }
+  },
+  "translation_fallbacks": 5,
+  "configs": {
+    "a_dense_original": {
+      "retrieval": {
+        "all": {
+          "n": 30,
+          "hit@1": 0.23333333333333334,
+          "hit@3": 0.6333333333333333,
+          "hit@5": 0.7,
+          "mrr@10": 0.4228703703703704
+        },
+        "en": {
+          "n": 10,
+          "hit@1": 0.4,
+          "hit@3": 0.7,
+          "hit@5": 0.8,
+          "mrr@10": 0.5533333333333333
+        },
+        "ru": {
+          "n": 10,
+          "hit@1": 0.3,
+          "hit@3": 0.6,
+          "hit@5": 0.7,
+          "mrr@10": 0.4416666666666667
+        },
+        "uz": {
+          "n": 10,
+          "hit@1": 0.0,
+          "hit@3": 0.6,
+          "hit@5": 0.6,
+          "mrr@10": 0.27361111111111114
+        }
+      },
+      "questions": [
+        {
+          "id": "T01",
+          "lang": "en",
+          "answerable": true,
+          "gold_docs": [
+            "SHIP-03",
+            "PRD-03"
+          ],
+          "query": "I live on an island and I'm eyeing the KW-BF160. What will getting it to me cost in total fees?",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "SHIP-03#1",
+            "PRD-03#1",
+            "PRD-03#3",
+            "WAR-02#1",
+            "SHIP-03#2",
+            "WAR-02#2",
+            "RET-02#1",
+            "RET-01#1",
+            "SHIP-03#3",
+            "SHIP-01#1"
+          ]
+        },
+        {
+          "id": "T02",
+          "lang": "en",
+          "answerable": true,
+          "gold_docs": [
+            "RET-02"
+          ],
+          "query": "I boiled water in my new kettle once and then decided I don't like it. It arrived five days ago. Can I send it back for my money?",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "RET-03#2",
+            "ACC-01#1",
+            "RET-01#1",
+            "WAR-02#2",
+            "FAQ-01#1",
+            "RET-03#3",
+            "ACC-02#1",
+            "RET-01#3",
+            "FAQ-02#1",
+            "WAR-02#1"
+          ]
+        },
+        {
+          "id": "T03",
+          "lang": "en",
+          "answerable": true,
+          "gold_docs": [
+            "SHIP-01",
+            "SHIP-02"
+          ],
+          "query": "If I pick the fastest shipping to a mainland address at half past eleven on a Tuesday morning, which day should the parcel reach me? No holidays that week.",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "SHIP-01#1",
+            "SHIP-01#2",
+            "SHIP-02#2",
+            "SHIP-04#2",
+            "SHIP-02#1",
+            "FAQ-01#1",
+            "SHIP-04#4",
+            "RET-01#2",
+            "FAQ-01#2",
+            "FAQ-02#2"
+          ]
+        },
+        {
+          "id": "T04",
+          "lang": "en",
+          "answerable": true,
+          "gold_docs": [
+            "PAY-03"
+          ],
+          "query": "I'm in Zone 2. Can I give the courier cash for a steam iron when it shows up?",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "SHIP-01#1",
+            "PAY-03#2",
+            "SHIP-03#1",
+            "SHIP-03#2",
+            "FAQ-01#1",
+            "PAY-03#3",
+            "FAQ-02#2",
+            "ACC-01#1",
+            "SHIP-04#1",
+            "RET-03#3"
+          ]
+        },
+        {
+          "id": "T05",
+          "lang": "en",
+          "answerable": true,
+          "gold_docs": [
+            "WAR-02"
+          ],
+          "query": "The light bulb that was included with my floor lamp burnt out after two months. Is that a warranty case?",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "WAR-02#1",
+            "WAR-01#1",
+            "WAR-01#2",
+            "WAR-03#1",
+            "WAR-01#3",
+            "FAQ-02#3",
+            "WAR-02#4",
+            "WAR-03#3",
+            "WAR-02#2",
+            "PRD-05#3"
+          ]
+        },
+        {
+          "id": "T06",
+          "lang": "en",
+          "answerable": true,
+          "gold_docs": [
+            "WAR-01",
+            "WAR-02"
+          ],
+          "query": "I got a steam iron from the clearance section ten months ago and now it won't heat up. Will you still do something about it, even though it was final sale?",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "PRD-02#3",
+            "PRD-02#4",
+            "WAR-02#1",
+            "ACC-02#1",
+            "RET-02#1",
+            "PRD-02#2",
+            "WAR-03#2",
+            "ACC-02#2",
+            "ACC-01#1",
+            "RET-02#2"
+          ]
+        },
+        {
+          "id": "T07",
+          "lang": "en",
+          "answerable": true,
+          "gold_docs": [
+            "PAY-02",
+            "SHIP-02"
+          ],
+          "query": "My bank transfer for a standard-delivery order landed with you on Wednesday at 3 pm. When does the parcel leave? Ordinary week.",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "SHIP-04#4",
+            "SHIP-01#2",
+            "SHIP-04#2",
+            "FAQ-02#2",
+            "SHIP-02#2",
+            "SHIP-01#1",
+            "FAQ-01#2",
+            "RET-01#2",
+            "FAQ-01#1",
+            "ORD-01#3"
+          ]
+        },
+        {
+          "id": "T08",
+          "lang": "en",
+          "answerable": true,
+          "gold_docs": [
+            "ACC-01"
+          ],
+          "query": "I asked for a new password last night and the link in the email is dead this morning. Why?",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "ACC-01#3",
+            "ACC-02#2",
+            "ACC-01#2",
+            "ACC-02#1",
+            "ACC-01#1",
+            "FAQ-01#2",
+            "RET-01#3",
+            "PAY-01#2",
+            "CON-01#3",
+            "RET-01#2"
+          ]
+        },
+        {
+          "id": "T09",
+          "lang": "en",
+          "answerable": true,
+          "gold_docs": [
+            "RET-04"
+          ],
+          "query": "The only item in my order turned out to be defective and you're giving me my money back. Does the shipping charge I paid come back to me too?",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "RET-04#3",
+            "SHIP-04#1",
+            "RET-04#1",
+            "FAQ-02#3",
+            "PAY-03#3",
+            "SHIP-03#4",
+            "FAQ-02#1",
+            "FAQ-02#2",
+            "FAQ-01#2",
+            "RET-03#3"
+          ]
+        },
+        {
+          "id": "T10",
+          "lang": "en",
+          "answerable": true,
+          "gold_docs": [
+            "CON-01"
+          ],
+          "query": "Can someone chat with me on your website on a Sunday afternoon?",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "CON-01#3",
+            "CON-01#2",
+            "FAQ-01#1",
+            "ACC-01#1",
+            "FAQ-01#2",
+            "CON-01#1",
+            "FAQ-02#2",
+            "SHIP-02#1",
+            "PAY-02#2",
+            "SHIP-04#2"
+          ]
+        },
+        {
+          "id": "T11",
+          "lang": "ru",
+          "answerable": true,
+          "gold_docs": [
+            "SHIP-02"
+          ],
+          "query": "Я оплатил заказ картой в субботу днём. Когда его отправят? Праздников на этой неделе нет.",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "SHIP-02#2",
+            "PAY-02#2",
+            "SHIP-02#3",
+            "SHIP-04#2",
+            "SHIP-01#1",
+            "PAY-03#3",
+            "SHIP-01#2",
+            "SHIP-02#1",
+            "FAQ-01#2",
+            "SHIP-03#1"
+          ]
+        },
+        {
+          "id": "T12",
+          "lang": "ru",
+          "answerable": true,
+          "gold_docs": [
+            "PRD-02",
+            "SHIP-03"
+          ],
+          "query": "Хочу заказать только паровой утюг с обычной доставкой по материку. Сколько возьмут за доставку?",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "SHIP-03#1",
+            "SHIP-03#2",
+            "ACC-01#1",
+            "FAQ-01#1",
+            "FAQ-02#1",
+            "RET-04#3",
+            "RET-01#3",
+            "RET-03#3",
+            "SHIP-01#1",
+            "SHIP-04#1"
+          ]
+        },
+        {
+          "id": "T13",
+          "lang": "ru",
+          "answerable": true,
+          "gold_docs": [
+            "RET-02"
+          ],
+          "query": "Начал собирать кровать, прикрутил пару деталей и понял, что она мне не подходит. Можно вернуть?",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "PRD-03#3",
+            "RET-01#3",
+            "RET-02#1",
+            "RET-01#1",
+            "WAR-02#1",
+            "PRD-04#3",
+            "FAQ-02#1",
+            "FAQ-02#3",
+            "RET-03#3",
+            "RET-02#3"
+          ]
+        },
+        {
+          "id": "T14",
+          "lang": "ru",
+          "answerable": true,
+          "gold_docs": [
+            "RET-04"
+          ],
+          "query": "Посылку с возвратом вы уже получили на складе. Сколько максимум ждать деньги?",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "RET-04#3",
+            "RET-04#1",
+            "RET-03#3",
+            "PAY-03#3",
+            "SHIP-04#1",
+            "FAQ-02#1",
+            "RET-04#4",
+            "SHIP-04#2",
+            "ACC-01#1",
+            "FAQ-02#3"
+          ]
+        },
+        {
+          "id": "T15",
+          "lang": "ru",
+          "answerable": true,
+          "gold_docs": [
+            "RET-01"
+          ],
+          "query": "Чайник привезли 20 дней назад, я его даже не включал. Могу вернуть просто потому что передумал?",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "RET-01#1",
+            "FAQ-02#1",
+            "RET-01#3",
+            "RET-03#3",
+            "ACC-01#1",
+            "RET-01#2",
+            "RET-02#1",
+            "PAY-03#3",
+            "FAQ-02#3",
+            "RET-04#3"
+          ]
+        },
+        {
+          "id": "T16",
+          "lang": "ru",
+          "answerable": true,
+          "gold_docs": [
+            "PRD-01"
+          ],
+          "query": "Можно налить в чайник уксус, чтобы убрать накипь?",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "PRD-02#3",
+            "ACC-01#1",
+            "PRD-01#3",
+            "ACC-02#1",
+            "FAQ-01#1",
+            "PRD-04#2",
+            "PRD-02#4",
+            "PRD-02#1",
+            "PRD-05#3",
+            "CON-01#2"
+          ]
+        },
+        {
+          "id": "T17",
+          "lang": "ru",
+          "answerable": true,
+          "gold_docs": [
+            "WAR-01",
+            "WAR-02"
+          ],
+          "query": "Я собрал кровать сразу после доставки, а через три года треснула рама. Это ещё гарантийный случай?",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "WAR-02#1",
+            "WAR-01#1",
+            "PRD-03#3",
+            "WAR-02#2",
+            "WAR-02#3",
+            "FAQ-02#3",
+            "RET-01#1",
+            "RET-02#1",
+            "WAR-02#4",
+            "WAR-03#3"
+          ]
+        },
+        {
+          "id": "T18",
+          "lang": "ru",
+          "answerable": true,
+          "gold_docs": [
+            "ORD-01"
+          ],
+          "query": "Заказ ещё не отправили. Можно перенаправить его к родителям, если они живут в той же зоне доставки?",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "SHIP-03#1",
+            "SHIP-01#1",
+            "RET-03#3",
+            "PAY-03#3",
+            "FAQ-01#1",
+            "FAQ-02#1",
+            "PAY-03#2",
+            "FAQ-02#2",
+            "RET-01#3",
+            "RET-04#3"
+          ]
+        },
+        {
+          "id": "T19",
+          "lang": "ru",
+          "answerable": true,
+          "gold_docs": [
+            "PRD-04",
+            "SHIP-03",
+            "PAY-03"
+          ],
+          "query": "Беру наматрасник с оплатой наличными при получении, доставка обычная по материку. Сколько всего отдать курьеру?",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "PAY-03#3",
+            "SHIP-03#1",
+            "FAQ-01#1",
+            "SHIP-04#1",
+            "ACC-01#1",
+            "FAQ-02#1",
+            "SHIP-03#2",
+            "FAQ-01#2",
+            "RET-04#3",
+            "PAY-03#1"
+          ]
+        },
+        {
+          "id": "T20",
+          "lang": "ru",
+          "answerable": true,
+          "gold_docs": [
+            "SHIP-04",
+            "SHIP-03"
+          ],
+          "query": "Живу в отдалённом районе, курьер два раза не застал меня дома. Сколько посылка будет ждать и во что обойдётся повторная отправка, если я не успею забрать? Оплачивал картой, товар не крупногабаритный.",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "SHIP-03#1",
+            "PAY-03#3",
+            "SHIP-01#1",
+            "SHIP-04#1",
+            "FAQ-01#2",
+            "RET-03#3",
+            "SHIP-02#3",
+            "SHIP-04#2",
+            "RET-04#3",
+            "FAQ-02#2"
+          ]
+        },
+        {
+          "id": "T21",
+          "lang": "uz",
+          "answerable": true,
+          "gold_docs": [
+            "PRD-04",
+            "PRD-01",
+            "SHIP-03"
+          ],
+          "query": "Orolda yashayman. Topper bilan choynakni birga olsam, oddiy dostavka tekin bo'ladimi?",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "ACC-01#1",
+            "PRD-03#3",
+            "WAR-02#1",
+            "SHIP-03#2",
+            "SHIP-03#1",
+            "PRD-04#3",
+            "PRD-04#2",
+            "FAQ-02#1",
+            "FAQ-01#1",
+            "ACC-02#1"
+          ]
+        },
+        {
+          "id": "T22",
+          "lang": "uz",
+          "answerable": true,
+          "gold_docs": [
+            "RET-02"
+          ],
+          "query": "Topperning yopiq gigiyena paketini ochib qo'ydim, lekin yoqmadi. Endi qaytarib bersam bo'ladimi?",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "ACC-01#1",
+            "FAQ-02#1",
+            "RET-02#3",
+            "ACC-02#1",
+            "RET-03#3",
+            "RET-01#3",
+            "SHIP-03#1",
+            "FAQ-01#1",
+            "RET-02#4",
+            "RET-02#1"
+          ]
+        },
+        {
+          "id": "T23",
+          "lang": "uz",
+          "answerable": true,
+          "gold_docs": [
+            "WAR-02"
+          ],
+          "query": "Choynak kelganiga 20 kun bo'ldi. Hozir saytda ro'yxatdan o'tkazsam, kafolati uzayadimi?",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "ACC-02#1",
+            "ACC-01#1",
+            "WAR-02#1",
+            "SHIP-02#3",
+            "WAR-02#2",
+            "FAQ-01#1",
+            "ACC-02#2",
+            "ACC-01#2",
+            "FAQ-02#3",
+            "FAQ-02#1"
+          ]
+        },
+        {
+          "id": "T24",
+          "lang": "uz",
+          "answerable": true,
+          "gold_docs": [
+            "RET-01",
+            "RET-03"
+          ],
+          "query": "Torsher orolga yetib kelganiga 10 kun bo'ldi, hali ishlatmadim. Fikrimdan qaytdim — qaytarsam bo'ladimi va bu menga qanchaga tushadi?",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "ACC-01#1",
+            "FAQ-02#3",
+            "FAQ-02#1",
+            "FAQ-01#1",
+            "SHIP-04#1",
+            "RET-01#3",
+            "ACC-02#1",
+            "RET-03#3",
+            "SHIP-04#2",
+            "RET-01#1"
+          ]
+        },
+        {
+          "id": "T25",
+          "lang": "uz",
+          "answerable": true,
+          "gold_docs": [
+            "WAR-03"
+          ],
+          "query": "Kafolat bo'yicha ariza bermoqchiman. Nimalarni jo'natishim kerak va javob qachon keladi?",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "SHIP-02#3",
+            "FAQ-02#1",
+            "RET-03#3",
+            "SHIP-03#4",
+            "RET-01#3",
+            "ACC-02#1",
+            "SHIP-03#1",
+            "PAY-03#2",
+            "WAR-03#2",
+            "FAQ-01#3"
+          ]
+        },
+        {
+          "id": "T26",
+          "lang": "uz",
+          "answerable": true,
+          "gold_docs": [
+            "PRD-05"
+          ],
+          "query": "Torsherga 10 vattlik E27 LED lampochka qo'ysam bo'ladimi?",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "ACC-01#1",
+            "WAR-02#1",
+            "PRD-05#1",
+            "WAR-03#2",
+            "FAQ-01#1",
+            "SHIP-03#1",
+            "FAQ-02#1",
+            "SHIP-03#2",
+            "RET-01#3",
+            "PRD-05#2"
+          ]
+        },
+        {
+          "id": "T27",
+          "lang": "uz",
+          "answerable": true,
+          "gold_docs": [
+            "SHIP-01",
+            "SHIP-03"
+          ],
+          "query": "Orolda emasman, asosiy hududda yashayman. Karavotni tezkor yetkazib berish bilan buyurtma qilsam bo'ladimi?",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "SHIP-03#1",
+            "SHIP-01#1",
+            "SHIP-02#3",
+            "PAY-03#2",
+            "SHIP-03#2",
+            "FAQ-02#1",
+            "ACC-02#1",
+            "FAQ-01#1",
+            "RET-02#4",
+            "ACC-01#1"
+          ]
+        },
+        {
+          "id": "T28",
+          "lang": "uz",
+          "answerable": true,
+          "gold_docs": [
+            "PAY-03"
+          ],
+          "query": "tezkor dostavka tanlasam, kuryerga naqd pul bilan to'lasam bo'ladimi?",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "SHIP-03#3",
+            "PAY-03#2",
+            "FAQ-02#1",
+            "SHIP-03#1",
+            "ACC-01#1",
+            "SHIP-03#2",
+            "FAQ-01#1",
+            "PAY-03#3",
+            "FAQ-01#2",
+            "SHIP-02#3"
+          ]
+        },
+        {
+          "id": "T29",
+          "lang": "uz",
+          "answerable": true,
+          "gold_docs": [
+            "WAR-02",
+            "WAR-03"
+          ],
+          "query": "Topperni 2 yil ishlatdim, o'rtasi 2,5 sm cho'kib qoldi. Bu kafolatga kiradimi? Sizlarga jo'natish uchun pul to'laymanmi?",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "WAR-02#1",
+            "ACC-01#1",
+            "WAR-02#3",
+            "FAQ-01#1",
+            "FAQ-02#1",
+            "SHIP-03#1",
+            "WAR-01#3",
+            "RET-04#3",
+            "FAQ-02#3",
+            "PRD-04#3"
+          ]
+        },
+        {
+          "id": "T30",
+          "lang": "uz",
+          "answerable": true,
+          "gold_docs": [
+            "FAQ-02"
+          ],
+          "query": "Buyurtmadan bitta narsani qaytardim, qolganining summasi bepul dostavka chegarasidan kam bo'lib qoldi. Endi mendan dostavka puli olinadimi?",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "SHIP-03#1",
+            "FAQ-02#1",
+            "RET-04#3",
+            "SHIP-03#2",
+            "SHIP-03#4",
+            "SHIP-03#3",
+            "RET-03#3",
+            "PAY-03#3",
+            "SHIP-02#3",
+            "PAY-03#2"
+          ]
+        },
+        {
+          "id": "T31",
+          "lang": "en",
+          "answerable": false,
+          "gold_docs": [],
+          "query": "Is there a paid plan I can buy that adds a few more years of cover to my bed frame?",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "WAR-02#1",
+            "WAR-01#1",
+            "SHIP-03#1",
+            "PRD-03#3",
+            "FAQ-01#1",
+            "WAR-02#2",
+            "PRD-03#1",
+            "WAR-02#3",
+            "ACC-01#1",
+            "PRD-04#3"
+          ]
+        },
+        {
+          "id": "T32",
+          "lang": "en",
+          "answerable": false,
+          "gold_docs": [],
+          "query": "I'd like a couple of extra slats to keep as backups. How do I order them and what do they cost?",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "FAQ-01#1",
+            "ACC-02#2",
+            "ACC-01#1",
+            "ACC-01#2",
+            "SHIP-03#3",
+            "FAQ-01#2",
+            "SHIP-03#1",
+            "SHIP-03#2",
+            "ACC-02#1",
+            "SHIP-01#1"
+          ]
+        },
+        {
+          "id": "T33",
+          "lang": "en",
+          "answerable": false,
+          "gold_docs": [],
+          "query": "For an extra fee, will the delivery person put the bed together for me?",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "SHIP-03#1",
+            "FAQ-01#1",
+            "ACC-01#1",
+            "SHIP-03#3",
+            "SHIP-03#2",
+            "PRD-03#1",
+            "PRD-03#3",
+            "PRD-03#4",
+            "PRD-03#2",
+            "RET-01#3"
+          ]
+        },
+        {
+          "id": "T34",
+          "lang": "en",
+          "answerable": false,
+          "gold_docs": [],
+          "query": "My sister lives in another country. Can you send a kettle there, and what would shipping be?",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "WAR-02#2",
+            "WAR-02#1",
+            "ACC-01#1",
+            "FAQ-01#1",
+            "SHIP-03#1",
+            "WAR-02#3",
+            "PRD-01#1",
+            "RET-03#2",
+            "ACC-02#1",
+            "PRD-01#2"
+          ]
+        },
+        {
+          "id": "T35",
+          "lang": "ru",
+          "answerable": false,
+          "gold_docs": [],
+          "query": "Можно приехать и самому забрать заказ у вас, чтобы не платить за доставку?",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "SHIP-03#1",
+            "FAQ-01#2",
+            "PAY-03#2",
+            "ACC-01#1",
+            "FAQ-01#1",
+            "SHIP-03#2",
+            "PAY-03#3",
+            "SHIP-01#1",
+            "RET-03#3",
+            "FAQ-02#1"
+          ]
+        },
+        {
+          "id": "T36",
+          "lang": "ru",
+          "answerable": false,
+          "gold_docs": [],
+          "query": "Гарантия на утюг уже закончилась. Вы сможете починить его платно, и сколько это будет стоить?",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "WAR-03#3",
+            "WAR-03#1",
+            "WAR-01#1",
+            "WAR-03#2",
+            "FAQ-02#3",
+            "WAR-02#1",
+            "ACC-01#1",
+            "FAQ-02#1",
+            "RET-02#1",
+            "WAR-02#3"
+          ]
+        },
+        {
+          "id": "T37",
+          "lang": "ru",
+          "answerable": false,
+          "gold_docs": [],
+          "query": "Наматрасника сейчас нет в наличии. Когда он снова появится и можно ли заказать его заранее?",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "ACC-01#1",
+            "FAQ-01#1",
+            "RET-03#3",
+            "FAQ-02#3",
+            "RET-01#3",
+            "SHIP-04#1",
+            "WAR-02#1",
+            "WAR-02#2",
+            "FAQ-01#2",
+            "ACC-02#1"
+          ]
+        },
+        {
+          "id": "T38",
+          "lang": "uz",
+          "answerable": false,
+          "gold_docs": [],
+          "query": "Do'stimga sovg'a sertifikati olib bermoqchiman. Uning amal qilish muddati qancha?",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "ACC-01#1",
+            "FAQ-01#1",
+            "WAR-03#2",
+            "RET-01#3",
+            "FAQ-02#3",
+            "ACC-01#2",
+            "WAR-02#3",
+            "FAQ-02#1",
+            "ACC-02#1",
+            "WAR-02#1"
+          ]
+        },
+        {
+          "id": "T39",
+          "lang": "uz",
+          "answerable": false,
+          "gold_docs": [],
+          "query": "Yangi karavotni olib kelganingizda eski karavotimni olib ketib berasizlarmi?",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "FAQ-02#1",
+            "ACC-02#1",
+            "FAQ-01#1",
+            "SHIP-02#3",
+            "FAQ-02#2",
+            "ACC-01#1",
+            "RET-01#2",
+            "ACC-02#2",
+            "FAQ-01#2",
+            "SHIP-03#1"
+          ]
+        },
+        {
+          "id": "T40",
+          "lang": "uz",
+          "answerable": false,
+          "gold_docs": [],
+          "query": "Shu dazmolni boshqa do'konda arzonroq ko'rdim. Siz ham shu narxda sotib berasizlarmi?",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "SHIP-03#1",
+            "SHIP-03#2",
+            "SHIP-03#3",
+            "ACC-01#1",
+            "FAQ-02#1",
+            "FAQ-01#1",
+            "RET-04#3",
+            "PAY-03#2",
+            "SHIP-03#4",
+            "RET-03#3"
+          ]
+        }
+      ]
+    },
+    "b_hybrid_translated": {
+      "retrieval": {
+        "all": {
+          "n": 30,
+          "hit@1": 0.4,
+          "hit@3": 0.6333333333333333,
+          "hit@5": 0.7666666666666667,
+          "mrr@10": 0.5451322751322751
+        },
+        "en": {
+          "n": 10,
+          "hit@1": 0.4,
+          "hit@3": 0.7,
+          "hit@5": 0.8,
+          "mrr@10": 0.5516666666666666
+        },
+        "ru": {
+          "n": 10,
+          "hit@1": 0.5,
+          "hit@3": 0.6,
+          "hit@5": 0.8,
+          "mrr@10": 0.6092857142857142
+        },
+        "uz": {
+          "n": 10,
+          "hit@1": 0.3,
+          "hit@3": 0.6,
+          "hit@5": 0.7,
+          "mrr@10": 0.47444444444444445
+        }
+      },
+      "questions": [
+        {
+          "id": "T01",
+          "lang": "en",
+          "answerable": true,
+          "gold_docs": [
+            "SHIP-03",
+            "PRD-03"
+          ],
+          "query": "KW-BF160 shipping fees to island",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "SHIP-03#1",
+            "RET-01#1",
+            "PRD-03#1",
+            "PRD-03#3",
+            "RET-02#1",
+            "PRD-03#2",
+            "FAQ-01#1",
+            "RET-03#2",
+            "SHIP-03#2",
+            "WAR-02#1"
+          ]
+        },
+        {
+          "id": "T02",
+          "lang": "en",
+          "answerable": true,
+          "gold_docs": [
+            "RET-02"
+          ],
+          "query": "kettle return policy within 30 days refund after delivery",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "RET-01#1",
+            "WAR-02#2",
+            "RET-03#2",
+            "RET-03#1",
+            "WAR-02#3",
+            "RET-04#1",
+            "SHIP-04#1",
+            "ACC-02#1",
+            "RET-01#3",
+            "RET-02#3"
+          ]
+        },
+        {
+          "id": "T03",
+          "lang": "en",
+          "answerable": true,
+          "gold_docs": [
+            "SHIP-01",
+            "SHIP-02"
+          ],
+          "query": "fastest shipping delivery time mainland address order placed Tuesday morning",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "FAQ-01#1",
+            "SHIP-02#1",
+            "SHIP-01#2",
+            "SHIP-01#1",
+            "SHIP-02#2",
+            "ACC-01#1",
+            "FAQ-01#2",
+            "PAY-03#1",
+            "SHIP-03#1",
+            "ORD-01#2"
+          ]
+        },
+        {
+          "id": "T04",
+          "lang": "en",
+          "answerable": true,
+          "gold_docs": [
+            "PAY-03"
+          ],
+          "query": "cash on delivery payment for steam iron shipping zone 2",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "PAY-03#2",
+            "PAY-03#1",
+            "SHIP-03#2",
+            "SHIP-01#1",
+            "SHIP-03#1",
+            "SHIP-03#3",
+            "PAY-01#1",
+            "SHIP-04#1",
+            "RET-04#1",
+            "FAQ-01#1"
+          ]
+        },
+        {
+          "id": "T05",
+          "lang": "en",
+          "answerable": true,
+          "gold_docs": [
+            "WAR-02"
+          ],
+          "query": "floor lamp included light bulb burnt out warranty coverage",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "WAR-02#1",
+            "WAR-02#4",
+            "PRD-05#3",
+            "PRD-05#1",
+            "PRD-05#2",
+            "WAR-03#2",
+            "WAR-02#2",
+            "RET-01#1",
+            "WAR-01#1",
+            "WAR-01#2"
+          ]
+        },
+        {
+          "id": "T06",
+          "lang": "en",
+          "answerable": true,
+          "gold_docs": [
+            "WAR-01",
+            "WAR-02"
+          ],
+          "query": "steam iron clearance final sale warranty defective not heating return policy",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "RET-02#1",
+            "PRD-02#3",
+            "RET-01#1",
+            "WAR-01#1",
+            "RET-02#2",
+            "WAR-02#1",
+            "FAQ-02#3",
+            "WAR-02#2",
+            "PRD-02#4",
+            "WAR-02#4"
+          ]
+        },
+        {
+          "id": "T07",
+          "lang": "en",
+          "answerable": true,
+          "gold_docs": [
+            "PAY-02",
+            "SHIP-02"
+          ],
+          "query": "bank transfer payment standard delivery dispatch time after payment received",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "PAY-02#1",
+            "ORD-01#3",
+            "PAY-02#2",
+            "SHIP-02#3",
+            "SHIP-01#2",
+            "SHIP-02#2",
+            "SHIP-02#1",
+            "PAY-01#1",
+            "PAY-02#3",
+            "SHIP-01#1"
+          ]
+        },
+        {
+          "id": "T08",
+          "lang": "en",
+          "answerable": true,
+          "gold_docs": [
+            "ACC-01"
+          ],
+          "query": "password reset link expired or invalid",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "ACC-01#3",
+            "ACC-01#1",
+            "ACC-01#2",
+            "ACC-02#2",
+            "ACC-02#1",
+            "PAY-01#2",
+            "CON-01#3",
+            "FAQ-02#3",
+            "FAQ-01#1",
+            "SHIP-04#1"
+          ]
+        },
+        {
+          "id": "T09",
+          "lang": "en",
+          "answerable": true,
+          "gold_docs": [
+            "RET-04"
+          ],
+          "query": "refund shipping charge for defective item returned order",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "SHIP-04#1",
+            "RET-03#2",
+            "RET-04#1",
+            "RET-04#3",
+            "RET-04#4",
+            "RET-03#3",
+            "SHIP-04#3",
+            "FAQ-02#1",
+            "RET-02#2",
+            "ORD-01#1"
+          ]
+        },
+        {
+          "id": "T10",
+          "lang": "en",
+          "answerable": true,
+          "gold_docs": [
+            "CON-01"
+          ],
+          "query": "live chat support hours Sunday",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "CON-01#1",
+            "CON-01#2",
+            "CON-01#3",
+            "FAQ-01#2",
+            "PAY-01#2",
+            "FAQ-02#2",
+            "PAY-02#2",
+            "SHIP-04#4",
+            "SHIP-04#2",
+            "ORD-01#2"
+          ]
+        },
+        {
+          "id": "T11",
+          "lang": "ru",
+          "answerable": true,
+          "gold_docs": [
+            "SHIP-02"
+          ],
+          "query": "When will my order ship after paying by card on Saturday afternoon?",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "FAQ-01#2",
+            "PAY-02#2",
+            "PAY-01#1",
+            "PAY-02#1",
+            "CON-01#3",
+            "PAY-03#3",
+            "SHIP-02#2",
+            "PAY-02#3",
+            "PAY-01#2",
+            "FAQ-01#1"
+          ]
+        },
+        {
+          "id": "T12",
+          "lang": "ru",
+          "answerable": true,
+          "gold_docs": [
+            "PRD-02",
+            "SHIP-03"
+          ],
+          "query": "Steam iron standard shipping fee mainland delivery",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "SHIP-03#1",
+            "SHIP-01#1",
+            "SHIP-03#2",
+            "PAY-03#1",
+            "PRD-02#3",
+            "RET-03#2",
+            "PAY-03#2",
+            "SHIP-04#1",
+            "PRD-02#1",
+            "FAQ-01#1"
+          ]
+        },
+        {
+          "id": "T13",
+          "lang": "ru",
+          "answerable": true,
+          "gold_docs": [
+            "RET-02"
+          ],
+          "query": "return opened bed frame after partial assembly, returns policy",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "RET-02#3",
+            "RET-02#1",
+            "RET-01#3",
+            "RET-01#1",
+            "FAQ-02#1",
+            "PRD-03#1",
+            "PRD-03#4",
+            "WAR-01#1",
+            "PRD-03#3",
+            "PRD-03#2"
+          ]
+        },
+        {
+          "id": "T14",
+          "lang": "ru",
+          "answerable": true,
+          "gold_docs": [
+            "RET-04"
+          ],
+          "query": "Refund timing after return package received at warehouse",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "RET-04#1",
+            "RET-04#4",
+            "SHIP-04#1",
+            "SHIP-04#2",
+            "RET-03#1",
+            "RET-01#2",
+            "RET-03#2",
+            "ORD-01#3",
+            "RET-02#3",
+            "RET-03#3"
+          ]
+        },
+        {
+          "id": "T15",
+          "lang": "ru",
+          "answerable": true,
+          "gold_docs": [
+            "RET-01"
+          ],
+          "query": "Return policy for unused kettle after 20 days, changed mind",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "RET-01#1",
+            "RET-02#1",
+            "RET-03#1",
+            "WAR-02#2",
+            "RET-01#3",
+            "RET-03#2",
+            "RET-02#3",
+            "RET-02#2",
+            "RET-01#2",
+            "WAR-02#3"
+          ]
+        },
+        {
+          "id": "T16",
+          "lang": "ru",
+          "answerable": true,
+          "gold_docs": [
+            "PRD-01"
+          ],
+          "query": "Can I use vinegar in the kettle to remove limescale?",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "PRD-01#1",
+            "PRD-01#3",
+            "WAR-02#1",
+            "FAQ-01#1",
+            "WAR-02#4",
+            "PRD-02#1",
+            "PRD-01#4",
+            "ACC-02#1",
+            "FAQ-01#2",
+            "WAR-03#2"
+          ]
+        },
+        {
+          "id": "T17",
+          "lang": "ru",
+          "answerable": true,
+          "gold_docs": [
+            "WAR-01",
+            "WAR-02"
+          ],
+          "query": "warranty claim bed frame cracked after three years",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "WAR-02#1",
+            "RET-02#1",
+            "WAR-01#3",
+            "WAR-03#1",
+            "WAR-01#2",
+            "FAQ-02#3",
+            "WAR-01#1",
+            "WAR-03#3",
+            "WAR-02#2",
+            "RET-01#1"
+          ]
+        },
+        {
+          "id": "T18",
+          "lang": "ru",
+          "answerable": true,
+          "gold_docs": [
+            "ORD-01"
+          ],
+          "query": "Redirect order delivery to another address before shipment, same delivery zone",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "ORD-01#1",
+            "ORD-01#2",
+            "SHIP-01#1",
+            "ACC-02#2",
+            "PAY-03#2",
+            "RET-03#3",
+            "SHIP-03#3",
+            "ORD-01#3",
+            "ACC-01#1",
+            "FAQ-01#2"
+          ]
+        },
+        {
+          "id": "T19",
+          "lang": "ru",
+          "answerable": true,
+          "gold_docs": [
+            "PRD-04",
+            "SHIP-03",
+            "PAY-03"
+          ],
+          "query": "cash on delivery total cost mattress protector standard shipping mainland",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "SHIP-03#1",
+            "PAY-03#1",
+            "SHIP-04#1",
+            "PAY-03#2",
+            "SHIP-03#2",
+            "SHIP-01#1",
+            "PRD-03#1",
+            "RET-03#1",
+            "SHIP-03#3",
+            "RET-04#1"
+          ]
+        },
+        {
+          "id": "T20",
+          "lang": "ru",
+          "answerable": true,
+          "gold_docs": [
+            "SHIP-04",
+            "SHIP-03"
+          ],
+          "query": "Failed delivery twice remote area: storage time for parcel and redelivery fee if not picked up, card payment, non-bulky item",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "SHIP-04#1",
+            "FAQ-01#2",
+            "RET-04#1",
+            "SHIP-03#1",
+            "SHIP-03#4",
+            "SHIP-03#2",
+            "SHIP-03#3",
+            "RET-03#3",
+            "RET-04#3",
+            "FAQ-01#1"
+          ]
+        },
+        {
+          "id": "T21",
+          "lang": "uz",
+          "answerable": true,
+          "gold_docs": [
+            "PRD-04",
+            "PRD-01",
+            "SHIP-03"
+          ],
+          "query": "Orolda yashayman. Topper bilan choynakni birga olsam, oddiy dostavka tekin bo'ladimi?",
+          "translation_fallback": true,
+          "ranked_chunks": [
+            "PRD-04#2",
+            "WAR-02#1",
+            "PRD-04#3",
+            "WAR-02#3",
+            "RET-02#3",
+            "RET-01#3",
+            "PRD-04#1",
+            "RET-02#1",
+            "RET-01#1",
+            "ACC-01#1"
+          ]
+        },
+        {
+          "id": "T22",
+          "lang": "uz",
+          "answerable": true,
+          "gold_docs": [
+            "RET-02"
+          ],
+          "query": "Topperning yopiq gigiyena paketini ochib qo'ydim, lekin yoqmadi. Endi qaytarib bersam bo'ladimi?",
+          "translation_fallback": true,
+          "ranked_chunks": [
+            "ACC-01#1",
+            "FAQ-02#1",
+            "RET-02#3",
+            "ACC-02#1",
+            "RET-03#3",
+            "RET-01#3",
+            "SHIP-03#1",
+            "FAQ-01#1",
+            "RET-02#4",
+            "RET-02#1"
+          ]
+        },
+        {
+          "id": "T23",
+          "lang": "uz",
+          "answerable": true,
+          "gold_docs": [
+            "WAR-02"
+          ],
+          "query": "Teapot arrived 20 days ago; does registering on the site extend the warranty?",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "WAR-02#3",
+            "WAR-02#2",
+            "WAR-01#1",
+            "ACC-02#1",
+            "SHIP-04#1",
+            "WAR-01#3",
+            "RET-01#1",
+            "WAR-01#2",
+            "FAQ-02#3",
+            "WAR-02#1"
+          ]
+        },
+        {
+          "id": "T24",
+          "lang": "uz",
+          "answerable": true,
+          "gold_docs": [
+            "RET-01",
+            "RET-03"
+          ],
+          "query": "Return policy for unused item delivered 10 days ago, return shipping cost",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "RET-03#1",
+            "RET-02#2",
+            "RET-03#2",
+            "RET-04#1",
+            "RET-01#3",
+            "SHIP-04#1",
+            "ACC-01#1",
+            "RET-02#3",
+            "RET-01#1",
+            "FAQ-02#1"
+          ]
+        },
+        {
+          "id": "T25",
+          "lang": "uz",
+          "answerable": true,
+          "gold_docs": [
+            "WAR-03"
+          ],
+          "query": "Kafolat bo'yicha ariza bermoqchiman. Nimalarni jo'natishim kerak va javob qachon keladi?",
+          "translation_fallback": true,
+          "ranked_chunks": [
+            "SHIP-02#3",
+            "FAQ-02#1",
+            "RET-03#3",
+            "SHIP-03#4",
+            "RET-01#3",
+            "ACC-02#1",
+            "SHIP-03#1",
+            "PAY-03#2",
+            "WAR-03#2",
+            "FAQ-01#3"
+          ]
+        },
+        {
+          "id": "T26",
+          "lang": "uz",
+          "answerable": true,
+          "gold_docs": [
+            "PRD-05"
+          ],
+          "query": "Torsherga 10 W E27 LED bulb compatibility",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "PRD-05#1",
+            "PRD-05#2",
+            "PRD-05#3",
+            "WAR-02#4",
+            "ACC-01#1",
+            "WAR-03#2",
+            "PRD-01#1",
+            "WAR-02#1",
+            "PRD-02#1",
+            "RET-04#3"
+          ]
+        },
+        {
+          "id": "T27",
+          "lang": "uz",
+          "answerable": true,
+          "gold_docs": [
+            "SHIP-01",
+            "SHIP-03"
+          ],
+          "query": "Orolda emasman, asosiy hududda yashayman. Karavotni tezkor yetkazib berish bilan buyurtma qilsam bo'ladimi?",
+          "translation_fallback": true,
+          "ranked_chunks": [
+            "SHIP-03#1",
+            "SHIP-01#1",
+            "SHIP-02#3",
+            "PAY-03#2",
+            "SHIP-03#2",
+            "FAQ-02#1",
+            "ACC-02#1",
+            "FAQ-01#1",
+            "RET-02#4",
+            "ACC-01#1"
+          ]
+        },
+        {
+          "id": "T28",
+          "lang": "uz",
+          "answerable": true,
+          "gold_docs": [
+            "PAY-03"
+          ],
+          "query": "Express delivery with cash payment to courier",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "PAY-01#1",
+            "PAY-03#1",
+            "PAY-03#2",
+            "SHIP-03#1",
+            "PAY-03#3",
+            "SHIP-03#2",
+            "SHIP-01#1",
+            "RET-04#1",
+            "FAQ-01#1",
+            "SHIP-02#3"
+          ]
+        },
+        {
+          "id": "T29",
+          "lang": "uz",
+          "answerable": true,
+          "gold_docs": [
+            "WAR-02",
+            "WAR-03"
+          ],
+          "query": "Mattress warranty coverage for sagging after 2 years and who pays return shipping",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "WAR-02#1",
+            "WAR-01#3",
+            "WAR-02#3",
+            "RET-02#1",
+            "FAQ-02#3",
+            "RET-01#3",
+            "RET-01#1",
+            "WAR-01#2",
+            "WAR-02#2",
+            "RET-03#2"
+          ]
+        },
+        {
+          "id": "T30",
+          "lang": "uz",
+          "answerable": true,
+          "gold_docs": [
+            "FAQ-02"
+          ],
+          "query": "Free shipping threshold after partial order return charge",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "FAQ-02#1",
+            "RET-03#2",
+            "ORD-01#1",
+            "ACC-01#1",
+            "RET-03#1",
+            "SHIP-03#3",
+            "SHIP-03#4",
+            "RET-04#3",
+            "SHIP-03#2",
+            "ORD-01#3"
+          ]
+        },
+        {
+          "id": "T31",
+          "lang": "en",
+          "answerable": false,
+          "gold_docs": [],
+          "query": "extended warranty plan for bed frame purchase",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "WAR-01#1",
+            "RET-02#1",
+            "WAR-02#2",
+            "WAR-02#1",
+            "PRD-03#1",
+            "RET-01#1",
+            "RET-02#3",
+            "WAR-02#3",
+            "RET-01#3",
+            "PRD-03#4"
+          ]
+        },
+        {
+          "id": "T32",
+          "lang": "en",
+          "answerable": false,
+          "gold_docs": [],
+          "query": "replacement slats order and price",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "PRD-03#1",
+            "WAR-01#3",
+            "WAR-03#1",
+            "SHIP-04#1",
+            "FAQ-01#1",
+            "WAR-02#1",
+            "FAQ-01#2",
+            "PRD-05#1",
+            "PRD-03#2",
+            "WAR-02#2"
+          ]
+        },
+        {
+          "id": "T33",
+          "lang": "en",
+          "answerable": false,
+          "gold_docs": [],
+          "query": "bed assembly service by delivery person extra fee",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "SHIP-03#1",
+            "PRD-03#1",
+            "PRD-03#3",
+            "SHIP-03#3",
+            "PRD-03#2",
+            "PRD-03#4",
+            "FAQ-01#1",
+            "PAY-03#1",
+            "SHIP-03#2",
+            "RET-01#3"
+          ]
+        },
+        {
+          "id": "T34",
+          "lang": "en",
+          "answerable": false,
+          "gold_docs": [],
+          "query": "international shipping rates for kettle delivery to other countries",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "WAR-02#2",
+            "RET-03#2",
+            "PRD-01#1",
+            "WAR-02#3",
+            "WAR-02#1",
+            "RET-01#1",
+            "RET-04#3",
+            "RET-03#1",
+            "FAQ-01#1",
+            "SHIP-03#1"
+          ]
+        },
+        {
+          "id": "T35",
+          "lang": "ru",
+          "answerable": false,
+          "gold_docs": [],
+          "query": "can I pick up my order in store instead of paying for delivery",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "FAQ-01#2",
+            "FAQ-01#1",
+            "PAY-03#3",
+            "ORD-01#1",
+            "PAY-02#3",
+            "FAQ-01#3",
+            "FAQ-02#2",
+            "ORD-01#3",
+            "FAQ-02#1",
+            "SHIP-03#2"
+          ]
+        },
+        {
+          "id": "T36",
+          "lang": "ru",
+          "answerable": false,
+          "gold_docs": [],
+          "query": "Iron warranty expired, paid repair service and cost",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "WAR-01#3",
+            "WAR-03#3",
+            "WAR-02#4",
+            "PRD-02#3",
+            "WAR-02#1",
+            "WAR-01#1",
+            "RET-02#2",
+            "FAQ-02#3",
+            "SHIP-04#1",
+            "WAR-02#2"
+          ]
+        },
+        {
+          "id": "T37",
+          "lang": "ru",
+          "answerable": false,
+          "gold_docs": [],
+          "query": "mattress topper out of stock restock date preorder",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "RET-02#1",
+            "WAR-02#3",
+            "PRD-04#3",
+            "PRD-04#1",
+            "RET-01#1",
+            "WAR-02#1",
+            "PRD-04#2",
+            "RET-01#3",
+            "RET-02#3",
+            "FAQ-01#1"
+          ]
+        },
+        {
+          "id": "T38",
+          "lang": "uz",
+          "answerable": false,
+          "gold_docs": [],
+          "query": "gift certificate expiration date validity period",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "FAQ-02#3",
+            "FAQ-01#1",
+            "WAR-02#2",
+            "WAR-02#1",
+            "RET-04#2",
+            "RET-03#1",
+            "RET-03#2",
+            "WAR-01#3",
+            "WAR-03#1",
+            "RET-01#2"
+          ]
+        },
+        {
+          "id": "T39",
+          "lang": "uz",
+          "answerable": false,
+          "gold_docs": [],
+          "query": "Yangi karavotni olib kelganingizda eski karavotimni olib ketib berasizlarmi?",
+          "translation_fallback": true,
+          "ranked_chunks": [
+            "FAQ-02#1",
+            "ACC-02#1",
+            "FAQ-01#1",
+            "SHIP-02#3",
+            "FAQ-02#2",
+            "ACC-01#1",
+            "RET-01#2",
+            "ACC-02#2",
+            "FAQ-01#2",
+            "SHIP-03#1"
+          ]
+        },
+        {
+          "id": "T40",
+          "lang": "uz",
+          "answerable": false,
+          "gold_docs": [],
+          "query": "price match policy for a lower",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "FAQ-02#2",
+            "FAQ-02#1",
+            "FAQ-02#3",
+            "RET-02#2",
+            "PRD-02#3",
+            "PRD-05#1",
+            "ACC-01#1",
+            "RET-02#1",
+            "WAR-01#3",
+            "RET-01#3"
+          ]
+        }
+      ]
+    },
+    "c_dense_translated": {
+      "retrieval": {
+        "all": {
+          "n": 30,
+          "hit@1": 0.43333333333333335,
+          "hit@3": 0.6,
+          "hit@5": 0.7333333333333333,
+          "mrr@10": 0.5518518518518519
+        },
+        "en": {
+          "n": 10,
+          "hit@1": 0.4,
+          "hit@3": 0.6,
+          "hit@5": 0.8,
+          "mrr@10": 0.5777777777777777
+        },
+        "ru": {
+          "n": 10,
+          "hit@1": 0.5,
+          "hit@3": 0.6,
+          "hit@5": 0.8,
+          "mrr@10": 0.5833333333333333
+        },
+        "uz": {
+          "n": 10,
+          "hit@1": 0.4,
+          "hit@3": 0.6,
+          "hit@5": 0.6,
+          "mrr@10": 0.49444444444444446
+        }
+      },
+      "questions": [
+        {
+          "id": "T01",
+          "lang": "en",
+          "answerable": true,
+          "gold_docs": [
+            "SHIP-03",
+            "PRD-03"
+          ],
+          "query": "KW-BF160 shipping fees to island",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "SHIP-03#1",
+            "PRD-03#1",
+            "ACC-01#1",
+            "FAQ-01#1",
+            "PRD-03#3",
+            "RET-02#1",
+            "RET-01#1",
+            "PRD-05#1",
+            "PRD-03#2",
+            "RET-03#2"
+          ]
+        },
+        {
+          "id": "T02",
+          "lang": "en",
+          "answerable": true,
+          "gold_docs": [
+            "RET-02"
+          ],
+          "query": "kettle return policy within 30 days refund after delivery",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "RET-01#1",
+            "WAR-02#2",
+            "RET-03#2",
+            "ACC-01#1",
+            "WAR-02#3",
+            "RET-02#1",
+            "WAR-01#1",
+            "WAR-02#1",
+            "RET-01#3",
+            "RET-03#1"
+          ]
+        },
+        {
+          "id": "T03",
+          "lang": "en",
+          "answerable": true,
+          "gold_docs": [
+            "SHIP-01",
+            "SHIP-02"
+          ],
+          "query": "fastest shipping delivery time mainland address order placed Tuesday morning",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "FAQ-01#1",
+            "ACC-01#1",
+            "SHIP-01#1",
+            "SHIP-02#1",
+            "SHIP-04#1",
+            "FAQ-01#2",
+            "SHIP-01#2",
+            "SHIP-04#2",
+            "SHIP-02#2",
+            "SHIP-04#4"
+          ]
+        },
+        {
+          "id": "T04",
+          "lang": "en",
+          "answerable": true,
+          "gold_docs": [
+            "PAY-03"
+          ],
+          "query": "cash on delivery payment for steam iron shipping zone 2",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "PAY-03#1",
+            "SHIP-01#1",
+            "FAQ-01#1",
+            "PAY-03#2",
+            "SHIP-03#2",
+            "SHIP-03#1",
+            "SHIP-04#1",
+            "ACC-01#1",
+            "FAQ-01#2",
+            "RET-04#3"
+          ]
+        },
+        {
+          "id": "T05",
+          "lang": "en",
+          "answerable": true,
+          "gold_docs": [
+            "WAR-02"
+          ],
+          "query": "floor lamp included light bulb burnt out warranty coverage",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "WAR-02#4",
+            "WAR-02#1",
+            "WAR-03#1",
+            "PRD-05#3",
+            "WAR-01#1",
+            "PRD-05#1",
+            "WAR-01#2",
+            "WAR-01#3",
+            "WAR-03#2",
+            "PRD-05#2"
+          ]
+        },
+        {
+          "id": "T06",
+          "lang": "en",
+          "answerable": true,
+          "gold_docs": [
+            "WAR-01",
+            "WAR-02"
+          ],
+          "query": "steam iron clearance final sale warranty defective not heating return policy",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "RET-02#1",
+            "PRD-02#3",
+            "RET-01#1",
+            "RET-02#2",
+            "FAQ-02#3",
+            "WAR-01#1",
+            "ACC-01#1",
+            "WAR-03#1",
+            "WAR-02#1",
+            "RET-02#3"
+          ]
+        },
+        {
+          "id": "T07",
+          "lang": "en",
+          "answerable": true,
+          "gold_docs": [
+            "PAY-02",
+            "SHIP-02"
+          ],
+          "query": "bank transfer payment standard delivery dispatch time after payment received",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "PAY-02#1",
+            "PAY-02#2",
+            "ORD-01#3",
+            "SHIP-02#2",
+            "SHIP-02#1",
+            "FAQ-01#2",
+            "SHIP-01#2",
+            "SHIP-02#3",
+            "FAQ-01#1",
+            "SHIP-01#1"
+          ]
+        },
+        {
+          "id": "T08",
+          "lang": "en",
+          "answerable": true,
+          "gold_docs": [
+            "ACC-01"
+          ],
+          "query": "password reset link expired or invalid",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "ACC-01#3",
+            "ACC-01#1",
+            "ACC-01#2",
+            "ACC-02#2",
+            "PAY-01#2",
+            "ACC-02#1",
+            "FAQ-01#1",
+            "PAY-02#2",
+            "FAQ-02#3",
+            "RET-04#4"
+          ]
+        },
+        {
+          "id": "T09",
+          "lang": "en",
+          "answerable": true,
+          "gold_docs": [
+            "RET-04"
+          ],
+          "query": "refund shipping charge for defective item returned order",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "RET-03#2",
+            "RET-04#1",
+            "SHIP-04#1",
+            "RET-04#3",
+            "RET-04#4",
+            "RET-03#3",
+            "FAQ-02#3",
+            "ACC-01#1",
+            "SHIP-03#4",
+            "FAQ-01#2"
+          ]
+        },
+        {
+          "id": "T10",
+          "lang": "en",
+          "answerable": true,
+          "gold_docs": [
+            "CON-01"
+          ],
+          "query": "live chat support hours Sunday",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "CON-01#1",
+            "CON-01#3",
+            "SHIP-02#1",
+            "CON-01#2",
+            "SHIP-01#2",
+            "SHIP-02#2",
+            "FAQ-01#1",
+            "ACC-01#1",
+            "SHIP-04#2",
+            "FAQ-01#2"
+          ]
+        },
+        {
+          "id": "T11",
+          "lang": "ru",
+          "answerable": true,
+          "gold_docs": [
+            "SHIP-02"
+          ],
+          "query": "When will my order ship after paying by card on Saturday afternoon?",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "FAQ-01#2",
+            "FAQ-01#1",
+            "SHIP-02#2",
+            "PAY-02#2",
+            "PAY-02#1",
+            "SHIP-02#1",
+            "ACC-01#1",
+            "ORD-01#3",
+            "CON-01#3",
+            "SHIP-02#3"
+          ]
+        },
+        {
+          "id": "T12",
+          "lang": "ru",
+          "answerable": true,
+          "gold_docs": [
+            "PRD-02",
+            "SHIP-03"
+          ],
+          "query": "Steam iron standard shipping fee mainland delivery",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "ACC-01#1",
+            "FAQ-01#1",
+            "SHIP-03#1",
+            "SHIP-01#1",
+            "RET-03#2",
+            "SHIP-03#2",
+            "FAQ-01#2",
+            "SHIP-04#1",
+            "PAY-03#1",
+            "PAY-03#2"
+          ]
+        },
+        {
+          "id": "T13",
+          "lang": "ru",
+          "answerable": true,
+          "gold_docs": [
+            "RET-02"
+          ],
+          "query": "return opened bed frame after partial assembly, returns policy",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "RET-02#1",
+            "RET-02#3",
+            "RET-01#3",
+            "FAQ-02#1",
+            "RET-01#1",
+            "ACC-01#1",
+            "WAR-01#1",
+            "RET-03#1",
+            "RET-03#2",
+            "RET-02#2"
+          ]
+        },
+        {
+          "id": "T14",
+          "lang": "ru",
+          "answerable": true,
+          "gold_docs": [
+            "RET-04"
+          ],
+          "query": "Refund timing after return package received at warehouse",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "RET-04#1",
+            "RET-01#2",
+            "SHIP-04#1",
+            "FAQ-02#3",
+            "SHIP-04#2",
+            "RET-03#2",
+            "RET-03#1",
+            "RET-04#4",
+            "RET-02#3",
+            "ACC-01#1"
+          ]
+        },
+        {
+          "id": "T15",
+          "lang": "ru",
+          "answerable": true,
+          "gold_docs": [
+            "RET-01"
+          ],
+          "query": "Return policy for unused kettle after 20 days, changed mind",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "RET-01#1",
+            "WAR-02#2",
+            "RET-02#1",
+            "ACC-01#1",
+            "RET-03#2",
+            "WAR-02#1",
+            "RET-03#1",
+            "WAR-02#3",
+            "RET-02#2",
+            "RET-02#3"
+          ]
+        },
+        {
+          "id": "T16",
+          "lang": "ru",
+          "answerable": true,
+          "gold_docs": [
+            "PRD-01"
+          ],
+          "query": "Can I use vinegar in the kettle to remove limescale?",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "PRD-01#3",
+            "PRD-01#1",
+            "WAR-02#4",
+            "WAR-02#1",
+            "ACC-01#1",
+            "PRD-02#3",
+            "PRD-02#1",
+            "PRD-01#4",
+            "WAR-02#2",
+            "ACC-02#1"
+          ]
+        },
+        {
+          "id": "T17",
+          "lang": "ru",
+          "answerable": true,
+          "gold_docs": [
+            "WAR-01",
+            "WAR-02"
+          ],
+          "query": "warranty claim bed frame cracked after three years",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "WAR-01#1",
+            "WAR-03#1",
+            "RET-02#1",
+            "FAQ-02#3",
+            "WAR-02#1",
+            "WAR-01#2",
+            "WAR-01#3",
+            "RET-01#1",
+            "ACC-01#1",
+            "WAR-02#3"
+          ]
+        },
+        {
+          "id": "T18",
+          "lang": "ru",
+          "answerable": true,
+          "gold_docs": [
+            "ORD-01"
+          ],
+          "query": "Redirect order delivery to another address before shipment, same delivery zone",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "ORD-01#1",
+            "ORD-01#2",
+            "ACC-02#2",
+            "FAQ-01#1",
+            "ACC-01#1",
+            "SHIP-01#1",
+            "ORD-01#3",
+            "FAQ-01#2",
+            "PAY-03#2",
+            "RET-03#3"
+          ]
+        },
+        {
+          "id": "T19",
+          "lang": "ru",
+          "answerable": true,
+          "gold_docs": [
+            "PRD-04",
+            "SHIP-03",
+            "PAY-03"
+          ],
+          "query": "cash on delivery total cost mattress protector standard shipping mainland",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "SHIP-03#1",
+            "ACC-01#1",
+            "PAY-03#1",
+            "FAQ-01#1",
+            "SHIP-01#1",
+            "SHIP-04#1",
+            "PRD-03#1",
+            "SHIP-03#2",
+            "PAY-03#2",
+            "PRD-04#1"
+          ]
+        },
+        {
+          "id": "T20",
+          "lang": "ru",
+          "answerable": true,
+          "gold_docs": [
+            "SHIP-04",
+            "SHIP-03"
+          ],
+          "query": "Failed delivery twice remote area: storage time for parcel and redelivery fee if not picked up, card payment, non-bulky item",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "RET-03#3",
+            "SHIP-04#1",
+            "FAQ-01#2",
+            "RET-04#3",
+            "SHIP-03#4",
+            "FAQ-02#2",
+            "RET-04#1",
+            "FAQ-01#1",
+            "FAQ-02#3",
+            "SHIP-03#3"
+          ]
+        },
+        {
+          "id": "T21",
+          "lang": "uz",
+          "answerable": true,
+          "gold_docs": [
+            "PRD-04",
+            "PRD-01",
+            "SHIP-03"
+          ],
+          "query": "Orolda yashayman. Topper bilan choynakni birga olsam, oddiy dostavka tekin bo'ladimi?",
+          "translation_fallback": true,
+          "ranked_chunks": [
+            "ACC-01#1",
+            "PRD-03#3",
+            "WAR-02#1",
+            "SHIP-03#2",
+            "SHIP-03#1",
+            "PRD-04#3",
+            "PRD-04#2",
+            "FAQ-02#1",
+            "FAQ-01#1",
+            "ACC-02#1"
+          ]
+        },
+        {
+          "id": "T22",
+          "lang": "uz",
+          "answerable": true,
+          "gold_docs": [
+            "RET-02"
+          ],
+          "query": "Topperning yopiq gigiyena paketini ochib qo'ydim, lekin yoqmadi. Endi qaytarib bersam bo'ladimi?",
+          "translation_fallback": true,
+          "ranked_chunks": [
+            "ACC-01#1",
+            "FAQ-02#1",
+            "RET-02#3",
+            "ACC-02#1",
+            "RET-03#3",
+            "RET-01#3",
+            "SHIP-03#1",
+            "FAQ-01#1",
+            "RET-02#4",
+            "RET-02#1"
+          ]
+        },
+        {
+          "id": "T23",
+          "lang": "uz",
+          "answerable": true,
+          "gold_docs": [
+            "WAR-02"
+          ],
+          "query": "Teapot arrived 20 days ago; does registering on the site extend the warranty?",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "WAR-02#2",
+            "WAR-02#3",
+            "ACC-01#1",
+            "FAQ-02#3",
+            "WAR-01#3",
+            "FAQ-01#1",
+            "WAR-02#1",
+            "ACC-02#1",
+            "WAR-03#2",
+            "WAR-03#1"
+          ]
+        },
+        {
+          "id": "T24",
+          "lang": "uz",
+          "answerable": true,
+          "gold_docs": [
+            "RET-01",
+            "RET-03"
+          ],
+          "query": "Return policy for unused item delivered 10 days ago, return shipping cost",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "ACC-01#1",
+            "RET-02#2",
+            "RET-03#1",
+            "FAQ-02#3",
+            "RET-03#3",
+            "RET-03#2",
+            "FAQ-02#1",
+            "SHIP-04#1",
+            "RET-04#1",
+            "FAQ-01#1"
+          ]
+        },
+        {
+          "id": "T25",
+          "lang": "uz",
+          "answerable": true,
+          "gold_docs": [
+            "WAR-03"
+          ],
+          "query": "Kafolat bo'yicha ariza bermoqchiman. Nimalarni jo'natishim kerak va javob qachon keladi?",
+          "translation_fallback": true,
+          "ranked_chunks": [
+            "SHIP-02#3",
+            "FAQ-02#1",
+            "RET-03#3",
+            "SHIP-03#4",
+            "RET-01#3",
+            "ACC-02#1",
+            "SHIP-03#1",
+            "PAY-03#2",
+            "WAR-03#2",
+            "FAQ-01#3"
+          ]
+        },
+        {
+          "id": "T26",
+          "lang": "uz",
+          "answerable": true,
+          "gold_docs": [
+            "PRD-05"
+          ],
+          "query": "Torsherga 10 W E27 LED bulb compatibility",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "PRD-05#1",
+            "ACC-01#1",
+            "FAQ-01#1",
+            "PRD-05#3",
+            "PRD-05#2",
+            "WAR-02#4",
+            "WAR-03#1",
+            "WAR-03#2",
+            "RET-02#1",
+            "FAQ-01#2"
+          ]
+        },
+        {
+          "id": "T27",
+          "lang": "uz",
+          "answerable": true,
+          "gold_docs": [
+            "SHIP-01",
+            "SHIP-03"
+          ],
+          "query": "Orolda emasman, asosiy hududda yashayman. Karavotni tezkor yetkazib berish bilan buyurtma qilsam bo'ladimi?",
+          "translation_fallback": true,
+          "ranked_chunks": [
+            "SHIP-03#1",
+            "SHIP-01#1",
+            "SHIP-02#3",
+            "PAY-03#2",
+            "SHIP-03#2",
+            "FAQ-02#1",
+            "ACC-02#1",
+            "FAQ-01#1",
+            "RET-02#4",
+            "ACC-01#1"
+          ]
+        },
+        {
+          "id": "T28",
+          "lang": "uz",
+          "answerable": true,
+          "gold_docs": [
+            "PAY-03"
+          ],
+          "query": "Express delivery with cash payment to courier",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "PAY-03#1",
+            "PAY-03#3",
+            "FAQ-01#1",
+            "ACC-01#1",
+            "PAY-01#1",
+            "PAY-03#2",
+            "SHIP-01#1",
+            "SHIP-03#2",
+            "PAY-02#1",
+            "SHIP-03#1"
+          ]
+        },
+        {
+          "id": "T29",
+          "lang": "uz",
+          "answerable": true,
+          "gold_docs": [
+            "WAR-02",
+            "WAR-03"
+          ],
+          "query": "Mattress warranty coverage for sagging after 2 years and who pays return shipping",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "WAR-02#1",
+            "FAQ-02#3",
+            "WAR-01#1",
+            "WAR-01#3",
+            "ACC-01#1",
+            "RET-01#3",
+            "WAR-02#3",
+            "RET-02#1",
+            "RET-01#1",
+            "WAR-01#2"
+          ]
+        },
+        {
+          "id": "T30",
+          "lang": "uz",
+          "answerable": true,
+          "gold_docs": [
+            "FAQ-02"
+          ],
+          "query": "Free shipping threshold after partial order return charge",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "FAQ-02#1",
+            "ACC-01#1",
+            "FAQ-01#1",
+            "FAQ-01#2",
+            "RET-04#3",
+            "SHIP-03#3",
+            "RET-03#2",
+            "RET-03#3",
+            "RET-03#1",
+            "RET-04#1"
+          ]
+        },
+        {
+          "id": "T31",
+          "lang": "en",
+          "answerable": false,
+          "gold_docs": [],
+          "query": "extended warranty plan for bed frame purchase",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "WAR-01#1",
+            "RET-02#1",
+            "WAR-02#1",
+            "PRD-03#1",
+            "WAR-02#2",
+            "RET-01#1",
+            "WAR-02#3",
+            "ACC-01#1",
+            "RET-01#3",
+            "WAR-03#1"
+          ]
+        },
+        {
+          "id": "T32",
+          "lang": "en",
+          "answerable": false,
+          "gold_docs": [],
+          "query": "replacement slats order and price",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "ACC-01#1",
+            "PRD-03#1",
+            "FAQ-01#1",
+            "WAR-01#3",
+            "RET-03#2",
+            "WAR-01#1",
+            "WAR-03#1",
+            "FAQ-01#2",
+            "FAQ-02#3",
+            "CON-01#2"
+          ]
+        },
+        {
+          "id": "T33",
+          "lang": "en",
+          "answerable": false,
+          "gold_docs": [],
+          "query": "bed assembly service by delivery person extra fee",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "FAQ-01#1",
+            "SHIP-03#1",
+            "PRD-03#1",
+            "ACC-01#1",
+            "SHIP-03#2",
+            "PRD-03#2",
+            "SHIP-03#3",
+            "PRD-03#3",
+            "FAQ-01#2",
+            "PAY-03#1"
+          ]
+        },
+        {
+          "id": "T34",
+          "lang": "en",
+          "answerable": false,
+          "gold_docs": [],
+          "query": "international shipping rates for kettle delivery to other countries",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "ACC-01#1",
+            "WAR-02#2",
+            "FAQ-01#1",
+            "RET-03#2",
+            "SHIP-03#1",
+            "SHIP-02#1",
+            "PRD-01#1",
+            "SHIP-03#2",
+            "RET-03#1",
+            "WAR-02#3"
+          ]
+        },
+        {
+          "id": "T35",
+          "lang": "ru",
+          "answerable": false,
+          "gold_docs": [],
+          "query": "can I pick up my order in store instead of paying for delivery",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "FAQ-01#2",
+            "FAQ-01#1",
+            "ORD-01#1",
+            "SHIP-03#3",
+            "ORD-01#3",
+            "PAY-03#3",
+            "PAY-02#3",
+            "PAY-03#2",
+            "ACC-01#1",
+            "SHIP-01#1"
+          ]
+        },
+        {
+          "id": "T36",
+          "lang": "ru",
+          "answerable": false,
+          "gold_docs": [],
+          "query": "Iron warranty expired, paid repair service and cost",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "WAR-01#3",
+            "WAR-02#4",
+            "FAQ-02#3",
+            "PRD-02#3",
+            "WAR-03#1",
+            "WAR-02#1",
+            "RET-03#2",
+            "ACC-01#1",
+            "WAR-01#1",
+            "WAR-03#3"
+          ]
+        },
+        {
+          "id": "T37",
+          "lang": "ru",
+          "answerable": false,
+          "gold_docs": [],
+          "query": "mattress topper out of stock restock date preorder",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "PRD-04#3",
+            "RET-02#1",
+            "PRD-04#1",
+            "WAR-02#3",
+            "RET-01#1",
+            "RET-01#3",
+            "ACC-01#1",
+            "RET-02#3",
+            "PRD-04#2",
+            "FAQ-01#1"
+          ]
+        },
+        {
+          "id": "T38",
+          "lang": "uz",
+          "answerable": false,
+          "gold_docs": [],
+          "query": "gift certificate expiration date validity period",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "ACC-01#1",
+            "CON-01#3",
+            "FAQ-01#1",
+            "FAQ-02#3",
+            "WAR-02#2",
+            "SHIP-02#1",
+            "SHIP-02#2",
+            "RET-03#2",
+            "WAR-01#3",
+            "RET-03#1"
+          ]
+        },
+        {
+          "id": "T39",
+          "lang": "uz",
+          "answerable": false,
+          "gold_docs": [],
+          "query": "Yangi karavotni olib kelganingizda eski karavotimni olib ketib berasizlarmi?",
+          "translation_fallback": true,
+          "ranked_chunks": [
+            "FAQ-02#1",
+            "ACC-02#1",
+            "FAQ-01#1",
+            "SHIP-02#3",
+            "FAQ-02#2",
+            "ACC-01#1",
+            "RET-01#2",
+            "ACC-02#2",
+            "FAQ-01#2",
+            "SHIP-03#1"
+          ]
+        },
+        {
+          "id": "T40",
+          "lang": "uz",
+          "answerable": false,
+          "gold_docs": [],
+          "query": "price match policy for a lower",
+          "translation_fallback": false,
+          "ranked_chunks": [
+            "ACC-01#1",
+            "FAQ-01#1",
+            "RET-03#3",
+            "FAQ-02#1",
+            "RET-02#2",
+            "RET-03#1",
+            "RET-03#2",
+            "RET-01#3",
+            "FAQ-02#2",
+            "FAQ-02#3"
+          ]
+        }
+      ]
+    }
+  }
+}
