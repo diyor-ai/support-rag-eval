@@ -66,9 +66,11 @@ def main() -> int:
     report["split"] = args.split
     report["chunks"] = {"count": len(retriever.chunks),
                         "max_tokens_observed": max(c.n_tokens for c in retriever.chunks)}
-    translated = {r["id"]: to_english_query(r["question"]) for r in records}
-    report["translations"] = {r["id"]: {"lang": r["lang"], "question": r["question"],
-                                        "query": translated[r["id"]]} for r in records}
+    tr = {r["id"]: to_english_query(r["question"]) for r in records}
+    translated = {i: t["query"] for i, t in tr.items()}
+    report["translations"] = {r["id"]: {"lang": r["lang"], "question": r["question"], **tr[r["id"]]}
+                              for r in records}
+    report["translation_fallbacks"] = sum(t["translation_fallback"] for t in tr.values())
     # name -> (query source, retriever config). No refusal score gate (decided).
     configs = {"a_dense_original": ("original", "dense"),
                "b_hybrid_translated": ("translated", "hybrid"),
@@ -82,6 +84,7 @@ def main() -> int:
             rows.append((rec, [h.chunk.doc_id for h in hits]))
             per_q.append({"id": rec["id"], "lang": rec["lang"], "answerable": rec["answerable"],
                           "gold_docs": rec["gold_docs"], "query": query,
+                          "translation_fallback": source == "translated" and tr[rec["id"]]["translation_fallback"],
                           "ranked_chunks": [h.chunk.chunk_id for h in hits]})
         scores = {"all": retrieval_scores(rows)}
         for lang in LANGS:
@@ -89,7 +92,7 @@ def main() -> int:
         report["configs"][name] = {"retrieval": scores, "questions": per_q}
 
     text = json.dumps(report, indent=2, ensure_ascii=False)
-    out = args.out or ROOT / "results" / f"{args.split}_retrieval_translate.json"
+    out = args.out or ROOT / "results" / f"{args.split}_retrieval_translate_safeguard.json"
     out.parent.mkdir(exist_ok=True)
     out.write_text(text + "\n", encoding="utf-8")
     for config, data in report["configs"].items():

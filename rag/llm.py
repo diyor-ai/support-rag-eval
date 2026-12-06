@@ -35,13 +35,15 @@ def api_key() -> str:
 
 
 def call(messages: list[dict], system: str = "", max_tokens: int = 256,
-         model: str = MODEL, purpose: str = "", use_cache: bool = True) -> dict:
+         model: str = MODEL, purpose: str = "", use_cache: bool = True, slot: int = 0) -> dict:
     """Returns {"text", "input_tokens", "output_tokens", "cached", "status"}."""
     body = {"model": model, "max_tokens": max_tokens,
             "messages": messages}
     if system:
         body["system"] = system
-    key = hashlib.sha256(json.dumps(body, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
+    # `slot` > 0 gives a retry of an identical request its own cache entry (slot 0 keys are unchanged).
+    keyed = body if slot == 0 else {**body, "_slot": slot}
+    key = hashlib.sha256(json.dumps(keyed, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
     path = CACHE_DIR / f"{key}.json"
     if use_cache and path.is_file():
         result = {**json.loads(path.read_text(encoding="utf-8")), "cached": True}

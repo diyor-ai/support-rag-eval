@@ -113,6 +113,32 @@ Reading:
 - The prompt changed between run 1 and run 2 because of what dev output showed. That is dev-set tuning
   of the prompt, on the same 10 questions the table reports.
 
+## Translation safeguard (author decision, generic; not tuned to dev answers)
+
+The prompt is **unchanged**. `rag/translate.py` now validates each output: one line, at most 25 words,
+no label prefix (`Uzbek:`, `Translation:`, `Query:`, `Question (...):` and similar). If validation
+fails, the identical request is sent once more (its own cache slot, so reruns are reproducible). If the
+second output also fails, **retrieval uses the ORIGINAL question** and the record carries
+`translation_fallback: true` (per question and in the translation log). Nothing else changes.
+
+New results file: `results/dev_retrieval_translate_safeguard.json` (earlier files are kept).
+
+| dev question | outcome |
+|---|---|
+| 9 of 10 | valid on the first attempt |
+| D06 (UZ) | both attempts rejected (1st: `Uzbek: "...wardrobe..."` label, over 25 words; 2nd: two lines) -> **fallback to the original UZ question** |
+
+Retrieval scores are identical to the run 2 table above (the D06 fallback query ranks the same as the
+earlier garbled query did: hit@3 for D06 is not reached, UZ (b) hit@1 0.00, hit@3 0.50, MRR@10 0.25).
+Translation fallbacks on dev: **1 of 10**.
+
+### Known limitation: mistranslation
+
+Validation checks the *form* of the query, not whether it is *right*. Examples seen on dev: the UZ
+`karavot` (bed) was rendered as "wardrobe" in the rejected D06 output, and the UZ `choynak` (kettle) as
+"teapot" in D05 (accepted, since it is a clean single line). These errors pass the safeguard. UZ retrieval
+stays dependent on the single translation step; the effect is reported in the UZ rows and is not corrected.
+
 ## Cost
 
 As of 2026-12-06: 21 successful calls (1 smoke test, 10 translations in run 1, 10 in run 2), 3,362 input and 450 output tokens, about **$0.0006** at Haiku 5.5 prices ($0.10 / $0.50 per million). The 2 failed smoke tests used 0 tokens.

@@ -21,3 +21,14 @@
 {"ts": "2026-12-06T00:43:23", "purpose": "query_translation", "model": "claude-haiku-5-5", "cached": false, "status": 200, "input_tokens": 185, "output_tokens": 20}
 {"ts": "2026-12-06T00:43:25", "purpose": "query_translation", "model": "claude-haiku-5-5", "cached": false, "status": 200, "input_tokens": 205, "output_tokens": 17}
 {"ts": "2026-12-06T00:43:26", "purpose": "query_translation", "model": "claude-haiku-5-5", "cached": false, "status": 200, "input_tokens": 179, "output_tokens": 8}
+{"ts": "2026-12-06T17:00:21", "purpose": "query_translation", "model": "claude-haiku-5-5", "cached": true, "status": 200, "input_tokens": 186, "output_tokens": 15}
+{"ts": "2026-12-06T17:00:21", "purpose": "query_translation", "model": "claude-haiku-5-5", "cached": true, "status": 200, "input_tokens": 196, "output_tokens": 13}
+{"ts": "2026-12-06T17:00:21", "purpose": "query_translation", "model": "claude-haiku-5-5", "cached": true, "status": 200, "input_tokens": 203, "output_tokens": 24}
+{"ts": "2026-12-06T17:00:21", "purpose": "query_translation", "model": "claude-haiku-5-5", "cached": true, "status": 200, "input_tokens": 205, "output_tokens": 17}
+{"ts": "2026-12-06T17:00:21", "purpose": "query_translation", "model": "claude-haiku-5-5", "cached": true, "status": 200, "input_tokens": 197, "output_tokens": 15}
+{"ts": "2026-12-06T17:00:21", "purpose": "query_translation", "model": "claude-haiku-5-5", "cached": true, "status": 200, "input_tokens": 192, "output_tokens": 60}
+{"ts": "2026-12-06T17:00:23", "purpose": "query_translation", "model": "claude-haiku-5-5", "cached": false, "status": 200, "input_tokens": 192, "output_tokens": 44}
+{"ts": "2026-12-06T17:00:23", "purpose": "query_translation", "model": "claude-haiku-5-5", "cached": true, "status": 200, "input_tokens": 179, "output_tokens": 11}
+{"ts": "2026-12-06T17:00:23", "purpose": "query_translation", "model": "claude-haiku-5-5", "cached": true, "status": 200, "input_tokens": 185, "output_tokens": 20}
+{"ts": "2026-12-06T17:00:23", "purpose": "query_translation", "model": "claude-haiku-5-5", "cached": true, "status": 200, "input_tokens": 205, "output_tokens": 17}
+{"ts": "2026-12-06T17:00:23", "purpose": "query_translation", "model": "claude-haiku-5-5", "cached": true, "status": 200, "input_tokens": 179, "output_tokens": 8}

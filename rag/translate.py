@@ -6,6 +6,8 @@ The answering step still sees the ORIGINAL question. Calls are cached and token-
 
 from __future__ import annotations
 
+import re
+
 from . import llm
 
 SYSTEM = (
@@ -18,12 +20,40 @@ SYSTEM = (
 )
 
 
-def to_english_query(question: str) -> str:
-    r = llm.call([{"role": "user", "content": f"<question>{question}</question>"}], system=SYSTEM, max_tokens=60,
-                 purpose="query_translation")
-    if r["status"] != 200:
-        raise RuntimeError(f"query translation failed: {r.get('error')}: {r.get('error_message')}")
-    query = r["text"].strip()
+MAX_WORDS = 25
+# A leading label such as "Uzbek:", "Translation:", "Query:", "Question (Uzbek):" (generic, not tuned to dev answers).
+LABEL = re.compile(r"^\W*(uzbek|russian|english|translation|translated|query|question|answer|output|search)\b[^:\n]{0,30}:",
+                   re.IGNORECASE)
+
+
+def validate(query: str) -> str | None:
+    """Returns None if the query is acceptable, else the reason it is not."""
+    if not query:
+        return "empty"
     if "\n" in query:
-        raise RuntimeError(f"query translation returned more than one line: {query!r}")
-    return query
+        return "more than one line"
+    if len(query.split()) > MAX_WORDS:
+        return f"more than {MAX_WORDS} words"
+    if LABEL.match(query):
+        return "label prefix"
+    return None
+
+
+def to_english_query(question: str) -> dict:
+    """Returns {"query", "translation_fallback", "attempts", "rejected"}.
+
+    The same prompt is sent up to twice (the retry has its own cache slot). If both outputs fail
+    validation, the ORIGINAL question is used for retrieval and translation_fallback is True.
+    """
+    rejected = []
+    for attempt in (0, 1):
+        r = llm.call([{"role": "user", "content": f"<question>{question}</question>"}], system=SYSTEM,
+                     max_tokens=60, purpose="query_translation", slot=attempt)
+        if r["status"] != 200:
+            raise RuntimeError(f"query translation failed: {r.get('error')}: {r.get('error_message')}")
+        query = r["text"].strip()
+        reason = validate(query)
+        if reason is None:
+            return {"query": query, "translation_fallback": False, "attempts": attempt + 1, "rejected": rejected}
+        rejected.append({"output": query, "reason": reason})
+    return {"query": question, "translation_fallback": True, "attempts": 2, "rejected": rejected}
