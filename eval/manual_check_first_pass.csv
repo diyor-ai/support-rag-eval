@@ -1,0 +1,3 @@
+id,first_pass_verdict,final_verdict,note
+T20,partial,correct,"Both key facts present (7-day depot hold; €12.90, derived as zone standard fee + remote area = Zone 2); author revised after a rubric discussion with Claude (judge labels not seen)."
+T15,partial,correct,"Decision (no) and key condition (14-day window for electrical items) present, plus a non-contradicting warranty note; author revised after a rubric discussion with Claude (judge labels not seen)."

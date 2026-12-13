@@ -5,11 +5,14 @@
     .venv/bin/python tools/make_tables.py --readme   # rewrite the block between the markers in README.md
 
 Asserts check that the files are the frozen test run (split, config, counts) before any table is built.
+The manual-check agreement is computed from eval/manual_check.csv (author, blind), eval/manual_check_first_pass.csv
+(author labels changed after the first pass) and results/manual_check_judge_test.csv (judge).
 """
 
 from __future__ import annotations
 
 import argparse
+import csv
 import json
 import math
 import re
@@ -56,12 +59,47 @@ def load() -> dict:
         assert all(qr[q["id"]] == q["query"] for q in gen[c]["questions"]), c
         top = {q["id"]: q["ranked_chunks"][:5] for q in ret["configs"][name]["questions"]}
         assert all(top[q["id"]] == q["retrieved_chunks"] for q in gen[c]["questions"]), c
-    return {"gen": gen, "ret": ret, "cost": json.loads((RES / "test_cost.json").read_text(encoding="utf-8"))}
+    return {"gen": gen, "ret": ret, "cost": json.loads((RES / "test_cost.json").read_text(encoding="utf-8")),
+            "manual": load_manual(gen["b"])}
+
+
+def read_csv(path: Path) -> list[dict]:
+    with path.open(encoding="utf-8", newline="") as f:
+        return list(csv.DictReader(f))
+
+
+def load_manual(gen_b: dict) -> list[dict]:
+    """One row per manual-check item: judge label, author first-pass and final labels."""
+    author = read_csv(ROOT / "eval" / "manual_check.csv")
+    judge = {r["id"]: r["judge_verdict"] for r in read_csv(RES / "manual_check_judge_test.csv")}
+    first = {r["id"]: r for r in read_csv(ROOT / "eval" / "manual_check_first_pass.csv")}
+    verdicts = {q["id"]: q["verdict"] for q in gen_b["questions"]}
+    assert len(author) == 12 and [r["id"] for r in author] == list(judge)
+    assert all(judge[i] == verdicts[i] for i in judge), "judge file differs from test_generation_b.json"
+    rows = []
+    for r in author:
+        final = r["author_verdict"]
+        assert final, f"{r['id']} not graded"
+        f = first.get(r["id"])
+        assert f is None or f["final_verdict"] == final, r["id"]
+        rows.append({"id": r["id"], "lang": r["lang"], "judge": judge[r["id"]], "final": final,
+                     "first": f["first_pass_verdict"] if f else final, "note": f["note"] if f else ""})
+    return rows
 
 
 def sel(qs, lang, answerable=None, typ=None):
     return [q for q in qs if (lang == "all" or q["lang"] == lang)
             and (answerable is None or q["answerable"] == answerable) and (typ is None or q["type"] == typ)]
+
+
+def lang_label(lang: str, qs: list[dict] | None = None) -> str:
+    """UZ rows of configs that translate the query carry their translation-fallback count."""
+    if lang == "all":
+        return "all"
+    if qs is None or lang != "uz":
+        return lang.upper()
+    k = sum(bool(q["translation_fallback"]) for q in qs)
+    return f"UZ ({k}/{len(qs)} translation fallback)"
 
 
 def table(header: list[str], rows: list[list[str]]) -> str:
@@ -76,11 +114,13 @@ def retrieval_table(d: dict) -> str:
              ("(a) dense, original question (ablation)", "a_dense_original"),
              ("(c) dense, translated query (diagnostic)", "c_dense_translated")]
     for label, key in names:
+        qs = d["ret"]["configs"][key]["questions"]
         for lang in LANGS:
             s = d["ret"]["configs"][key]["retrieval"][lang]
             n = s["n"]
             cells = [frac(round(s[f"hit@{k}"] * n), n) for k in (1, 3, 5)]
-            rows.append([label if lang == "all" else "", lang.upper() if lang != "all" else "all", *cells,
+            fb = sel(qs, lang, True) if key != "a_dense_original" else None
+            rows.append([label if lang == "all" else "", lang_label(lang, fb), *cells,
                          f"{s['mrr@10']:.3f}"])
     ceil = {"all": "18/30, 30/30, 30/30, 0.789", "en": "6/10, 10/10, 10/10, 0.800",
             "ru": "6/10, 10/10, 10/10, 0.783", "uz": "6/10, 10/10, 10/10, 0.783"}
@@ -98,7 +138,7 @@ def correctness_table(d: dict) -> str:
             n = len(a)
             cnt = {v: sum(q["verdict"] == v for q in a) for v in ("correct", "partial", "incorrect")}
             assert sum(cnt.values()) + sum(q["verdict"] is None for q in a) == n
-            rows.append([label if lang == "all" else "", lang.upper() if lang != "all" else "all", str(n),
+            rows.append([label if lang == "all" else "", lang_label(lang, a if c == "b" else None), str(n),
                          str(cnt["correct"]), str(cnt["partial"]), str(cnt["incorrect"]),
                          frac(cnt["correct"], n), frac(cnt["correct"] + cnt["partial"], n)])
     return table(["config", "lang", "n", "correct", "partial", "incorrect", "correct [95% CI]",
@@ -118,16 +158,23 @@ def type_table(d: dict) -> str:
 
 
 def refusal_table(d: dict) -> str:
+    """The refusal pair side by side: correct refusals on unanswerable and false refusals on answerable."""
     rows = []
     for c, label in (("b", "(b) primary"), ("a", "(a) ablation")):
         qs = d["gen"][c]["questions"]
-        un, an = sel(qs, "all", False), sel(qs, "all", True)
-        assert len(un) == 10 and len(an) == 30
-        rows.append([label, frac(sum(q["verdict"] == "correct_refusal" for q in un), 10),
-                     frac(sum(q["verdict"] == "wrong_answer" for q in un), 10),
-                     frac(sum(q["not_in_documents"] is True for q in an), 30)])
-    return table(["config", "correct refusals (of 10 unanswerable)", "wrong answers (of 10 unanswerable)",
-                  "false refusals: flag set on answerable (of 30)"], rows)
+        assert len(sel(qs, "all", False)) == 10 and len(sel(qs, "all", True)) == 30
+        for lang in LANGS:
+            un, an = sel(qs, lang, False), sel(qs, lang, True)
+            lab = lang_label(lang)
+            if c == "b" and lang == "uz":
+                lab = (f"UZ (translation fallback {sum(q['translation_fallback'] for q in an)}/{len(an)} answerable, "
+                       f"{sum(q['translation_fallback'] for q in un)}/{len(un)} unanswerable)")
+            rows.append([label if lang == "all" else "", lab,
+                         frac(sum(q["verdict"] == "correct_refusal" for q in un), len(un)),
+                         frac(sum(q["not_in_documents"] is True for q in an), len(an)),
+                         frac(sum(q["verdict"] == "wrong_answer" for q in un), len(un))])
+    return table(["config", "lang", "correct refusals (unanswerable)",
+                  "false refusals: flag set on answerable", "wrong answers (unanswerable)"], rows)
 
 
 def source_table(d: dict) -> str:
@@ -157,6 +204,27 @@ def ops_table(d: dict) -> str:
                   "total cost (40 q)", "translation fallbacks", "unscored"], rows)
 
 
+def merge(v: str) -> str:
+    return "incorrect" if v == "partial" else v
+
+
+def manual_table(d: dict) -> str:
+    m = d["manual"]
+    n = len(m)
+    rows = []
+    for key, label in (("first", "author, first pass"), ("final", "author, final")):
+        rows.append([label, frac(sum(r[key] == r["judge"] for r in m), n),
+                     frac(sum(merge(r[key]) == merge(r["judge"]) for r in m), n)])
+    t = table(["author labels", "exact agreement with judge [95% CI]",
+               "agreement, partial merged into incorrect [95% CI]"], rows)
+    dis = [r for r in m if r["first"] != r["judge"] or r["final"] != r["judge"]]
+    if not dis:
+        return t + "\n\nDisagreements: none."
+    t2 = table(["id", "lang", "judge", "author first pass", "author final", "why"],
+               [[r["id"], r["lang"].upper(), r["judge"], r["first"], r["final"], r["note"] or "-"] for r in dis])
+    return t + "\n\nEvery disagreement (first pass or final):\n\n" + t2
+
+
 def cost_line(d: dict) -> str:
     c = d["cost"]
     return (f"Real spend of the test run (non-cached calls, both configs): **${c['total_usd']:.4f}** "
@@ -173,6 +241,8 @@ def build() -> str:
              ("Refusal on unanswerable questions, and false refusals on answerable ones.", refusal_table(d)),
              ("Source correctness: every needed fact has a cited document that contains it (answerable only; refusals excluded).",
               source_table(d)),
+             ("Manual check of the judge: 12 config-(b) test answers graded blind by the author, vs. the judge.",
+              manual_table(d)),
              ("Latency (translation + generation API time; judge excluded) and cost per query.", ops_table(d)),
              (None, cost_line(d))]
     return "\n\n".join((f"**{t}**\n\n{b}" if t else b) for t, b in parts)

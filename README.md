@@ -45,7 +45,7 @@ n = 10, so the intervals are wide.** The tables below are generated from `result
 | (b) hybrid, translated query (primary) | all | 12/30 = 0.40 [0.25, 0.58] | 19/30 = 0.63 [0.46, 0.78] | 23/30 = 0.77 [0.59, 0.88] | 0.545 |
 |  | EN | 4/10 = 0.40 [0.17, 0.69] | 7/10 = 0.70 [0.40, 0.89] | 8/10 = 0.80 [0.49, 0.94] | 0.552 |
 |  | RU | 5/10 = 0.50 [0.24, 0.76] | 6/10 = 0.60 [0.31, 0.83] | 8/10 = 0.80 [0.49, 0.94] | 0.609 |
-|  | UZ | 3/10 = 0.30 [0.11, 0.60] | 6/10 = 0.60 [0.31, 0.83] | 7/10 = 0.70 [0.40, 0.89] | 0.474 |
+|  | UZ (4/10 translation fallback) | 3/10 = 0.30 [0.11, 0.60] | 6/10 = 0.60 [0.31, 0.83] | 7/10 = 0.70 [0.40, 0.89] | 0.474 |
 | (a) dense, original question (ablation) | all | 7/30 = 0.23 [0.12, 0.41] | 19/30 = 0.63 [0.46, 0.78] | 21/30 = 0.70 [0.52, 0.83] | 0.423 |
 |  | EN | 4/10 = 0.40 [0.17, 0.69] | 7/10 = 0.70 [0.40, 0.89] | 8/10 = 0.80 [0.49, 0.94] | 0.553 |
 |  | RU | 3/10 = 0.30 [0.11, 0.60] | 6/10 = 0.60 [0.31, 0.83] | 7/10 = 0.70 [0.40, 0.89] | 0.442 |
@@ -53,7 +53,7 @@ n = 10, so the intervals are wide.** The tables below are generated from `result
 | (c) dense, translated query (diagnostic) | all | 13/30 = 0.43 [0.27, 0.61] | 18/30 = 0.60 [0.42, 0.75] | 22/30 = 0.73 [0.56, 0.86] | 0.552 |
 |  | EN | 4/10 = 0.40 [0.17, 0.69] | 6/10 = 0.60 [0.31, 0.83] | 8/10 = 0.80 [0.49, 0.94] | 0.578 |
 |  | RU | 5/10 = 0.50 [0.24, 0.76] | 6/10 = 0.60 [0.31, 0.83] | 8/10 = 0.80 [0.49, 0.94] | 0.583 |
-|  | UZ | 4/10 = 0.40 [0.17, 0.69] | 6/10 = 0.60 [0.31, 0.83] | 6/10 = 0.60 [0.31, 0.83] | 0.494 |
+|  | UZ (4/10 translation fallback) | 4/10 = 0.40 [0.17, 0.69] | 6/10 = 0.60 [0.31, 0.83] | 6/10 = 0.60 [0.31, 0.83] | 0.494 |
 
 Structural ceilings (max hit@1, hit@3, hit@5, MRR@10): ALL 18/30, 30/30, 30/30, 0.789; EN 6/10, 10/10, 10/10, 0.800; RU 6/10, 10/10, 10/10, 0.783; UZ 6/10, 10/10, 10/10, 0.783.
 
@@ -64,7 +64,7 @@ Structural ceilings (max hit@1, hit@3, hit@5, MRR@10): ALL 18/30, 30/30, 30/30, 
 | (b) primary | all | 30 | 18 | 6 | 6 | 18/30 = 0.60 [0.42, 0.75] | 24/30 = 0.80 [0.63, 0.90] |
 |  | EN | 10 | 7 | 1 | 2 | 7/10 = 0.70 [0.40, 0.89] | 8/10 = 0.80 [0.49, 0.94] |
 |  | RU | 10 | 7 | 2 | 1 | 7/10 = 0.70 [0.40, 0.89] | 9/10 = 0.90 [0.60, 0.98] |
-|  | UZ | 10 | 4 | 3 | 3 | 4/10 = 0.40 [0.17, 0.69] | 7/10 = 0.70 [0.40, 0.89] |
+|  | UZ (4/10 translation fallback) | 10 | 4 | 3 | 3 | 4/10 = 0.40 [0.17, 0.69] | 7/10 = 0.70 [0.40, 0.89] |
 | (a) ablation | all | 30 | 14 | 8 | 8 | 14/30 = 0.47 [0.30, 0.64] | 22/30 = 0.73 [0.56, 0.86] |
 |  | EN | 10 | 6 | 1 | 3 | 6/10 = 0.60 [0.31, 0.83] | 7/10 = 0.70 [0.40, 0.89] |
 |  | RU | 10 | 4 | 3 | 3 | 4/10 = 0.40 [0.17, 0.69] | 7/10 = 0.70 [0.40, 0.89] |
@@ -81,10 +81,16 @@ Structural ceilings (max hit@1, hit@3, hit@5, MRR@10): ALL 18/30, 30/30, 30/30, 
 
 **Refusal on unanswerable questions, and false refusals on answerable ones.**
 
-| config | correct refusals (of 10 unanswerable) | wrong answers (of 10 unanswerable) | false refusals: flag set on answerable (of 30) |
-|---|---|---|---|
-| (b) primary | 10/10 = 1.00 [0.72, 1.00] | 0/10 = 0.00 [0.00, 0.28] | 10/30 = 0.33 [0.19, 0.51] |
-| (a) ablation | 10/10 = 1.00 [0.72, 1.00] | 0/10 = 0.00 [0.00, 0.28] | 15/30 = 0.50 [0.33, 0.67] |
+| config | lang | correct refusals (unanswerable) | false refusals: flag set on answerable | wrong answers (unanswerable) |
+|---|---|---|---|---|
+| (b) primary | all | 10/10 = 1.00 [0.72, 1.00] | 10/30 = 0.33 [0.19, 0.51] | 0/10 = 0.00 [0.00, 0.28] |
+|  | EN | 4/4 = 1.00 [0.51, 1.00] | 2/10 = 0.20 [0.06, 0.51] | 0/4 = 0.00 [0.00, 0.49] |
+|  | RU | 3/3 = 1.00 [0.44, 1.00] | 2/10 = 0.20 [0.06, 0.51] | 0/3 = 0.00 [0.00, 0.56] |
+|  | UZ (translation fallback 4/10 answerable, 1/3 unanswerable) | 3/3 = 1.00 [0.44, 1.00] | 6/10 = 0.60 [0.31, 0.83] | 0/3 = 0.00 [0.00, 0.56] |
+| (a) ablation | all | 10/10 = 1.00 [0.72, 1.00] | 15/30 = 0.50 [0.33, 0.67] | 0/10 = 0.00 [0.00, 0.28] |
+|  | EN | 4/4 = 1.00 [0.51, 1.00] | 4/10 = 0.40 [0.17, 0.69] | 0/4 = 0.00 [0.00, 0.49] |
+|  | RU | 3/3 = 1.00 [0.44, 1.00] | 5/10 = 0.50 [0.24, 0.76] | 0/3 = 0.00 [0.00, 0.56] |
+|  | UZ | 3/3 = 1.00 [0.44, 1.00] | 6/10 = 0.60 [0.31, 0.83] | 0/3 = 0.00 [0.00, 0.56] |
 
 **Source correctness: every needed fact has a cited document that contains it (answerable only; refusals excluded).**
 
@@ -92,6 +98,20 @@ Structural ceilings (max hit@1, hit@3, hit@5, MRR@10): ALL 18/30, 30/30, 30/30, 
 |---|---|---|---|---|
 | (b) primary | 22/30 = 0.73 [0.56, 0.86] | 8/10 = 0.80 [0.49, 0.94] | 7/10 = 0.70 [0.40, 0.89] | 7/10 = 0.70 [0.40, 0.89] |
 | (a) ablation | 21/30 = 0.70 [0.52, 0.83] | 8/10 = 0.80 [0.49, 0.94] | 7/10 = 0.70 [0.40, 0.89] | 6/10 = 0.60 [0.31, 0.83] |
+
+**Manual check of the judge: 12 config-(b) test answers graded blind by the author, vs. the judge.**
+
+| author labels | exact agreement with judge [95% CI] | agreement, partial merged into incorrect [95% CI] |
+|---|---|---|
+| author, first pass | 10/12 = 0.83 [0.55, 0.95] | 10/12 = 0.83 [0.55, 0.95] |
+| author, final | 12/12 = 1.00 [0.76, 1.00] | 12/12 = 1.00 [0.76, 1.00] |
+
+Every disagreement (first pass or final):
+
+| id | lang | judge | author first pass | author final | why |
+|---|---|---|---|---|---|
+| T20 | RU | correct | partial | correct | Both key facts present (7-day depot hold; €12.90, derived as zone standard fee + remote area = Zone 2); author revised after a rubric discussion with Claude (judge labels not seen). |
+| T15 | RU | correct | partial | correct | Decision (no) and key condition (14-day window for electrical items) present, plus a non-contradicting warranty note; author revised after a rubric discussion with Claude (judge labels not seen). |
 
 **Latency (translation + generation API time; judge excluded) and cost per query.**
 
@@ -104,7 +124,13 @@ Real spend of the test run (non-cached calls, both configs): **$0.0527** (judge 
 
 <!-- RESULTS:END -->
 
-**Manual check of the judge (12 answers, graded blind by the author): agreement = pending.**
+**Manual check of the judge** (protocol section 6; table above). The author graded 12 config-(b) test answers
+against the gold answers with the same rubrics, using `tools/grade_manual.py`. **Agreement with the judge: 12/12
+final, 10/12 on the first pass** (the same with partial merged into incorrect). Two first-pass labels (T20, T15:
+partial -> correct) were changed by the author after discussing the rubric (not the judge labels) with Claude;
+both label sets are recorded (`eval/manual_check.csv` final, `eval/manual_check_first_pass.csv` first pass). The
+judge's labels were displayed in the session before grading; the author did not read them. Twelve items can show
+gross judge errors only; they cannot rule out a small bias, and there was no third rater.
 
 ### Reading the numbers
 
@@ -113,8 +139,9 @@ Real spend of the test run (non-cached calls, both configs): **$0.0527** (judge 
   a direction, not a proven effect. The gain is concentrated in Uzbek retrieval hit@1 (0/10 -> 3/10) and in
   yes/no questions. Config (c) (dense, translated) scores about the same as (b), so on this set BM25 added
   nothing measurable; (b) is the primary config because it was fixed before any run, not because it won.
-- **Uzbek is the weakest language**, and translation is part of the reason: in config (b), 5 of the 10 Uzbek
-  questions failed translation validation twice and were retrieved with the original Uzbek text. Validation
+- **Uzbek is the weakest language**, and translation is part of the reason: in config (b), 5 of the 13 Uzbek
+  questions (4 of the 10 answerable, 1 of the 3 unanswerable) failed translation validation twice and were
+  retrieved with the original Uzbek text. Validation
   checks the form of the query, not whether it is right (earlier dev outputs rendered "karavot" (bed) as "wardrobe").
 - **Refusals look perfect but are partly over-refusal.** 10/10 unanswerable questions were refused correctly,
   yet the model also set `not_in_documents` on 10 of 30 answerable questions in (b) and 15 of 30 in (a).
@@ -135,7 +162,7 @@ Real spend of the test run (non-cached calls, both configs): **$0.0527** (judge 
 - The corpus was expanded after the first question drafts existed (before any freeze and before any retrieval
   code); worked examples were written to avoid the question scenarios, but the author of the new text had seen the questions.
 - Retrieval credit is per document, not per passage, so retrieval scores can overstate what the generator received.
-- **Translation errors** are not corrected, only form-checked, and 5 of 10 Uzbek test queries fell back to the original text.
+- **Translation errors** are not corrected, only form-checked, and 5 of 13 Uzbek test queries (4 of the 10 answerable) fell back to the original text.
 - **No temperature control**: `claude-haiku-5-5` rejects the parameter, so outputs are not deterministic. The
   single test run and its cache (`results/`, `.cache/llm/` is not committed) are the record; there were no reruns.
 - After the first freeze (tag `pre-eval-freeze`), question T22 was reworded once to remove an ambiguity, before any
@@ -158,7 +185,7 @@ Re-running `tools/run_generation.py --split test` is a protocol violation once `
 
 ## Layout
 
-`corpus/` fictional help pages · `eval/` frozen questions (+ `manual_check.csv`, blind) · `rag/` chunker, retriever, translation, generation, judge ·
+`corpus/` fictional help pages · `eval/` frozen questions (+ `manual_check.csv`, blind author grades, and `manual_check_first_pass.csv`) · `rag/` chunker, retriever, translation, generation, judge ·
 `tools/` evaluation scripts · `results/` raw outputs and token log · `app/` demo · `docs/` protocol and decisions · `tests/`
 
 ## License
