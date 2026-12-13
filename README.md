@@ -1,4 +1,4 @@
-# Support RAG eval: a multilingual help-centre bot, and an honest evaluation of it
+# Support RAG eval: a multilingual help-centre bot with a pre-registered evaluation
 
 > **Fictional company — demo data.** The store, its policies and all 25 help pages in `corpus/` are invented.
 
@@ -99,12 +99,12 @@ Structural ceilings (max hit@1, hit@3, hit@5, MRR@10): ALL 18/30, 30/30, 30/30, 
 | (b) primary | 22/30 = 0.73 [0.56, 0.86] | 8/10 = 0.80 [0.49, 0.94] | 7/10 = 0.70 [0.40, 0.89] | 7/10 = 0.70 [0.40, 0.89] |
 | (a) ablation | 21/30 = 0.70 [0.52, 0.83] | 8/10 = 0.80 [0.49, 0.94] | 7/10 = 0.70 [0.40, 0.89] | 6/10 = 0.60 [0.31, 0.83] |
 
-**Manual check of the judge: 12 config-(b) test answers graded blind by the author, vs. the judge.**
+**Manual check of the judge: 12 config-(b) test answers graded blind by the author, vs. the judge. The first pass is the independent number.**
 
 | author labels | exact agreement with judge [95% CI] | agreement, partial merged into incorrect [95% CI] |
 |---|---|---|
-| author, first pass | 10/12 = 0.83 [0.55, 0.95] | 10/12 = 0.83 [0.55, 0.95] |
-| author, final | 12/12 = 1.00 [0.76, 1.00] | 12/12 = 1.00 [0.76, 1.00] |
+| author, first pass (independent) | 10/12 = 0.83 [0.55, 0.95] | 10/12 = 0.83 [0.55, 0.95] |
+| author, after revising 2 labels (rubric discussion with Claude) | 12/12 = 1.00 [0.76, 1.00] | 12/12 = 1.00 [0.76, 1.00] |
 
 Every disagreement (first pass or final):
 
@@ -124,10 +124,11 @@ Real spend of the test run (non-cached calls, both configs): **$0.0527** (judge 
 
 <!-- RESULTS:END -->
 
-**Manual check of the judge** (protocol section 6; table above). The author graded 12 config-(b) test answers
-against the gold answers with the same rubrics, using `tools/grade_manual.py`. **Agreement with the judge: 12/12
-final, 10/12 on the first pass** (the same with partial merged into incorrect). Two first-pass labels (T20, T15:
-partial -> correct) were changed by the author after discussing the rubric (not the judge labels) with Claude;
+**Manual check of the judge** (protocol section 6; table above). **First pass: 10/12 agree with the judge
+(0.83 [0.55, 0.95]); 12/12 after two labels were revised following a rubric discussion with Claude.** The first
+pass is the independent number. The author graded 12 config-(b) test answers against the gold answers with the
+same rubrics, using `tools/grade_manual.py`; merging partial into incorrect gives the same agreement. The two
+revised labels (T20, T15: partial -> correct) were changed after discussing the rubric, not the judge labels;
 both label sets are recorded (`eval/manual_check.csv` final, `eval/manual_check_first_pass.csv` first pass). The
 judge's labels were displayed in the session before grading; the author did not read them. Twelve items can show
 gross judge errors only; they cannot rule out a small bias, and there was no third rater.
@@ -164,7 +165,8 @@ gross judge errors only; they cannot rule out a small bias, and there was no thi
 - Retrieval credit is per document, not per passage, so retrieval scores can overstate what the generator received.
 - **Translation errors** are not corrected, only form-checked, and 5 of 13 Uzbek test queries (4 of the 10 answerable) fell back to the original text.
 - **No temperature control**: `claude-haiku-5-5` rejects the parameter, so outputs are not deterministic. The
-  single test run and its cache (`results/`, `.cache/llm/` is not committed) are the record; there were no reruns.
+  record is the single test run's result files and token log in `results/`; there were no reruns. (The local
+  call cache `.cache/llm/` is not committed and is not part of the record.)
 - After the first freeze (tag `pre-eval-freeze`), question T22 was reworded once to remove an ambiguity, before any
   retrieval or LLM code existed (tag `pre-eval-freeze-v2`).
 - During the test run, one command (`tools/eval_retrieval.py --out results/test_retrieval.json`) crashed at its last
@@ -176,6 +178,7 @@ gross judge errors only; they cannot rule out a small bias, and there was no thi
 python -m venv .venv && .venv/bin/pip install -r requirements.txt   # CPU torch: see the comment in requirements.txt
 echo 'ANTHROPIC_API_KEY=...' > .env
 .venv/bin/uvicorn app.main:app            # demo page at http://127.0.0.1:8000
+.venv/bin/pip install -r requirements-dev.txt   # adds pytest + httpx
 .venv/bin/python -m pytest                # tests: no API calls, no model download (see requirements-dev.txt)
 .venv/bin/python tools/make_tables.py --readme   # regenerate the results block from results/test_*.json
 ```

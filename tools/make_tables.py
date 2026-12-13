@@ -212,7 +212,8 @@ def manual_table(d: dict) -> str:
     m = d["manual"]
     n = len(m)
     rows = []
-    for key, label in (("first", "author, first pass"), ("final", "author, final")):
+    for key, label in (("first", "author, first pass (independent)"),
+                       ("final", "author, after revising 2 labels (rubric discussion with Claude)")):
         rows.append([label, frac(sum(r[key] == r["judge"] for r in m), n),
                      frac(sum(merge(r[key]) == merge(r["judge"]) for r in m), n)])
     t = table(["author labels", "exact agreement with judge [95% CI]",
@@ -241,7 +242,8 @@ def build() -> str:
              ("Refusal on unanswerable questions, and false refusals on answerable ones.", refusal_table(d)),
              ("Source correctness: every needed fact has a cited document that contains it (answerable only; refusals excluded).",
               source_table(d)),
-             ("Manual check of the judge: 12 config-(b) test answers graded blind by the author, vs. the judge.",
+             ("Manual check of the judge: 12 config-(b) test answers graded blind by the author, vs. the judge. "
+               "The first pass is the independent number.",
               manual_table(d)),
              ("Latency (translation + generation API time; judge excluded) and cost per query.", ops_table(d)),
              (None, cost_line(d))]

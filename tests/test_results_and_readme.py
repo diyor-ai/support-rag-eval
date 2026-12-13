@@ -20,5 +20,5 @@ def test_readme_block_matches_generated_tables():
 
 def test_readme_and_license_basics():
     text = (ROOT / "README.md").read_text(encoding="utf-8")
-    assert "Fictional company" in text and "Agreement with the judge" in text and "pending" not in text
+    assert "Fictional company" in text and "First pass: 10/12 agree" in text and "pending" not in text
     assert (ROOT / "LICENSE").read_text(encoding="utf-8").startswith("MIT License")
