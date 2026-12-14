@@ -2,6 +2,12 @@
 
 > **Fictional company — demo data.** The store, its policies and all 25 help pages in `corpus/` are invented.
 
+**Demo (54 s):** a question in English and one in Uzbek answered with clickable sources, and a Russian out-of-scope question refused.
+
+https://github.com/user-attachments/assets/5ffb5c41-dd45-4d62-874b-0783e2a742a3
+
+
+
 A retrieval-augmented support bot for a made-up home-goods store. Customers ask in **English, Russian or
 Uzbek**; the documents are English. The point of the project is the **evaluation**: a pre-registered
 protocol, a frozen question set, one test run, and results reported with confidence intervals and with
